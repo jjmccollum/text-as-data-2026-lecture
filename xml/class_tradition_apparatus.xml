@@ -99,7 +99,9 @@
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">drips</rdg>
 						<rdg n="2" wit="#N">drives</rdg>
 					</app> 
-          down 
+          down 		
+		  			<!-- JJM: "nor" seems odd to the modern English ear, because we expect a corresponding phrase with "neither" before it.
+					In this case, it appears to have the sense "no sooner," in connection with the "until" later in this sentence. -->
 					<app xml:id="app14">
 						<rdg n="1" wit="#A #B #C #F #K #L #M #P #R #T #U #V #Y #Z">nor</rdg>
 						<rdg n="2" wit="#E #J">now</rdg>
@@ -470,14 +472,18 @@
 						<rdg n="2" wit="#Q">an egg</rdg>
 					</app> 
           to 
+		  			<!-- JJM: "To and from" or just "to"? 
+					The longer reading makes explicit what the shorter reading implies, since the student presumably isn't eating the cup. 
+					Transcriptionally, there is no mechanical reason for the loss of "and from," 
+					but the phrase could have been added as a clarification on the basis of logic or the commonness of paired references to "to and fro(m)." -->
 					<app xml:id="app79">
-						<rdg n="1" wit="#B">ard</rdg>
+						<rdg n="1" type="om" wit="#A #M"/>
 						<rdg n="2" wit="#C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">and</rdg>
-						<rdg n="3" type="om" wit="#A #M"/>
+						<rdg n="3" wit="#B">ard</rdg>
 					</app> 
 					<app xml:id="app80">
-						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">from</rdg>
-						<rdg n="2" type="om" wit="#A #M"/>
+						<rdg n="1" type="om" wit="#A #M"/>
+						<rdg n="2" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">from</rdg>
 					</app> 
           his mouth and because 
 					<app xml:id="app81">
