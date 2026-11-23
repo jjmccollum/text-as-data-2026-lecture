@@ -1,0 +1,1491 @@
+
+@ app1
+
+>     some
+   0  1=same
+Var 0: A:=0  Q=1* 
+
+
+@ app2
+
+>     youth
+   1  1=young.man
+Var 1: A:=0  [7]=1  
+    0 :=|^A$|^B$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^C$|^P$
+ci=1.00, ri=1.00
+
+
+@ app3
+
+>     lazily
+   2  1=larily
+Var 2: A:=0  N=1* 
+
+
+@ app4
+
+>     lounging
+   3  1=louging
+Var 3: A:=0  Y=1* 
+
+
+@ app5
+
+>     studies
+   4  1=studios
+Var 4: A:=0  N=1* 
+
+
+@ app6
+
+>     the
+   5  1=–
+Var 5: A:=0  Q=1* 
+
+
+@ app7
+
+>     frost
+   6  1=cold
+Var 6: A:=0  [9]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^Y$
+    1 :=|^K$|^R$|^T$|^U$|^V$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app8
+
+>     is
+   7  1=io
+Var 7: A:=0  R=1* 
+
+
+@ app9
+
+>     in
+   8  1=shown 2=–
+Var 8: A:=2  L=0* [1]=1  
+    0 :=|^L$
+    1 :=|^N$|^Q$
+    2 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app10
+
+>     sharp
+   9  1=–
+Var 9: A:=0  [8]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^N$|^Q$
+ci=1.00, ri=1.00
+
+
+@ app11
+
+>     nose.running
+  10  1=mere.swimming 2=more.comming
+Var 10: A:=0  N=1* Q=2* 
+
+
+@ app12
+
+>     nipping
+  11  1=ripping 2=sipping
+Var 11: A:=0  R=1  U=2* [8]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^P$|^T$|^V$|^Y$|^Z$
+    1 :=|^N$|^Q$|^R$
+    2 :=|^U$
+ci=0.67, ri=0.50
+
+
+@ app13
+
+>     drips
+  12  1=drives
+Var 12: A:=0  N=1* 
+
+
+@ app14
+
+>     nor
+  13  1=now 2=more 3=moe
+Var 13: A:=0  N=2* Q=3* [2]=1  
+    0 :=|^A$|^B$|^C$|^F$|^K$|^L$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^E$|^J$
+    2 :=|^N$
+    3 :=|^Q$
+ci=1.00, ri=1.00
+
+
+@ app15
+
+>     to.wipe
+  14  1=of
+Var 14: A:=0  [5]=1  
+    0 :=|^A$|^M$
+    1 :=|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app16
+
+>     wiping
+  15  1=weighing 2=winning 3=–
+Var 15: A:=3  N=1* Q=2* [5]=0  
+    0 :=|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^N$
+    2 :=|^Q$
+    3 :=|^A$|^M$
+ci=1.00, ri=1.00
+
+
+@ app17
+
+>     with
+  16  1=whit
+Var 16: A:=0  B=1* 
+
+
+@ app18
+
+>     his
+  17  1=this
+Var 17: A:=0  R=1* 
+
+
+@ app19
+
+>     pocket
+  18  1=–
+Var 18: A:=0  N=1* 
+
+
+@ app20
+
+>     unith
+  19  1=of 2=–
+Var 19: A:=2  L=0* R=1* 
+
+
+@ app21
+
+>     until
+  20  1=–
+Var 20: A:=0  L=1* 
+
+
+@ app22
+
+>     bedwed
+  21  1=bedewed 2=bedowed 3=bedeived
+Var 21: A:=0  N=2* R=3* [5]=1  
+    0 :=|^A$|^M$
+    1 :=|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^P$|^Q$|^T$|^U$|^V$|^Y$|^Z$
+    2 :=|^N$
+    3 :=|^R$
+ci=1.00, ri=1.00
+
+
+@ app23
+
+>     book
+  22  1=boor 2=page
+Var 22: A:=0  B=1* [10]=2  
+    0 :=|^A$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^R$|^U$|^Y$|^Z$
+    1 :=|^B$
+    2 :=|^K$|^T$|^V$
+ci=1.00, ri=1.00
+
+
+@ app24
+
+>     with
+  23  1=until
+Var 23: A:=0  Q=1* 
+
+
+@ app25
+
+>     no.book
+  24  1=–
+Var 24: A:=1  K=0* 
+
+
+@ app26
+
+>     no.book
+  25  1=–
+Var 25: A:=0  K=1* 
+
+
+@ app27
+
+>     butcher
+  26  1=cobbler
+Var 26: A:=0  [6]=1  
+    0 :=|^A$|^B$|^E$|^F$|^J$|^L$|^M$|^N$|^Q$
+    1 :=|^C$|^K$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app28
+
+>     s
+  27  1=–
+Var 27: A:=0  C=1* 
+
+
+@ app29
+
+>     his.nails
+  28  1=this.rails
+Var 28: A:=0  N=1* 
+
+
+@ app30
+
+>     any
+  29  1=fetr.d 2=fetidfilth 3=foul 4=–
+Var 29: A:=0* B=1* N=2  Y=3* [3]=2  [12]=4  [14]=2  
+    0 :=|^A$
+    1 :=|^B$
+    2 :=|^K$|^N$|^R$|^T$|^U$
+    3 :=|^Y$
+    4 :=|^C$|^E$|^F$|^J$|^L$|^M$|^P$|^Q$|^V$|^Z$
+ci=0.67, ri=0.50
+
+
+@ app31
+
+>     fetid
+  30  1=–
+Var 30: A:=0  B=1  N=1  Z=0  [15]=1  
+    0 :=|^A$|^C$|^E$|^F$|^J$|^L$|^M$|^P$|^Q$|^Z$
+    1 :=|^B$|^K$|^N$|^R$|^T$|^U$|^V$|^Y$
+ci=0.25, ri=0.57
+
+
+@ app32
+
+>     filth
+  31  1=–
+Var 31: A:=0  N=1  [3]=1  [14]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^L$|^M$|^P$|^Q$|^V$|^Y$|^Z$
+    1 :=|^K$|^N$|^R$|^T$|^U$
+ci=0.33, ri=0.50
+
+
+@ app33
+
+>     as
+  32  1=af
+Var 32: A:=0  P=1* 
+
+
+@ app34
+
+>     yet
+  33  1=jet 2=get 3=–
+Var 33: A:=3  F=1* Q=2* [13]=0  
+    0 :=|^C$|^K$|^L$|^N$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^F$
+    2 :=|^Q$
+    3 :=|^A$|^B$|^E$|^J$|^M$
+ci=1.00, ri=1.00
+
+
+@ app35
+
+>     jet
+  34  1=–
+Var 34: A:=0  [13]=1  
+    0 :=|^A$|^B$|^E$|^F$|^J$|^M$
+    1 :=|^C$|^K$|^L$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app36
+
+>     he
+  35  1=te.mocks
+Var 35: A:=0  Q=1* 
+
+
+@ app37
+
+>     marks
+  36  1=marked 2=–
+Var 36: A:=0  C=1* Q=2* 
+
+
+@ app38
+
+>     any
+  37  1=dry
+Var 37: A:=0  B=1  [2]=1  
+    0 :=|^A$|^C$|^F$|^K$|^L$|^M$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^B$|^E$|^J$
+ci=0.50, ri=0.50
+
+
+@ app39
+
+>     passage
+  38  1=panage
+Var 38: A:=0  [4]=1  
+    0 :=|^A$|^C$|^K$|^L$|^M$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^B$|^E$|^F$|^J$
+ci=1.00, ri=1.00
+
+
+@ app40
+
+>     him
+  39  1=tim
+Var 39: A:=0  N=1* 
+
+
+@ app41
+
+>     most
+  40  1=–
+Var 40: A:=1  M=0* 
+
+
+@ app42
+
+>     the
+  41  1=–
+Var 41: A:=1  [8]=0  
+    0 :=|^N$|^Q$
+    1 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app43
+
+>     he
+  42  1=–
+Var 42: A:=0  N=1* 
+
+
+@ app44
+
+>     distribute
+  43  1=distributes
+Var 43: A:=0  [5]=1  
+    0 :=|^A$|^M$
+    1 :=|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app45
+
+>     great
+  44  1=–
+Var 44: A:=1  [3]=0  
+    0 :=|^R$|^U$
+    1 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^P$|^Q$|^T$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app46
+
+>     different
+  45  1=many
+Var 45: A:=0  E=1* 
+
+
+@ app47
+
+>     that.the
+  46  1=–
+Var 46: A:=1  [9]=0  
+    0 :=|^K$|^R$|^T$|^U$|^V$|^Z$
+    1 :=|^A$|^B$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^Y$
+ci=1.00, ri=1.00
+
+
+@ app48
+
+>     holm
+  47  1=halm 2=–
+Var 47: A:=2  K=0* [9]=1  
+    0 :=|^K$
+    1 :=|^R$|^T$|^U$|^V$|^Z$
+    2 :=|^A$|^B$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^Y$
+ci=1.00, ri=1.00
+
+
+@ app49
+
+>     is
+  48  1=–
+Var 48: A:=1  [9]=0  
+    0 :=|^K$|^R$|^T$|^U$|^V$|^Z$
+    1 :=|^A$|^B$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^Y$
+ci=1.00, ri=1.00
+
+
+@ app50
+
+>     halm
+  49  1=tralm 2=straw 3=balm
+Var 49: A:=0  E=1* N=3* [9]=2  
+    0 :=|^A$|^B$|^C$|^F$|^J$|^L$|^M$|^P$|^Q$|^Y$
+    1 :=|^E$
+    2 :=|^K$|^R$|^T$|^U$|^V$|^Z$
+    3 :=|^N$
+ci=1.00, ri=1.00
+
+
+@ app51
+
+>     his
+  50  1=this 2=hid
+Var 50: A:=0  B=1* U=2* 
+
+
+@ app52
+
+>     memory
+  51  1=mind
+Var 51: A:=0  [1]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^L$|^N$|^Q$
+ci=1.00, ri=1.00
+
+
+@ app53
+
+>     straws
+  52  1=states
+Var 52: A:=0  Q=1* 
+
+
+@ app54
+
+>     book
+  53  1=boor
+Var 53: A:=0  B=1* 
+
+
+@ app55
+
+>     no
+  54  1=ho
+Var 54: A:=0  L=1* 
+
+
+@ app56
+
+>     them
+  55  1=then
+Var 55: A:=0  R=1  [4]=1  [14]=1  
+    0 :=|^A$|^C$|^L$|^M$|^N$|^P$|^Q$|^U$|^V$|^Y$|^Z$
+    1 :=|^B$|^E$|^F$|^J$|^K$|^R$|^T$
+ci=0.33, ri=0.67
+
+
+@ app57
+
+>     and.no.one
+  56  1=–
+Var 56: A:=0  [4]=1  
+    0 :=|^A$|^C$|^K$|^L$|^M$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^B$|^E$|^F$|^J$
+ci=1.00, ri=1.00
+
+
+@ app58
+
+>     takes
+  57  1=taken 2=–
+Var 57: A:=0  K=1* [4]=2  
+    0 :=|^A$|^C$|^L$|^M$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^K$
+    2 :=|^B$|^E$|^F$|^J$
+ci=1.00, ri=1.00
+
+
+@ app59
+
+>     them.out
+  58  1=–
+Var 58: A:=0  [4]=1  
+    0 :=|^A$|^C$|^K$|^L$|^M$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^B$|^E$|^F$|^J$
+ci=1.00, ri=1.00
+
+
+@ app60
+
+>     first
+  59  1=finst 2=jinst
+Var 59: A:=0  K=0  L=1  Q=1  V=2* [9]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^M$|^N$|^P$|^Y$
+    1 :=|^L$|^Q$|^R$|^T$|^U$|^Z$
+    2 :=|^V$
+ci=0.40, ri=0.40
+
+
+@ app61
+
+>     distend
+  60  1=distant.that 2=disterd 3=disterol
+Var 60: A:=0  N=1* R=2* U=3* 
+
+
+@ app62
+
+>     the
+  61  1=–
+Var 61: A:=0  N=1* 
+
+
+@ app63
+
+>     book
+  62  1=boor
+Var 62: A:=0  B=1* 
+
+
+@ app64
+
+>     wonted
+  63  1=wanted 2=wontend 3=worked
+Var 63: A:=0  [3]=3  [5]=1  [7]=2  
+    0 :=|^A$|^M$
+    1 :=|^B$|^E$|^F$|^J$|^K$|^L$|^N$|^Q$|^T$|^V$|^Y$|^Z$
+    2 :=|^C$|^P$
+    3 :=|^R$|^U$
+ci=1.00, ri=1.00
+
+
+@ app65
+
+>     clothing
+  64  1=closing
+Var 64: A:=0  [5]=1  [7]=0  
+    0 :=|^A$|^C$|^M$|^P$
+    1 :=|^B$|^E$|^F$|^J$|^K$|^L$|^N$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=0.50, ri=0.67
+
+
+@ app66
+
+>     the
+  65  1=at
+Var 65: A:=0  [6]=1  
+    0 :=|^A$|^B$|^E$|^F$|^J$|^L$|^M$|^N$|^Q$
+    1 :=|^C$|^K$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app67
+
+>     length
+  66  1=lenght
+Var 66: A:=0  Y=1* 
+
+
+@ app68
+
+>     carelessly
+  67  1=conelessly 2=carelesssly
+Var 67: A:=0  U=2* [10]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^R$|^Y$|^Z$
+    1 :=|^K$|^T$|^V$
+    2 :=|^U$
+ci=1.00, ri=1.00
+
+
+@ app69
+
+>     to
+  68  1=–
+Var 68: A:=0  B=1* 
+
+
+@ app70
+
+>     oblivion
+  69  1=oblivim 2=oblivium 3=–
+Var 69: A:=0  B=3* J=1* L=2* 
+
+
+@ app71
+
+>     cheese
+  70  1=fruit
+Var 70: A:=0  [6]=1  
+    0 :=|^A$|^B$|^E$|^F$|^J$|^L$|^M$|^N$|^Q$
+    1 :=|^C$|^K$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app72
+
+>     or
+  71  1=on
+Var 71: A:=0  P=1* 
+
+
+@ app73
+
+>     fruit
+  72  1=cheese 2=truit 3=cleese
+Var 72: A:=0  Q=2* R=3* [6]=1  
+    0 :=|^A$|^B$|^E$|^F$|^J$|^L$|^M$|^N$
+    1 :=|^C$|^K$|^P$|^T$|^U$|^V$|^Y$|^Z$
+    2 :=|^Q$
+    3 :=|^R$
+ci=1.00, ri=1.00
+
+
+@ app74
+
+>     open
+  73  1=opened
+Var 73: A:=0  [10]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^R$|^U$|^Y$|^Z$
+    1 :=|^K$|^T$|^V$
+ci=1.00, ri=1.00
+
+
+@ app75
+
+>     book
+  74  1=boor
+Var 74: A:=0  B=1* 
+
+
+@ app76
+
+>     or
+  75  1=a
+Var 75: A:=0  N=1* 
+
+
+@ app77
+
+>     carry
+  76  1=convey
+Var 76: A:=0  [8]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^N$|^Q$
+ci=1.00, ri=1.00
+
+
+@ app78
+
+>     a.cup
+  77  1=an.egg
+Var 77: A:=0  Q=1* 
+
+
+@ app79
+
+>     ard
+  78  1=and 2=–
+Var 78: A:=2  B=0* [5]=1  
+    0 :=|^B$
+    1 :=|^C$|^E$|^F$|^J$|^K$|^L$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    2 :=|^A$|^M$
+ci=1.00, ri=1.00
+
+
+@ app80
+
+>     from
+  79  1=–
+Var 79: A:=1  [5]=0  
+    0 :=|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^A$|^M$
+ci=1.00, ri=1.00
+
+
+@ app81
+
+>     he
+  80  1=be
+Var 80: A:=0  L=1* 
+
+
+@ app82
+
+>     no
+  81  1=–
+Var 81: A:=0  P=1* 
+
+
+@ app83
+
+>     books
+  82  1=boors
+Var 82: A:=0  B=1* 
+
+
+@ app84
+
+>     fragments
+  83  1=crumbs
+Var 83: A:=0  [7]=1  
+    0 :=|^A$|^B$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^C$|^P$
+ci=1.00, ri=1.00
+
+
+@ app85
+
+>     aye
+  84  1=yes
+Var 84: A:=0  Z=1* 
+
+
+@ app86
+
+>     then
+  85  1=ther
+Var 85: A:=0  R=1* 
+
+
+@ app87
+
+>     hastily
+  86  1=hostily
+Var 86: A:=0  C=1  J=1  
+    0 :=|^A$|^B$|^E$|^F$|^K$|^L$|^M$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^C$|^J$
+ci=0.50, ri=0.00
+
+
+@ app88
+
+>     arms
+  87  1=hands
+Var 87: A:=0  [1]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^L$|^N$|^Q$
+ci=1.00, ri=1.00
+
+
+@ app89
+
+>     he
+  88  1=be
+Var 88: A:=0  N=1* 
+
+
+@ app90
+
+>     leans
+  89  1=lean
+Var 89: A:=0  M=1* 
+
+
+@ app91
+
+>     book
+  90  1=boor
+Var 90: A:=0  B=1* 
+
+
+@ app92
+
+>     nap
+  91  1=spell
+Var 91: A:=0  [5]=1  
+    0 :=|^A$|^M$
+    1 :=|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app93
+
+>     prolonged
+  92  1=prolounged 2=prolongued 3=prolouged 4=prearranged 5=long
+Var 92: A:=0  F=2* P=3* Q=4* Z=5* [4]=1  
+    0 :=|^A$|^C$|^K$|^L$|^M$|^N$|^R$|^T$|^U$|^V$|^Y$
+    1 :=|^B$|^E$|^J$
+    2 :=|^F$
+    3 :=|^P$
+    4 :=|^Q$
+    5 :=|^Z$
+ci=1.00, ri=1.00
+
+
+@ app94
+
+>     and
+  93  1=an
+Var 93: A:=0  Y=1* 
+
+
+@ app95
+
+>     way
+  94  1=–
+Var 94: A:=0  R=1* 
+
+
+@ app96
+
+>     mending
+  95  1=wending 2=merding
+Var 95: A:=0  L=1  N=1  [3]=2  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^M$|^P$|^Q$|^T$|^V$|^Y$|^Z$
+    1 :=|^L$|^N$
+    2 :=|^R$|^U$
+ci=0.67, ri=0.50
+
+
+@ app97
+
+>     wrinkles
+  96  1=creases
+Var 96: A:=0  [4]=1  
+    0 :=|^A$|^C$|^K$|^L$|^M$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^B$|^E$|^F$|^J$
+ci=1.00, ri=1.00
+
+
+@ app98
+
+>     he
+  97  1=has
+Var 97: A:=0  N=1* 
+
+
+@ app99
+
+>     folds
+  98  1=fold
+Var 98: A:=0  R=1* 
+
+
+@ app100
+
+>     margins
+  99  1=margin 2=corners
+Var 99: A:=0  U=2* [5]=1  
+    0 :=|^A$|^M$
+    1 :=|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^N$|^P$|^Q$|^R$|^T$|^V$|^Y$|^Z$
+    2 :=|^U$
+ci=1.00, ri=1.00
+
+
+@ app101
+
+>     the
+ 100  1=–
+Var 100: A:=0  U=1  [7]=1  
+    0 :=|^A$|^B$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^Q$|^R$|^T$|^V$|^Y$|^Z$
+    1 :=|^C$|^P$|^U$
+ci=0.50, ri=0.50
+
+
+@ app102
+
+>     no
+ 101  1=–
+Var 101: A:=0  U=1* 
+
+
+@ app103
+
+>     small
+ 102  1=great
+Var 102: A:=0  [3]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^P$|^Q$|^T$|^V$|^Y$|^Z$
+    1 :=|^R$|^U$
+ci=1.00, ri=1.00
+
+
+@ app104
+
+>     book
+ 103  1=boor
+Var 103: A:=0  B=1* 
+
+
+@ app105
+
+>     now
+ 104  1=nowe
+Var 104: A:=0  Y=1* 
+
+
+@ app106
+
+>     rain
+ 105  1=trian
+Var 105: A:=0  J=1* 
+
+
+@ app107
+
+>     over
+ 106  1=past
+Var 106: A:=0  Y=1* 
+
+
+@ app108
+
+>     flowers
+ 107  1=howers
+Var 107: A:=0  [10]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^R$|^U$|^Y$|^Z$
+    1 :=|^K$|^T$|^V$
+ci=1.00, ri=1.00
+
+
+@ app109
+
+>     appeared
+ 108  1=opened
+Var 108: A:=0  B=1  [9]=1  
+    0 :=|^A$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^Y$
+    1 :=|^B$|^K$|^R$|^T$|^U$|^V$|^Z$
+ci=0.50, ri=0.83
+
+
+@ app110
+
+>     in
+ 109  1=–
+Var 109: A:=0  C=1* 
+
+
+@ app111
+
+>     the
+ 110  1=our 2=owr 3=owe 4=–
+Var 110: A:=0  C=4* L=2* Q=3* [5]=1  
+    0 :=|^A$|^M$
+    1 :=|^B$|^E$|^F$|^J$|^K$|^N$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    2 :=|^L$
+    3 :=|^Q$
+    4 :=|^C$
+ci=1.00, ri=1.00
+
+
+@ app112
+
+>     land
+ 111  1=lad 2=–
+Var 111: A:=0  C=2* V=1* 
+
+
+@ app113
+
+>     then.the
+ 112  1=–
+Var 112: A:=0  C=1* 
+
+
+@ app114
+
+>     scholar
+ 113  1=scholer 2=xlider 3=schools 4=scholor 5=–
+Var 113: A:=0  C=5* N=2* Q=3* U=4* [11]=1  
+    0 :=|^A$|^B$|^K$|^L$|^M$|^P$|^R$|^T$|^V$|^Y$|^Z$
+    1 :=|^E$|^F$|^J$
+    2 :=|^N$
+    3 :=|^Q$
+    4 :=|^U$
+    5 :=|^C$
+ci=1.00, ri=1.00
+
+
+@ app115
+
+>     we.are
+ 114  1=–
+Var 114: A:=0  C=1* 
+
+
+@ app116
+
+>     speaking
+ 115  1=spearing 2=–
+Var 115: A:=0  C=2* E=1* 
+
+
+@ app117
+
+>     of.a
+ 116  1=–
+Var 116: A:=0  C=1* 
+
+
+@ app118
+
+>     neglecter
+ 117  1=neglector.rathex 2=neglected
+Var 117: A:=0  N=1* Q=2* 
+
+
+@ app119
+
+>     rather
+ 118  1=–
+Var 118: A:=0  N=1* 
+
+
+@ app120
+
+>     an
+ 119  1=a 2=–
+Var 119: A:=0  B=2* Y=1* 
+
+
+@ app121
+
+>     inspecter
+ 120  1=inspector 2=inpector
+Var 120: A:=0  K=2* T=0  U=0  [5]=1  [11]=0  
+    0 :=|^A$|^E$|^F$|^J$|^M$|^T$|^U$
+    1 :=|^B$|^C$|^L$|^N$|^P$|^Q$|^R$|^V$|^Y$|^Z$
+    2 :=|^K$
+ci=0.40, ri=0.50
+
+
+@ app122
+
+>     of
+ 121  1=by
+Var 121: A:=0  C=1* 
+
+
+@ app123
+
+>     stuff
+ 122  1=staff 2=fill
+Var 122: A:=0  Q=1* Z=2* 
+
+
+@ app124
+
+>     volumn
+ 123  1=volume
+Var 123: A:=0  [5]=1  
+    0 :=|^A$|^M$
+    1 :=|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^N$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app125
+
+>     and
+ 124  1=–
+Var 124: A:=1  B=0  [6]=0  
+    0 :=|^B$|^C$|^K$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^A$|^E$|^F$|^J$|^L$|^M$|^N$|^Q$
+ci=0.50, ri=0.86
+
+
+@ app126
+
+>     primroses
+ 125  1=prinroses 2=–
+Var 125: A:=2  B=0  R=1* [6]=0  
+    0 :=|^B$|^C$|^K$|^P$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^R$
+    2 :=|^A$|^E$|^F$|^J$|^L$|^M$|^N$|^Q$
+ci=0.67, ri=0.86
+
+
+@ app127
+
+>     roses
+ 126  1=voses
+Var 126: A:=0  M=1* 
+
+
+@ app128
+
+>     quartrefoil
+ 127  1=guatrefoil 2=quatrefoil 3=guartrefoil 4=quatrefoel 5=quaterfoil 6=greatrefoil 7=quatre.foil
+Var 127: A:=0* B=1* M=3* N=4* Q=5* R=6* Z=7* [5]=2  
+
+
+@ app_s10a
+
+>     sentence.10a
+ 128  1=–
+Var 128: A:=0  [1]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^L$|^N$|^Q$
+ci=1.00, ri=1.00
+
+
+@ app129
+
+>     the
+ 129  1=then
+Var 129: A:=0  [5]=1  
+    ? :=|^L$|^N$|^Q$
+    0 :=|^A$|^M$
+    1 :=|^B$|^C$|^E$|^F$|^J$|^K$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=1.00, ri=1.00
+
+
+@ app130
+
+>     wet
+ 130  1=wit
+Var 130: A:=0  E=1* 
+    ? :=|^L$|^N$|^Q$
+
+
+@ app131
+
+>     and
+ 131  1=cend
+Var 131: A:=0  T=1* 
+    ? :=|^L$|^N$|^Q$
+
+
+@ app132
+
+>     perspiring
+ 132  1=sweaty
+Var 132: A:=0  V=1* 
+    ? :=|^L$|^N$|^Q$
+
+
+@ app133
+
+>     vellum
+ 133  1=parchment 2=welling 3=vellin
+Var 133: A:=0  N=2* V=3* [11]=1  
+    0 :=|^A$|^B$|^C$|^K$|^L$|^M$|^P$|^Q$|^R$|^T$|^U$|^Y$|^Z$
+    1 :=|^E$|^F$|^J$
+    2 :=|^N$
+    3 :=|^V$
+ci=1.00, ri=1.00
+
+
+@ app134
+
+>     covered
+ 134  1=–
+Var 134: A:=0  C=1* 
+
+
+@ app135
+
+>     all
+ 135  1=of 2=–
+Var 135: A:=0  B=2  Q=1* [3]=2  
+    0 :=|^A$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^P$|^T$|^V$|^Y$|^Z$
+    1 :=|^Q$
+    2 :=|^B$|^R$|^U$
+ci=0.67, ri=0.50
+
+
+@ app136
+
+>     kinds
+ 136  1=–
+Var 136: A:=0  B=1  [3]=1  
+    0 :=|^A$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^P$|^Q$|^T$|^V$|^Y$|^Z$
+    1 :=|^B$|^R$|^U$
+ci=0.50, ri=0.50
+
+
+@ app137
+
+>     of
+ 137  1=–
+Var 137: A:=0  U=1* 
+
+
+@ app138
+
+>     dust
+ 138  1=dirst 2=direst
+Var 138: A:=0  L=1  N=2* [2]=1  
+    0 :=|^A$|^B$|^C$|^F$|^K$|^M$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^E$|^J$|^L$
+    2 :=|^N$
+ci=0.67, ri=0.50
+
+
+@ app139
+
+>     finger
+ 139  1=fingers
+Var 139: A:=0  Q=1* 
+
+
+@ app140
+
+>     clad
+ 140  1=lad 2=–
+Var 140: A:=0  V=2* [1]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^M$|^P$|^R$|^T$|^U$|^Y$|^Z$
+    1 :=|^L$|^N$|^Q$
+    2 :=|^V$
+ci=1.00, ri=1.00
+
+
+@ app141
+
+>     in
+ 141  1=on
+Var 141: A:=0  Q=1* 
+
+
+@ app142
+
+>     long.used
+ 142  1=old
+Var 142: A:=0  C=1* 
+
+
+@ app143
+
+>     leather
+ 143  1=batter 2=leatter
+Var 143: A:=0  N=1* V=2* 
+
+
+@ app144
+
+>     hunt
+ 144  1=hurt 2=wet 3=hort.hust
+Var 144: A:=0  B=1  E=1  L=1  R=3* U=1  [1]=2  
+    0 :=|^A$|^C$|^F$|^J$|^K$|^M$|^P$|^T$|^V$|^Y$|^Z$
+    1 :=|^B$|^E$|^L$|^U$
+    2 :=|^N$|^Q$
+    3 :=|^R$
+ci=0.50, ri=0.25
+
+
+@ app145
+
+>     line
+ 145  1=live
+Var 145: A:=0  L=1  N=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^M$|^P$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^L$|^N$
+ci=0.50, ri=0.00
+
+
+@ app146
+
+>     page
+ 146  1=book
+Var 146: A:=0  [7]=1  
+    0 :=|^A$|^B$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^Q$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^C$|^P$
+ci=1.00, ri=1.00
+
+
+@ app147
+
+>     the
+ 147  1=te
+Var 147: A:=0  L=1* 
+
+
+@ app148
+
+>     string
+ 148  1=sting
+Var 148: A:=0  C=0  U=0  [5]=1  
+    0 :=|^A$|^C$|^M$|^U$
+    1 :=|^B$|^E$|^F$|^J$|^K$|^L$|^N$|^P$|^Q$|^R$|^T$|^V$|^Y$|^Z$
+ci=0.33, ri=0.33
+
+
+@ app149
+
+>     biting
+ 149  1=beting
+Var 149: A:=0  N=1* 
+
+
+@ app150
+
+>     flee
+ 150  1=flea
+Var 150: A:=0  Y=1* 
+
+
+@ app151
+
+>     sacred
+ 151  1=holy 2=saored
+Var 151: A:=0  Q=2* [10]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^R$|^U$|^Y$|^Z$
+    1 :=|^K$|^T$|^V$
+    2 :=|^Q$
+ci=1.00, ri=1.00
+
+
+@ app152
+
+>     is
+ 152  1=to
+Var 152: A:=0  B=1  U=1  
+    0 :=|^A$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^P$|^Q$|^R$|^T$|^V$|^Y$|^Z$
+    1 :=|^B$|^U$
+ci=0.50, ri=0.00
+
+
+@ app153
+
+>     flung
+ 153  1=fling
+Var 153: A:=0  [1]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^L$|^N$|^Q$
+ci=1.00, ri=1.00
+
+
+@ app154
+
+>     aside
+ 154  1=asid
+Var 154: A:=0  M=1* 
+
+
+@ app155
+
+>     and
+ 155  1=ad
+Var 155: A:=0  V=1* 
+
+
+@ app156
+
+>     hardly.shut
+ 156  1=heavily.sluit
+Var 156: A:=0  Q=1* 
+
+
+@ app157
+
+>     another
+ 157  1=and
+Var 157: A:=0  [8]=1  
+    0 :=|^A$|^B$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    1 :=|^N$|^Q$
+ci=1.00, ri=1.00
+
+
+@ app158
+
+>     year
+ 158  1=month 2=her 3=toe 4=–
+Var 158: A:=4  B=0  F=1  N=2* Q=3* [6]=1  [9]=0  
+    0 :=|^B$|^K$|^R$|^T$|^U$|^V$|^Z$
+    1 :=|^C$|^F$|^P$|^Y$
+    2 :=|^N$
+    3 :=|^Q$
+    4 :=|^A$|^E$|^J$|^L$|^M$
+ci=0.67, ri=0.71
+
+
+@ app159
+
+>     mouth
+ 159  1=–
+Var 159: A:=0  B=1  F=1  [6]=1  
+    0 :=|^A$|^E$|^J$|^L$|^M$|^N$|^Q$
+    1 :=|^B$|^C$|^F$|^K$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+ci=0.33, ri=0.67
+
+
+@ app160
+
+>     so
+ 160  1=to
+Var 160: A:=0  B=1  U=1  
+    0 :=|^A$|^C$|^E$|^F$|^J$|^K$|^L$|^M$|^N$|^P$|^Q$|^R$|^T$|^V$|^Y$|^Z$
+    1 :=|^B$|^U$
+ci=0.50, ri=0.00
+
+
+@ app161
+
+>     full.of
+ 161  1=fell.off
+Var 161: A:=0  B=1* 
+
+
+@ app162
+
+>     the
+ 162  1=dirt 2=–
+Var 162: A:=0  Q=1* Y=2* 
+
+
+@ app163
+
+>     dust
+ 163  1=–
+Var 163: A:=0  Q=1* 
+
+
+@ app164
+
+>     too
+ 164  1=had 2=–
+Var 164: A:=2  B=0* M=1* 
+
+
+@ app165
+
+>     has
+ 165  1=–
+Var 165: A:=0  M=1* 
+
+
+@ app166
+
+>     within
+ 166  1=in
+Var 166: A:=0  J=1* 
+
+
+@ app167
+
+>     it
+ 167  1=is
+Var 167: A:=0  E=1* 
+
+
+@ app168
+
+>     resist
+ 168  1=resists 2=resit 3=reset
+Var 168: A:=0  B=1  L=2* N=3* [6]=1  
+    0 :=|^A$|^E$|^F$|^J$|^M$|^Q$
+    1 :=|^B$|^C$|^K$|^P$|^R$|^T$|^U$|^V$|^Y$|^Z$
+    2 :=|^L$
+    3 :=|^N$
+ci=0.75, ri=0.80
+
+
+@ app169
+
+>     the
+ 169  1=every
+Var 169: A:=0  Y=1* 
+
+
+@ app170
+
+>     effort
+ 170  1=effect
+Var 170: A:=0  B=1  [9]=1  
+    0 :=|^A$|^C$|^E$|^F$|^J$|^L$|^M$|^N$|^P$|^Q$|^Y$
+    1 :=|^B$|^K$|^R$|^T$|^U$|^V$|^Z$
+ci=0.50, ri=0.83
+

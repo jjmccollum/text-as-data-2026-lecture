@@ -1,0 +1,5 @@
+export SEED="1337"
+export RET="5"
+
+~/bin/stemma class_tradition a
+~/bin/soln class_tradition SOLN

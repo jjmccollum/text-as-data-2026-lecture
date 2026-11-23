@@ -74,9 +74,9 @@
 						<rdg n="2" wit="#R">io</rdg>
 					</app> 
 					<app xml:id="app9">
-						<rdg n="1" wit="#L">in</rdg>
-						<rdg n="2" wit="#N #Q">shown</rdg>
-						<rdg n="3" type="om" wit="#A #B #C #E #F #J #K #M #P #R #T #U #V #Y #Z"/>
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #M #P #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#L">in</rdg>
+						<rdg n="3" wit="#N #Q">shown</rdg>
 					</app> 
 					<app xml:id="app10">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z">sharp</rdg>
@@ -107,15 +107,17 @@
 						<rdg n="4" wit="#Q">moe</rdg>
 					</app> 
           does he think 
+		  			<!-- JJM: "to wipe it" and "of wiping it" are idiolectal variants,
+					or two ways of saying the same thing that depend on localized conventions (in time or space) or personal preference -->
 					<app xml:id="app15">
 						<rdg n="1" wit="#A #M">to wipe</rdg>
 						<rdg n="2" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">of</rdg>
 					</app> 
 					<app xml:id="app16">
-						<rdg n="1" wit="#B #C #E #F #J #K #L #P #R #T #U #V #Y #Z">wiping</rdg>
-						<rdg n="2" wit="#N">weighing</rdg>
-						<rdg n="3" wit="#Q">winning</rdg>
-						<rdg n="4" type="om" wit="#A #M"/>
+						<rdg n="1" type="om" wit="#A #M"/>
+						<rdg n="2" wit="#B #C #E #F #J #K #L #P #R #T #U #V #Y #Z">wiping</rdg>
+						<rdg n="3" wit="#N">weighing</rdg>
+						<rdg n="4" wit="#Q">winning</rdg>
 					</app> 
           it 
 					<app xml:id="app17">
@@ -132,9 +134,9 @@
 					</app> 
           handkerchief 
 					<app xml:id="app20">
-						<rdg n="1" wit="#L">unith</rdg>
-						<rdg n="2" wit="#R">of</rdg>
-						<rdg n="3" type="om" wit="#A #B #C #E #F #J #K #M #N #P #Q #T #U #V #Y #Z"/>
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #M #N #P #Q #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#L">unith</rdg>
+						<rdg n="3" wit="#R">of</rdg>
 					</app> 
 					<app xml:id="app21">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Q #R #T #U #V #Y #Z">until</rdg>
@@ -142,8 +144,8 @@
 					</app> 
           he has 
 					<app xml:id="app22">
-						<rdg n="1" wit="#A #M">bedwed</rdg>
-						<rdg n="2" wit="#B #C #E #F #J #K #L #P #Q #T #U #V #Y #Z">bedewed</rdg>
+						<rdg n="1" wit="#B #C #E #F #J #K #L #P #Q #T #U #V #Y #Z">bedewed</rdg>
+						<rdg n="2" wit="#A #M">bedwed</rdg>
 						<rdg n="3" wit="#N">bedowed</rdg>
 						<rdg n="4" wit="#R">bedeived</rdg>
 					</app> 
@@ -172,10 +174,19 @@
 						<rdg n="2" type="om" wit="#K"/>
 					</app> 
           but a 
+		  			<!-- JJM: This variant splits our evidence evenly, and it likely arose early in the tradition.
+					Intrinsically, the matter is complicated by the fact that butchers and cobblers both use aprons.
+					Butchers wear them to protect their clothes from blood and other bodily fluids.
+					Cobblers wear them to prevent stains from things like shoe wax. 
+					Their aprons are typically black, because this will hide stains from dark materials like shoe wax better.
+					A reference to a butcher's apron fits better with what precedes, because the student is exposing the book to another bodily fluid: the "ugly moisture" of his nose. 
+					On the other hand, a cobbler's apron fits better with what follows, because the author goes on to say that the jet-black dirt in the student's nails stains the book, much like shoe wax would. 
+					If this sentence is meant to be the punchline to the joke set up by the first sentence, then a butcher's apron would make the joke land better, as the author's point throughout this piece is that the student is "butchering" the book before him. 
+					But if this sentence is meant as an opening to the next sentence, then a cobbler's apron would better anticipate the imagery that follows. -->
 					<app xml:id="app27">
 						<rdg n="1" wit="#A #B #E #F #J #L #M #N #Q">butcher</rdg>
 						<rdg n="2" wit="#C #K #P #R #T #U #V #Y #Z">cobbler</rdg>
-					</app> 
+					</app>
 					<app xml:id="app28">
 						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">s</rdg>
 						<rdg n="2" type="om" wit="#C"/>
@@ -189,11 +200,11 @@
 					</app> 
           are stuffed with 
 					<app xml:id="app30">
-						<rdg n="1" wit="#A">any</rdg>
-						<rdg n="2" wit="#B">fetr d</rdg>
-						<rdg n="3" wit="#K #N #R #T #U">fetidfilth</rdg>
-						<rdg n="4" wit="#Y">foul</rdg>
-						<rdg n="5" type="om" wit="#C #E #F #J #L #M #P #Q #V #Z"/>
+						<rdg n="1" type="om" wit="#C #E #F #J #L #M #P #Q #V #Z"/>
+						<rdg n="2" wit="#A">any</rdg>
+						<rdg n="3" wit="#B">fetr d</rdg>
+						<rdg n="4" wit="#K #N #R #T #U">fetidfilth</rdg>
+						<rdg n="5" wit="#Y">foul</rdg>
 					</app> 
 					<app xml:id="app31">
 						<rdg n="1" wit="#A #C #E #F #J #L #M #P #Q #Z">fetid</rdg>
@@ -209,10 +220,10 @@
 						<rdg n="2" wit="#P">af</rdg>
 					</app> 
 					<app xml:id="app34">
-						<rdg n="1" wit="#C #K #L #N #P #R #T #U #V #Y #Z">yet</rdg>
-						<rdg n="2" wit="#F">jet</rdg>
-						<rdg n="3" wit="#Q">get</rdg>
-						<rdg n="4" type="om" wit="#A #B #E #J #M"/>
+						<rdg n="1" type="om" wit="#A #B #E #J #M"/>
+						<rdg n="2" wit="#C #K #L #N #P #R #T #U #V #Y #Z">yet</rdg>
+						<rdg n="3" wit="#F">jet</rdg>
+						<rdg n="4" wit="#Q">get</rdg>
 					</app> 
 					<app xml:id="app35">
 						<rdg n="1" wit="#A #B #E #F #J #M">jet</rdg>
@@ -242,27 +253,27 @@
 						<rdg n="2" wit="#N">tim</rdg>
 					</app> 
 					<app xml:id="app41">
-						<rdg n="1" wit="#M">most</rdg>
-						<rdg n="2" type="om" wit="#A #B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z"/>
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#M">most</rdg>
 					</app>
         </s>
         <s n="4">
 					<app xml:id="app42">
-						<rdg n="1" wit="#N #Q">the</rdg>
-						<rdg n="2" type="om" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z"/>
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#N #Q">the</rdg>
 					</app> 
 					<app xml:id="app43">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">he</rdg>
 						<rdg n="2" type="om" wit="#N"/>
 					</app> 
 					<app xml:id="app44">
-						<rdg n="1" wit="#A #M">distribute</rdg>
-						<rdg n="2" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">distributes</rdg>
+						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">distributes</rdg>
+						<rdg n="2" wit="#A #M">distribute</rdg>
 					</app> 
           a 
 					<app xml:id="app45">
-						<rdg n="1" wit="#R #U">great</rdg>
-						<rdg n="2" type="om" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #V #Y #Z"/>
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #V #Y #Z"/>
+						<rdg n="2" wit="#R #U">great</rdg>
 					</app> 
           multitude of straws which he inserts to stick out in 
 					<app xml:id="app46">
@@ -270,19 +281,34 @@
 						<rdg n="2" wit="#E">many</rdg>
 					</app> 
           places so 
+		  			<!-- JJM: There is a larger variation between "so that the halm" and "so that the halm that is the straw". 
+					"Halm," sometimes spelled "haulm," is an Old English word. 
+					It refers to the stems of cultivated plants that are used for feeding animals. 
+					For the author, it would have meant the same thing as "straw," so he could easily have used "halm" here by itself 
+					to avoid repeating "straw" for stylistic reasons. 
+					For these same reasons, the longer reading looks like an unstylistic and redundant repetition.
+					More specifically, it looks like a clarification that the author himself would not have needed to make. 
+					Transcriptionally, the second phrase could not have been dropped by a common skip of the eye,
+					but it could have been added by a later scribe who didn't know what "halm" meant.
+					Specifically, this scribe could have written, "that is, the straw" to explain this word.
+					This is a typical example of a gloss. The person who wrote it could have written it directly into the text,
+					or they could have written it in the margin, 
+					and someone who copied their manuscript could have understood this as a correction and copied it from the margin into the text. 
+					For these reasons, I consider "so that the halm" to be original and "so that the halm (that is, the straw)" to be secondary. 
+					The longer reading is an indicative error for K, R, T, U, V, and Z. -->
 					<app xml:id="app47">
-						<rdg n="1" wit="#K #R #T #U #V #Z">that the</rdg>
-						<rdg n="2" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y"/>
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y"/>
+						<rdg n="2" wit="#K #R #T #U #V #Z">that the</rdg>
 					</app> 
 					<app xml:id="app48">
-						<rdg n="1" wit="#K">holm</rdg>
+						<rdg n="1" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y"/>
 						<rdg n="2" wit="#R #T #U #V #Z">halm</rdg>
-						<rdg n="3" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y"/>
+						<rdg n="3" wit="#K">holm</rdg>
 					</app> 
           that 
 					<app xml:id="app49">
-						<rdg n="1" wit="#K #R #T #U #V #Z">is</rdg>
 						<rdg n="2" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y"/>
+						<rdg n="1" wit="#K #R #T #U #V #Z">is</rdg>
 					</app> 
           the 
 					<app xml:id="app50">
@@ -324,6 +350,11 @@
 						<rdg n="1" wit="#A #C #L #M #N #P #Q #U #V #Y #Z">them</rdg>
 						<rdg n="2" wit="#B #E #F #J #K #R #T">then</rdg>
 					</app> 
+					<!-- JJM: Does "and no one takes them out" follow "because the book has no stomach to digest them"? 
+					The passage makes perfect sense whether it is included or not.
+					Transcriptionally, there is no mechanical reason for the loss of the phrase.
+					It could have been added as a clarification, 
+					or it could have been removed because it was considered an unnecessary interruption of the author's thought. -->
 					<app xml:id="app57">
 						<rdg n="1" wit="#A #C #K #L #M #N #P #Q #R #T #U #V #Y #Z">and no one</rdg>
 						<rdg n="2" type="om" wit="#B #E #F #J"/>
@@ -357,20 +388,25 @@
 						<rdg n="2" wit="#B">boor</rdg>
 					</app> 
           from its 
+		  			<!-- JJM: "wonted" is derived from "wont," which means "habit"; 
+					it gives the phrase the sense, "the act of closing (or the clothing, referring to the binding) to which the book is accustomed."
+					Meanwhile "wanted" suggests that the book itself desires to be closed.
+					Intrinsically, either reading makes sense in the context.
+					Transcriptionally, it seems more likely that a later scribe would read the older word "wonted" as the more common word "wanted". -->
 					<app xml:id="app64">
 						<rdg n="1" wit="#A #M">wonted</rdg>
-						<rdg n="2" wit="#B #E #F #J #K #L #N #Q #T #V #Y #Z">wanted</rdg>
-						<rdg n="3" wit="#C #P">wontend</rdg>
-						<rdg n="4" wit="#R #U">worked</rdg>
+						<rdg n="2" wit="#C #P">wontend</rdg>
+						<rdg n="3" wit="#R #U">worked</rdg>
+						<rdg n="4" wit="#B #E #F #J #K #L #N #Q #T #V #Y #Z">wanted</rdg>
 					</app> 
 					<app xml:id="app65">
-						<rdg n="1" wit="#A #C #M #P">clothing</rdg>
-						<rdg n="2" wit="#B #E #F #J #K #L #N #Q #R #T #U #V #Y #Z">closing</rdg>
+						<rdg n="1" wit="#B #E #F #J #K #L #N #Q #R #T #U #V #Y #Z">closing</rdg>
+						<rdg n="2" wit="#A #C #M #P">clothing</rdg>
 					</app> 
           and 
 					<app xml:id="app66">
-						<rdg n="1" wit="#A #B #E #F #J #L #M #N #Q">the</rdg>
-						<rdg n="2" wit="#C #K #P #R #T #U #V #Y #Z">at</rdg>
+						<rdg n="1" wit="#C #K #P #R #T #U #V #Y #Z">at</rdg>
+						<rdg n="2" wit="#A #B #E #F #J #L #M #N #Q">the</rdg>
 					</app> 
 					<app xml:id="app67">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">length</rdg>
