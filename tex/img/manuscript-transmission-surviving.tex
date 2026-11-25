@@ -1,0 +1,54 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams} % Include the style file containing the code defining the structure and style of the document
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.5cm]
+	\node (scroll_1) at (0,2) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node (scroll_2) at (0,0) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node (scroll_3) at (-2,-2) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node (scroll_4) at (0,-2) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node (scroll_5) at (2,-2) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node (book_1) at (-2,-4) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (scroll_6) at (0,-4) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node (book_2) at (2,-4) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_3) at (-3,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_4) at (-2,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_5) at (-1,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_6) at (0,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_7) at (1,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_8) at (2,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_9) at (3,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\draw (scroll_1) edge[directed] (scroll_2);
+	\draw (scroll_2) edge[directed] (scroll_3);
+	\draw (scroll_2) edge[directed] (scroll_4);
+	\draw (scroll_2) edge[directed] (scroll_5);
+	\draw (scroll_4) edge[directed] (book_1);
+	\draw (scroll_4) edge[directed] (scroll_6);
+	\draw (scroll_5) edge[directed] (book_2);
+	\draw (book_1) edge[directed] (book_3);
+	\draw (book_1) edge[directed] (book_4);
+	\draw (book_1) edge[directed] (book_5);
+	\draw (scroll_6) edge[directed] (book_6);
+	\draw (book_2) edge[directed] (book_7);
+	\draw (book_2) edge[directed] (book_8);
+	\draw (book_2) edge[directed] (book_9);
+	\draw[red, line width=6pt] (scroll_1.north west) -- (scroll_1.south east)
+                         (scroll_1.north east) -- (scroll_1.south west);
+	\draw[red, line width=6pt] (scroll_2.north west) -- (scroll_2.south east)
+                         (scroll_2.north east) -- (scroll_2.south west);
+	\draw[red, line width=6pt] (scroll_4.north west) -- (scroll_4.south east)
+                         (scroll_4.north east) -- (scroll_4.south west);
+	\draw[red, line width=6pt] (scroll_5.north west) -- (scroll_5.south east)
+                         (scroll_5.north east) -- (scroll_5.south west);
+	\draw[red, line width=6pt] (book_1.north west) -- (book_1.south east)
+                         (book_1.north east) -- (book_1.south west);
+	\draw[red, line width=6pt] (scroll_6.north west) -- (scroll_6.south east)
+                         (scroll_6.north east) -- (scroll_6.south west);
+	\draw[red, line width=6pt] (book_4.north west) -- (book_4.south east)
+                         (book_4.north east) -- (book_4.south west);
+	\draw[red, line width=6pt] (book_7.north west) -- (book_7.south east)
+                         (book_7.north east) -- (book_7.south west);
+	\draw[red, line width=6pt] (book_8.north west) -- (book_8.south east)
+                         (book_8.north east) -- (book_8.south west);
+\end{tikzpicture}
+\end{document}

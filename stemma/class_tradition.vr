@@ -41,8 +41,8 @@
 
 @ app9
 
->     in
-   8  1=shown 2=–
+>     –
+   8  1=in 2=shown
 
 @ app10
 
@@ -76,8 +76,8 @@
 
 @ app16
 
->     wiping
-  15  1=weighing 2=winning 3=–
+>     –
+  15  1=wiping 2=weighing 3=winning
 
 @ app17
 
@@ -96,8 +96,8 @@
 
 @ app20
 
->     unith
-  19  1=of 2=–
+>     –
+  19  1=unith 2=of
 
 @ app21
 
@@ -106,8 +106,8 @@
 
 @ app22
 
->     bedwed
-  21  1=bedewed 2=bedowed 3=bedeived
+>     bedewed
+  21  1=bedwed 2=bedowed 3=bedeived
 
 @ app23
 
@@ -146,8 +146,8 @@
 
 @ app30
 
->     any
-  29  1=fetr.d 2=fetidfilth 3=foul 4=–
+>     –
+  29  1=any 2=fetr.d 3=fetidfilth 4=foul
 
 @ app31
 
@@ -166,8 +166,8 @@
 
 @ app34
 
->     yet
-  33  1=jet 2=get 3=–
+>     –
+  33  1=yet 2=jet 3=get
 
 @ app35
 
@@ -201,13 +201,13 @@
 
 @ app41
 
->     most
-  40  1=–
+>     –
+  40  1=most
 
 @ app42
 
->     the
-  41  1=–
+>     –
+  41  1=the
 
 @ app43
 
@@ -216,13 +216,13 @@
 
 @ app44
 
->     distribute
-  43  1=distributes
+>     distributes
+  43  1=distribute
 
 @ app45
 
->     great
-  44  1=–
+>     –
+  44  1=great
 
 @ app46
 
@@ -231,18 +231,18 @@
 
 @ app47
 
->     that.the
-  46  1=–
+>     –
+  46  1=that.the
 
 @ app48
 
->     holm
-  47  1=halm 2=–
+>     –
+  47  1=halm 2=holm
 
 @ app49
 
->     is
-  48  1=–
+>     –
+  48  1=is
 
 @ app50
 
@@ -317,17 +317,17 @@
 @ app64
 
 >     wonted
-  63  1=wanted 2=wontend 3=worked
+  63  1=wontend 2=worked 3=wanted
 
 @ app65
 
->     clothing
-  64  1=closing
+>     closing
+  64  1=clothing
 
 @ app66
 
->     the
-  65  1=at
+>     at
+  65  1=the
 
 @ app67
 
@@ -391,13 +391,13 @@
 
 @ app79
 
->     ard
-  78  1=and 2=–
+>     –
+  78  1=and 2=ard
 
 @ app80
 
->     from
-  79  1=–
+>     –
+  79  1=from
 
 @ app81
 
@@ -456,8 +456,8 @@
 
 @ app92
 
->     nap
-  91  1=spell
+>     spell
+  91  1=nap
 
 @ app93
 
@@ -496,8 +496,8 @@
 
 @ app100
 
->     margins
-  99  1=margin 2=corners
+>     margin
+  99  1=margins 2=corners
 
 @ app101
 
@@ -551,8 +551,8 @@
 
 @ app111
 
->     the
- 110  1=our 2=owr 3=owe 4=–
+>     our
+ 110  1=owr 2=owe 3=the 4=–
 
 @ app112
 
@@ -567,7 +567,7 @@
 @ app114
 
 >     scholar
- 113  1=scholer 2=xlider 3=schools 4=scholor 5=–
+ 113  1=scholer 2=scholor 3=schools 4=xlider 5=–
 
 @ app115
 
@@ -616,8 +616,8 @@
 
 @ app124
 
->     volumn
- 123  1=volume
+>     volume
+ 123  1=volumn
 
 @ app125
 
@@ -637,7 +637,7 @@
 @ app128
 
 >     quartrefoil
- 127  1=guatrefoil 2=quatrefoil 3=guartrefoil 4=quatrefoel 5=quaterfoil 6=greatrefoil 7=quatre.foil
+ 127  1=guartrefoil 2=quatrefoil 3=guatrefoil 4=quatre.foil 5=quatrefoel 6=greatrefoil 7=quaterfoil
 
 @ app_s10a
 
@@ -646,8 +646,8 @@
 
 @ app129
 
->     the
- 129  1=then
+>     then
+ 129  1=the
 
 @ app130
 
@@ -667,7 +667,7 @@
 @ app133
 
 >     vellum
- 133  1=parchment 2=welling 3=vellin
+ 133  1=welling 2=vellin 3=parchment
 
 @ app134
 
@@ -741,8 +741,8 @@
 
 @ app148
 
->     string
- 148  1=sting
+>     spring
+ 148  1=string 2=sting
 
 @ app149
 
@@ -791,13 +791,13 @@
 
 @ app158
 
->     year
- 158  1=month 2=her 3=toe 4=–
+>     month
+ 158  1=year 2=her 3=toe 4=–
 
 @ app159
 
->     mouth
- 159  1=–
+>     –
+ 159  1=mouth
 
 @ app160
 
@@ -821,8 +821,8 @@
 
 @ app164
 
->     too
- 164  1=had 2=–
+>     –
+ 164  1=too 2=had
 
 @ app165
 
@@ -841,8 +841,8 @@
 
 @ app168
 
->     resist
- 168  1=resists 2=resit 3=reset
+>     resists
+ 168  1=resist 2=resit 3=reset
 
 @ app169
 

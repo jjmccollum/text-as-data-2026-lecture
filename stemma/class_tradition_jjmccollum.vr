@@ -1,0 +1,675 @@
+
+@ app1
+
+>     some
+   0  1=same
+
+@ app2
+
+>     youth
+   1  1=young.man
+
+@ app3
+
+>     lazily
+   2  1=larily
+
+@ app4
+
+>     lounging
+   3  1=louging
+
+@ app5
+
+>     studies
+   4  1=studios
+
+@ app6
+
+>     the.winter.s
+   5  1=winter.s
+
+@ app7
+
+>     frost
+   6  1=cold
+
+@ app8-10
+
+>     is.sharp
+   7  1=io.sharp 2=is.in.sharp 3=is.shown
+
+@ app11
+
+>     nose.running
+   8  1=mere.swimming 2=more.comming
+
+@ app12
+
+>     nipping
+   9  1=ripping 2=sipping
+
+@ app13
+
+>     drips
+  10  1=drives
+
+@ app14
+
+>     nor
+  11  1=now 2=more 3=moe
+
+@ app15-16
+
+>     of.wiping.it
+  12  1=to.wipe.it
+
+@ app17-19
+
+>     with.his.pocket.handkerchief
+  13  1=with.his.handkerchief
+
+@ app20-21
+
+>     until
+  14  1=unith 2=of.until
+
+@ app22
+
+>     bedewed
+  15  1=bedwed 2=bedowed 3=bedeived
+
+@ app23
+
+>     book
+  16  1=page
+
+@ app24
+
+>     with
+  17  1=until
+
+@ app25-26
+
+>     before.him.no.book
+  18  1=no.book.before.him
+
+@ app27-28
+
+>     but.a.butcher.s.apron
+  19  1=but.a.cobbler.s.apron
+
+@ app29
+
+>     his.nails
+  20  1=this.rails
+
+@ app30-32
+
+>     fetid.filth
+  21  1=any.fetid.filth 2=foul.filth 3=filth
+
+@ app33
+
+>     as
+  22  1=af
+
+@ app34-35
+
+>     jet
+  23  1=yet 2=get
+
+@ app36-37
+
+>     he.marks
+  24  1=he.marked
+
+@ app38
+
+>     any
+  25  1=dry
+
+@ app39
+
+>     passage
+  26  1=panage
+
+@ app40
+
+>     him
+  27  1=tim
+
+@ app41
+
+>     –
+  28  1=most
+
+@ app42-43
+
+>     he
+  29  1=then 2=then.he
+
+@ app44
+
+>     distributes
+  30  1=distribute
+
+@ app45
+
+>     a.multitude
+  31  1=a.great.multitude
+
+@ app46
+
+>     different
+  32  1=many
+
+@ app47-48
+
+>     so.that.the.halm
+  33  1=so.that.the.balm 2=so.that.the.tralm 3=so.that.the.holm
+
+@ app49-50
+
+>     –
+  34  1=that.is.the.straw
+
+@ app51
+
+>     his
+  35  1=this 2=hid
+
+@ app52
+
+>     memory
+  36  1=mind
+
+@ app53
+
+>     straws
+  37  1=states
+
+@ app54
+
+>     book
+  38  1=boor
+
+@ app55
+
+>     no.stomach
+  39  1=ho.stomach
+
+@ app56
+
+>     to.digest.them
+  40  1=to.digest.then
+
+@ app57-59
+
+>     and.no.one.takes.them.out
+  41  1=–
+
+@ app60
+
+>     first
+  42  1=finst 2=jinst
+
+@ app61
+
+>     distend
+  43  1=distant 2=disterd 3=disterol
+
+@ app62
+
+>     the
+  44  1=that
+
+@ app63
+
+>     book
+  45  1=boor
+
+@ app64
+
+>     wonted
+  46  1=wontend 2=worked 3=wanted
+
+@ app65
+
+>     closing
+  47  1=clothing
+
+@ app66-67
+
+>     and.at.length
+  48  1=and.the.length
+
+@ app68
+
+>     carelessly
+  49  1=conelessly 2=carelesssly
+
+@ app69-70
+
+>     to.oblivion
+  50  1=–
+
+@ app71-73
+
+>     cheese.or.fruit
+  51  1=fruit.or.cheese
+
+@ app74
+
+>     open
+  52  1=opened
+
+@ app75
+
+>     book
+  53  1=boor
+
+@ app76
+
+>     or
+  54  1=a
+
+@ app77
+
+>     carry
+  55  1=convey
+
+@ app78
+
+>     a.cup
+  56  1=an.egg
+
+@ app79-80
+
+>     to
+  57  1=to.and.from 2=to.ard.from
+
+@ app81
+
+>     he
+  58  1=be
+
+@ app82
+
+>     no
+  59  1=–
+
+@ app83
+
+>     books
+  60  1=boors
+
+@ app84
+
+>     fragments
+  61  1=crumbs
+
+@ app85
+
+>     aye
+  62  1=yes
+
+@ app86
+
+>     then
+  63  1=ther
+
+@ app87
+
+>     hastily
+  64  1=hostily
+
+@ app88
+
+>     arms
+  65  1=hands
+
+@ app89
+
+>     he
+  66  1=be
+
+@ app90
+
+>     leans
+  67  1=lean
+
+@ app91
+
+>     book
+  68  1=boor
+
+@ app92
+
+>     spell
+  69  1=nap
+
+@ app92.5
+
+>     of.inactivity
+----  1=of
+
+@ app93
+
+>     prolonged
+  70  1=prolounged 2=prolongued 3=prolouged 4=prearranged 5=long
+
+@ app94
+
+>     and
+  71  1=an
+
+@ app95
+
+>     way
+  72  1=–
+
+@ app96
+
+>     mending
+  73  1=wending 2=merding
+
+@ app97
+
+>     wrinkles
+  74  1=creases
+
+@ app98
+
+>     he
+  75  1=has
+
+@ app99
+
+>     folds
+  76  1=fold
+
+@ app100
+
+>     margin
+  77  1=margins 2=corners
+
+@ app101-103
+
+>     to.the.no.small.injury
+  78  1=to.no.small.injury 2=to.great.injury 3=to.the.no.great.injury
+
+@ app104
+
+>     book
+  79  1=boor
+
+@ app105
+
+>     now
+  80  1=nowe
+
+@ app106
+
+>     rain
+  81  1=trian
+
+@ app107
+
+>     over
+  82  1=past
+
+@ app108
+
+>     flowers
+  83  1=howers
+
+@ app109
+
+>     appeared
+  84  1=opened
+
+@ app110-118
+
+>     app110.112.app113.114.app115.116.app117.118
+  85  1=neglecter
+
+@ app110-112
+
+>     in.our.land
+  86  1=in.the.land
+
+@ app113-114
+
+>     then.the.scholar
+  87  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
+
+@ app115-116
+
+>     we.are.speaking.of
+  88  1=we.are.spearing.of
+
+@ app117-118
+
+>     a.neglecter
+  89  1=a.neglector 2=a.neglected
+
+@ app119
+
+>     rather.than
+  90  1=rathex.than
+
+@ app120-121
+
+>     an.inspecter
+  91  1=an.inspector
+
+@ app122
+
+>     of
+  92  1=by
+
+@ app123
+
+>     stuff
+  93  1=staff 2=fill
+
+@ app124
+
+>     volume
+  94  1=volumn
+
+@ app125-126
+
+>     –
+  95  1=and.primroses
+
+@ app127
+
+>     with.roses
+  96  1=with.voses
+
+@ app128
+
+>     and.quartrefoil
+  97  1=and.guartrefoil 2=and.quatrefoil 3=and.guatrefoil 4=and.quatre.foil 5=and.quatrefoel 6=and.greatrefoil 7=and.quaterfoil
+
+@ app129-132
+
+>     app129.app130.132
+  98  1=–
+
+@ app129
+
+>     then.he.will.use
+  99  1=the.he.will.use
+
+@ app130-132
+
+>     his.wet.and.perspiring.hands.to.turn.over.the.volumes
+ 100  1=his.wet.and.sweaty.hands.to.turn.over.the.volumes
+
+@ app133
+
+>     vellum
+ 101  1=parchment
+
+@ app134
+
+>     covered
+ 102  1=–
+
+@ app135-136
+
+>     with.all.kinds
+ 103  1=–
+
+@ app137-138
+
+>     of.dust
+ 104  1=dust 2=of.dirst 3=of.direst
+
+@ app139
+
+>     finger
+ 105  1=fingers
+
+@ app140
+
+>     clad
+ 106  1=lad 2=–
+
+@ app141
+
+>     in
+ 107  1=on
+
+@ app142
+
+>     long.used
+ 108  1=old
+
+@ app143
+
+>     leather
+ 109  1=batter 2=leatter
+
+@ app144
+
+>     hunt
+ 110  1=hurt 2=wet 3=hort.hust
+
+@ app145
+
+>     line
+ 111  1=live
+
+@ app146
+
+>     page
+ 112  1=book
+
+@ app147
+
+>     the
+ 113  1=te
+
+@ app148
+
+>     spring
+ 114  1=string 2=sting
+
+@ app149
+
+>     biting
+ 115  1=beting
+
+@ app150
+
+>     flee
+ 116  1=flea
+
+@ app151
+
+>     sacred
+ 117  1=holy 2=saored
+
+@ app152
+
+>     is
+ 118  1=to
+
+@ app153
+
+>     flung
+ 119  1=fling
+
+@ app154
+
+>     aside
+ 120  1=asid
+
+@ app155
+
+>     and
+ 121  1=ad
+
+@ app156
+
+>     hardly.shut
+ 122  1=heavily.sluit
+
+@ app157-159
+
+>     for.another.month
+ 123  1=for.another.year
+
+@ app160
+
+>     so
+ 124  1=to
+
+@ app161
+
+>     full
+ 125  1=fell
+
+@ app162-163
+
+>     of.the.dust
+ 126  1=of.dust 2=of.dirt
+
+@ app164
+
+>     –
+ 127  1=too
+
+@ app165
+
+>     has.found
+ 128  1=had.found
+
+@ app166
+
+>     within
+ 129  1=in
+
+@ app167
+
+>     it
+ 130  1=is
+
+@ app168
+
+>     resists
+ 131  1=resist 2=resit 3=reset
+
+@ app169
+
+>     the
+ 132  1=every
+
+@ app170
+
+>     effort
+ 133  1=effect

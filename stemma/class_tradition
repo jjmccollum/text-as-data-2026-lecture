@@ -37,10 +37,10 @@
 	< 0 A B C E F J K L M N P Q T U V Y Z
 	| 1 R >
 @ app9
-[ in |*1 shown – ]
-	< 0 L
-	| 1 N Q
-	| 2 A B C E F J K M P R T U V Y Z >
+[ – |*1 in shown ]
+	< 0 A B C E F J K M P R T U V Y Z
+	| 1 L
+	| 2 N Q >
 @ app10
 [ sharp |*1 – ]
 	< 0 A B C E F J K L M P R T U V Y Z
@@ -70,11 +70,11 @@
 	< 0 A M
 	| 1 B C E F J K L N P Q R T U V Y Z >
 @ app16
-[ wiping |*1 weighing winning – ]
-	< 0 B C E F J K L P R T U V Y Z
-	| 1 N
-	| 2 Q
-	| 3 A M >
+[ – |*1 wiping weighing winning ]
+	< 0 A M
+	| 1 B C E F J K L P R T U V Y Z
+	| 2 N
+	| 3 Q >
 @ app17
 [ with |*1 whit ]
 	< 0 A C E F J K L M N P Q R T U V Y Z
@@ -88,18 +88,18 @@
 	< 0 A B C E F J K L M P Q R T U V Y Z
 	| 1 N >
 @ app20
-[ unith |*1 of – ]
-	< 0 L
-	| 1 R
-	| 2 A B C E F J K M N P Q T U V Y Z >
+[ – |*1 unith of ]
+	< 0 A B C E F J K M N P Q T U V Y Z
+	| 1 L
+	| 2 R >
 @ app21
 [ until |*1 – ]
 	< 0 A B C E F J K M N P Q R T U V Y Z
 	| 1 L >
 @ app22
-[ bedwed |*1 bedewed bedowed bedeived ]
-	< 0 A M
-	| 1 B C E F J K L P Q T U V Y Z
+[ bedewed |*1 bedwed bedowed bedeived ]
+	< 0 B C E F J K L P Q T U V Y Z
+	| 1 A M
 	| 2 N
 	| 3 R >
 @ app23
@@ -132,12 +132,12 @@
 	< 0 A B C E F J K L M P Q R T U V Y Z
 	| 1 N >
 @ app30
-[ any |*1 fetr.d fetidfilth foul – ]
-	< 0 A
-	| 1 B
-	| 2 K N R T U
-	| 3 Y
-	| 4 C E F J L M P Q V Z >
+[ – |*1 any fetr.d fetidfilth foul ]
+	< 0 C E F J L M P Q V Z
+	| 1 A
+	| 2 B
+	| 3 K N R T U
+	| 4 Y >
 @ app31
 [ fetid |*1 – ]
 	< 0 A C E F J L M P Q Z
@@ -151,11 +151,11 @@
 	< 0 A B C E F J K L M N Q R T U V Y Z
 	| 1 P >
 @ app34
-[ yet |*1 jet get – ]
-	< 0 C K L N P R T U V Y Z
-	| 1 F
-	| 2 Q
-	| 3 A B E J M >
+[ – |*1 yet jet get ]
+	< 0 A B E J M
+	| 1 C K L N P R T U V Y Z
+	| 2 F
+	| 3 Q >
 @ app35
 [ jet |*1 – ]
 	< 0 A B E F J M
@@ -182,42 +182,42 @@
 	< 0 A B C E F J K L M P Q R T U V Y Z
 	| 1 N >
 @ app41
-[ most |*1 – ]
-	< 0 M
-	| 1 A B C E F J K L N P Q R T U V Y Z >
+[ – |*1 most ]
+	< 0 A B C E F J K L N P Q R T U V Y Z
+	| 1 M >
 @ app42
-[ the |*1 – ]
-	< 0 N Q
-	| 1 A B C E F J K L M P R T U V Y Z >
+[ – |*1 the ]
+	< 0 A B C E F J K L M P R T U V Y Z
+	| 1 N Q >
 @ app43
 [ he |*1 – ]
 	< 0 A B C E F J K L M P Q R T U V Y Z
 	| 1 N >
 @ app44
-[ distribute |*1 distributes ]
-	< 0 A M
-	| 1 B C E F J K L N P Q R T U V Y Z >
+[ distributes |*1 distribute ]
+	< 0 B C E F J K L N P Q R T U V Y Z
+	| 1 A M >
 @ app45
-[ great |*1 – ]
-	< 0 R U
-	| 1 A B C E F J K L M N P Q T V Y Z >
+[ – |*1 great ]
+	< 0 A B C E F J K L M N P Q T V Y Z
+	| 1 R U >
 @ app46
 [ different |*1 many ]
 	< 0 A B C F J K L M N P Q R T U V Y Z
 	| 1 E >
 @ app47
-[ that.the |*1 – ]
-	< 0 K R T U V Z
-	| 1 A B C E F J L M N P Q Y >
+[ – |*1 that.the ]
+	< 0 A B C E F J L M N P Q Y
+	| 1 K R T U V Z >
 @ app48
-[ holm |*1 halm – ]
-	< 0 K
+[ – |*1 halm holm ]
+	< 0 A B C E F J L M N P Q Y
 	| 1 R T U V Z
-	| 2 A B C E F J L M N P Q Y >
+	| 2 K >
 @ app49
-[ is |*1 – ]
-	< 0 K R T U V Z
-	| 1 A B C E F J L M N P Q Y >
+[ – |*1 is ]
+	< 0 A B C E F J L M N P Q Y
+	| 1 K R T U V Z >
 @ app50
 [ halm |*1 tralm straw balm ]
 	< 0 A B C F J L M P Q Y
@@ -282,19 +282,19 @@
 	< 0 A C E F J K L M N P Q R T U V Y Z
 	| 1 B >
 @ app64
-[ wonted |*1 wanted wontend worked ]
+[ wonted |*1 wontend worked wanted ]
 	< 0 A M
-	| 1 B E F J K L N Q T V Y Z
-	| 2 C P
-	| 3 R U >
+	| 1 C P
+	| 2 R U
+	| 3 B E F J K L N Q T V Y Z >
 @ app65
-[ clothing |*1 closing ]
-	< 0 A C M P
-	| 1 B E F J K L N Q R T U V Y Z >
+[ closing |*1 clothing ]
+	< 0 B E F J K L N Q R T U V Y Z
+	| 1 A C M P >
 @ app66
-[ the |*1 at ]
-	< 0 A B E F J L M N Q
-	| 1 C K P R T U V Y Z >
+[ at |*1 the ]
+	< 0 C K P R T U V Y Z
+	| 1 A B E F J L M N Q >
 @ app67
 [ length |*1 lenght ]
 	< 0 A B C E F J K L M N P Q R T U V Z
@@ -349,14 +349,14 @@
 	< 0 A B C E F J K L M N P R T U V Y Z
 	| 1 Q >
 @ app79
-[ ard |*1 and – ]
-	< 0 B
+[ – |*1 and ard ]
+	< 0 A M
 	| 1 C E F J K L N P Q R T U V Y Z
-	| 2 A M >
+	| 2 B >
 @ app80
-[ from |*1 – ]
-	< 0 B C E F J K L N P Q R T U V Y Z
-	| 1 A M >
+[ – |*1 from ]
+	< 0 A M
+	| 1 B C E F J K L N P Q R T U V Y Z >
 @ app81
 [ he |*1 be ]
 	< 0 A B C E F J K M N P Q R T U V Y Z
@@ -402,9 +402,9 @@
 	< 0 A C E F J K L M N P Q R T U V Y Z
 	| 1 B >
 @ app92
-[ nap |*1 spell ]
-	< 0 A M
-	| 1 B C E F J K L N P Q R T U V Y Z >
+[ spell |*1 nap ]
+	< 0 B C E F J K L N P Q R T U V Y Z
+	| 1 A M >
 @ app93
 [ prolonged |*1 prolounged prolongued prolouged prearranged long ]
 	< 0 A C K L M N R T U V Y
@@ -439,9 +439,9 @@
 	< 0 A B C E F J K L M N P Q T U V Y Z
 	| 1 R >
 @ app100
-[ margins |*1 margin corners ]
-	< 0 A M
-	| 1 B C E F J K L N P Q R T V Y Z
+[ margin |*1 margins corners ]
+	< 0 B C E F J K L N P Q R T V Y Z
+	| 1 A M
 	| 2 U >
 @ app101
 [ the |*1 – ]
@@ -484,11 +484,11 @@
 	< 0 A B E F J K L M N P Q R T U V Y Z
 	| 1 C >
 @ app111
-[ the |*1 our owr owe – ]
-	< 0 A M
-	| 1 B E F J K N P R T U V Y Z
-	| 2 L
-	| 3 Q
+[ our |*1 owr owe the – ]
+	< 0 B E F J K N P R T U V Y Z
+	| 1 L
+	| 2 Q
+	| 3 A M
 	| 4 C >
 @ app112
 [ land |*1 lad – ]
@@ -500,12 +500,12 @@
 	< 0 A B E F J K L M N P Q R T U V Y Z
 	| 1 C >
 @ app114
-[ scholar |*1 scholer xlider schools scholor – ]
+[ scholar |*1 scholer scholor schools xlider – ]
 	< 0 A B K L M P R T V Y Z
 	| 1 E F J
-	| 2 N
+	| 2 U
 	| 3 Q
-	| 4 U
+	| 4 N
 	| 5 C >
 @ app115
 [ we.are |*1 – ]
@@ -549,9 +549,9 @@
 	| 1 Q
 	| 2 Z >
 @ app124
-[ volumn |*1 volume ]
-	< 0 A M
-	| 1 B C E F J K L N P Q R T U V Y Z >
+[ volume |*1 volumn ]
+	< 0 B C E F J K L N P Q R T U V Y Z
+	| 1 A M >
 @ app125
 [ and |*1 – ]
 	< 0 B C K P R T U V Y Z
@@ -566,23 +566,23 @@
 	< 0 A B C E F J K L N P Q R T U V Y Z
 	| 1 M >
 @ app128
-[ quartrefoil |*1 guatrefoil quatrefoil guartrefoil quatrefoel quaterfoil greatrefoil quatre.foil ]
+[ quartrefoil |*1 guartrefoil quatrefoil guatrefoil quatre.foil quatrefoel greatrefoil quaterfoil ]
 	< 0 A
-	| 1 B
+	| 1 M
 	| 2 C E F J K L P T U V Y
-	| 3 M
-	| 4 N
-	| 5 Q
+	| 3 B
+	| 4 Z
+	| 5 N
 	| 6 R
-	| 7 Z >
+	| 7 Q >
 @ app_s10a
 [ sentence.10a |*1 – ]
 	< 0 A B C E F J K M P R T U V Y Z
 	| 1 L N Q >
 @ app129
-[ the |*1 then ]
-	< 0 A M
-	| 1 B C E F J K P R T U V Y Z >
+[ then |*1 the ]
+	< 0 B C E F J K P R T U V Y Z
+	| 1 A M >
 @ app130
 [ wet |*1 wit ]
 	< 0 A B C F J K M P R T U V Y Z
@@ -596,11 +596,11 @@
 	< 0 A B C E F J K M P R T U Y Z
 	| 1 V >
 @ app133
-[ vellum |*1 parchment welling vellin ]
+[ vellum |*1 welling vellin parchment ]
 	< 0 A B C K L M P Q R T U Y Z
-	| 1 E F J
-	| 2 N
-	| 3 V >
+	| 1 N
+	| 2 V
+	| 3 E F J >
 @ app134
 [ covered |*1 – ]
 	< 0 A B E F J K L M N P Q R T U V Y Z
@@ -664,9 +664,10 @@
 	< 0 A B C E F J K M N P Q R T U V Y Z
 	| 1 L >
 @ app148
-[ string |*1 sting ]
-	< 0 A C M U
-	| 1 B E F J K L N P Q R T V Y Z >
+[ spring |*1 string sting ]
+	< 0 
+	| 1 A C M U
+	| 2 B E F J K L N P Q R T V Y Z >
 @ app149
 [ biting |*1 beting ]
 	< 0 A B C E F J K L M P Q R T U V Y Z
@@ -705,16 +706,16 @@
 	< 0 A B C E F J K L M P R T U V Y Z
 	| 1 N Q >
 @ app158
-[ year |*1 month her toe – ]
-	< 0 B K R T U V Z
-	| 1 C F P Y
+[ month |*1 year her toe – ]
+	< 0 C F P Y
+	| 1 B K R T U V Z
 	| 2 N
 	| 3 Q
 	| 4 A E J L M >
 @ app159
-[ mouth |*1 – ]
-	< 0 A E J L M N Q
-	| 1 B C F K P R T U V Y Z >
+[ – |*1 mouth ]
+	< 0 B C F K P R T U V Y Z
+	| 1 A E J L M N Q >
 @ app160
 [ so |*1 to ]
 	< 0 A C E F J K L M N P Q R T V Y Z
@@ -733,10 +734,10 @@
 	< 0 A B C E F J K L M N P R T U V Y Z
 	| 1 Q >
 @ app164
-[ too |*1 had – ]
-	< 0 B
-	| 1 M
-	| 2 A C E F J K L N P Q R T U V Y Z >
+[ – |*1 too had ]
+	< 0 A C E F J K L N P Q R T U V Y Z
+	| 1 B
+	| 2 M >
 @ app165
 [ has |*1 – ]
 	< 0 A B C E F J K L N P Q R T U V Y Z
@@ -750,9 +751,9 @@
 	< 0 A B C F J K L M N P Q R T U V Y Z
 	| 1 E >
 @ app168
-[ resist |*1 resists resit reset ]
-	< 0 A E F J M Q
-	| 1 B C K P R T U V Y Z
+[ resists |*1 resist resit reset ]
+	< 0 B C K P R T U V Y Z
+	| 1 A E F J M Q
 	| 2 L
 	| 3 N >
 @ app169

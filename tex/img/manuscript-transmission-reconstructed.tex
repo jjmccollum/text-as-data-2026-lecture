@@ -1,0 +1,26 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams} % Include the style file containing the code defining the structure and style of the document
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.5cm]
+	\node[circle, draw=black, dashed, line width=1pt, inner sep=0pt, opacity=0.5] (scroll_1) at (0,2) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node[circle, draw=black, dashed, line width=1pt, inner sep=0pt, opacity=0.5] (scroll_2) at (0,0) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node (scroll_3) at (-2,-2) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node[circle, draw=black, dashed, line width=1pt, inner sep=0pt, opacity=0.5] (scroll_4) at (0,-2) {\includegraphics[width=1cm]{../img/scroll-icon.png}};
+	\node[circle, draw=black, dashed, line width=1pt, inner sep=0pt, opacity=0.5] (book_1) at (-2,-4) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_2) at (2,-4) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_3) at (-3,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_5) at (-1,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_6) at (0,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\node (book_9) at (3,-6) {\includegraphics[width=1cm]{../img/book-icon.png}};
+	\draw (scroll_1) edge[directed] (scroll_2);
+	\draw (scroll_2) edge[directed] (scroll_3);
+	\draw (scroll_2) edge[directed] (scroll_4);
+	\draw (scroll_2) edge[directed] (book_2);
+	\draw (scroll_4) edge[directed] (book_1);
+	\draw (scroll_4) edge[directed] (book_6);
+	\draw (book_1) edge[directed] (book_3);
+	\draw (book_1) edge[directed] (book_5);
+	\draw (book_2) edge[directed] (book_9);
+\end{tikzpicture}
+\end{document}

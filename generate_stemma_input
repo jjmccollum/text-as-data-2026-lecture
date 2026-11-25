@@ -1,0 +1,2 @@
+teiphy --format stemma xml/class_tradition_apparatus.xml stemma/class_tradition
+teiphy --format stemma -t defective -t orthographic -t subreading xml/class_tradition_apparatus_jjmccollum.xml stemma/class_tradition_jjmccollum

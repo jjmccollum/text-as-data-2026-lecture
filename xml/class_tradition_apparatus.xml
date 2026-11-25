@@ -272,7 +272,10 @@
 						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">distributes</rdg>
 						<rdg n="2" wit="#A #M">distribute</rdg>
 					</app> 
-          a 
+          a 		
+		  			<!-- JJM: "A great multitude" is a common phrase in the English translation of the Gospels,
+					and perhaps for this reason, it became idiomatic in English despite its redundancy.
+					Trascriptionally, the word could have been added as an assimilation to this idiomatic usage. -->
 					<app xml:id="app45">
 						<rdg n="1" type="om" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #V #Y #Z"/>
 						<rdg n="2" wit="#R #U">great</rdg>
@@ -394,7 +397,8 @@
 					it gives the phrase the sense, "the act of closing (or the clothing, referring to the binding) to which the book is accustomed."
 					Meanwhile "wanted" suggests that the book itself desires to be closed.
 					Intrinsically, either reading makes sense in the context.
-					Transcriptionally, it seems more likely that a later scribe would read the older word "wonted" as the more common word "wanted". -->
+					Transcriptionally, it seems more likely that a later scribe would read the older word "wonted" as the more common word "wanted",
+					though we cannot rule out an early change from "wanted" to "wonted" by a confusion of similar sounds. -->
 					<app xml:id="app64">
 						<rdg n="1" wit="#A #M">wonted</rdg>
 						<rdg n="2" wit="#C #P">wontend</rdg>
@@ -406,6 +410,9 @@
 						<rdg n="2" wit="#A #C #M #P">clothing</rdg>
 					</app> 
           and 
+		  			<!-- JJM: Another even split of the evidence. 
+					Intrinsically, "at length" (an adverbial phrase) makes much more sense than the noun phrase "the length."
+					If the author had written "the length," what length is being abandoned? -->
 					<app xml:id="app66">
 						<rdg n="1" wit="#C #K #P #R #T #U #V #Y #Z">at</rdg>
 						<rdg n="2" wit="#A #B #E #F #J #L #M #N #Q">the</rdg>
@@ -508,6 +515,7 @@
           that are left
         </s>
         <s n="7">
+					<!-- JJM: "Aye" is the more archaic form; the scribe of Z has likely modernized the text here. -->
 					<app xml:id="app85">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y">aye</rdg>
 						<rdg n="2" wit="#Z">yes</rdg>
@@ -541,8 +549,8 @@
 					</app> 
           and by a brief 
 					<app xml:id="app92">
-						<rdg n="1" wit="#A #M">nap</rdg>
-						<rdg n="2" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">spell</rdg>
+						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">spell</rdg>
+						<rdg n="2" wit="#A #M">nap</rdg>
 					</app> 
           of invites a <!-- JJM: A brief spell of what? Was a word dropped at a primitive stage? -->
 					<app xml:id="app93">
@@ -564,8 +572,12 @@
 						<rdg n="2" type="om" wit="#R"/>
 					</app> 
           of 
+		  			<!-- JJM: This passage is not describing how he produces wrinkles in the first place; 
+					the definite article "the" before "wrinkles" and the use of "folds back" indicates that the author is implying 
+					that the wrinkles are ones that the youth created when he slept on the open book, 
+					and this passage is describing the further damage he does to the book by trying to fix them. -->
 					<app xml:id="app96">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #Q #T #V #Y #Z">mending</rdg><!-- JJM: This passage is not describing how he produces wrinkles in the first place; the definite article "the" before "wrinkles" and the use of "folds back" indicates that the author is implying that the wrinkles are ones that the youth created when he slept on the open book, and this passage is describing the further damage he does to the book by trying to fix them. -->
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #Q #T #V #Y #Z">mending</rdg>
 						<rdg n="2" wit="#L #N">wending</rdg>
 						<rdg n="3" wit="#R #U">merding</rdg>
 					</app> 
@@ -583,12 +595,25 @@
 						<rdg n="2" wit="#R">fold</rdg>
 					</app> 
           back the 
+		  			<!-- JJM: Intrinsically, the singular "margin" and the plural "margins" both make sense here 
+					(the leaves all have a common margin),
+					but transcriptionally, a scribe could have been tempted to change the singular to the plural to agree with the number of "leaves" -->
 					<app xml:id="app100">
-						<rdg n="1" wit="#A #M">margins</rdg>
-						<rdg n="2" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #V #Y #Z">margin</rdg>
+						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #V #Y #Z">margin</rdg>
+						<rdg n="2" wit="#A #M">margins</rdg>
 						<rdg n="3" wit="#U">corners</rdg>
 					</app> 
           of the leaves to 
+		  			<!-- JJM: Intrinsically, the more idiomatic phrase in modern English is "to no small injury".
+					But "to the no small injury" is possible.
+					Specifically, the author could have intended "no small" as a parenthetical addition: "to the (no small) injury").
+					Transcriptionally, the other readings are easily explained as attempts to make sense of this unusual wording.
+					The common ancestor of C and P removed the word "the" to produce the standard wording "to no small injury."
+					The scribe of U did the same thing, but then went a step farther.
+					This scribe replaced the figure of speech "to no small injury" with a more direct phrase, "to great injury." 
+					The scribe of R, strangely, takes the reading "to the no small injury" and replaces "small" with "great." 
+					The resulting reading looks like nonsense (it weakens the author's argument); 
+					perhaps it was a conflation of the majority reading with the reading of U? -->
 					<app xml:id="app101">
 						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #Q #R #T #V #Y #Z">the</rdg>
 						<rdg n="2" type="om" wit="#C #P #U"/>
@@ -599,7 +624,7 @@
 					</app> 
 					<app xml:id="app103">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #V #Y #Z">small</rdg>
-						<rdg n="2" wit="#R #U">great</rdg><!-- JJM: Does U correct R here? -->
+						<rdg n="2" wit="#R #U">great</rdg>
 					</app> 
           injury of the 
 					<app xml:id="app104">
@@ -628,19 +653,28 @@
 						<rdg n="2" wit="#K #T #V">howers</rdg>
 					</app> 
           have 
+		  			<!-- JJM: With this imagery, the author is informing us that we've shifted from "winter's frost" to the spring.
+					In light of this shift, saying that the flowers have "appeared" makes perfect sense, because they were gone during the winter. 
+					The common ancestor of B, K, R ,T, U, V, and Z likely changed this to "opened" 
+					because the idea of flowers just appearing seemed odd. -->
 					<app xml:id="app109">
 						<rdg n="1" wit="#A #C #E #F #J #L #M #N #P #Q #Y">appeared</rdg>
 						<rdg n="2" wit="#B #K #R #T #U #V #Z">opened</rdg>
 					</app> 
+					<!-- JJM: Only C omits this phrase. Intrinsically, the phrase makes explicit what the author no doubt means
+					(the seasons have different characteristics in different places, 
+					but "in our land," the change from winter to spring is like this).
+					Transcriptionally, the longer reading could be an early gloss, but the shorter reading could have arisen by a skip of the eye
+					from the "d" of the previous word to that of "land." -->
 					<app xml:id="app110">
 						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">in</rdg>
 						<rdg n="2" type="om" wit="#C"/>
 					</app> 
 					<app xml:id="app111">
-						<rdg n="1" wit="#A #M">the</rdg>
-						<rdg n="2" wit="#B #E #F #J #K #N #P #R #T #U #V #Y #Z">our</rdg>
-						<rdg n="3" wit="#L">owr</rdg>
-						<rdg n="4" wit="#Q">owe</rdg>
+						<rdg n="1" wit="#B #E #F #J #K #N #P #R #T #U #V #Y #Z">our</rdg>
+						<rdg n="2" wit="#L">owr</rdg>
+						<rdg n="3" wit="#Q">owe</rdg>
+						<rdg n="4" wit="#A #M">the</rdg>
 						<rdg n="5" type="om" wit="#C"/>
 					</app> 
 					<app xml:id="app112">
@@ -656,9 +690,9 @@
 					<app xml:id="app114">
 						<rdg n="1" wit="#A #B #K #L #M #P #R #T #V #Y #Z">scholar</rdg>
 						<rdg n="2" wit="#E #F #J">scholer</rdg>
-						<rdg n="3" wit="#N">xlider</rdg>
+						<rdg n="3" wit="#U">scholor</rdg>
 						<rdg n="4" wit="#Q">schools</rdg>
-						<rdg n="5" wit="#U">scholor</rdg>
+						<rdg n="5" wit="#N">xlider</rdg>
 						<rdg n="6" type="om" wit="#C"/>
 					</app> 
 					<app xml:id="app115">
@@ -706,8 +740,8 @@
 					</app> 
           his 
 					<app xml:id="app124">
-						<rdg n="1" wit="#A #M">volumn</rdg>
-						<rdg n="2" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">volume</rdg>
+						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">volume</rdg>
+						<rdg n="2" wit="#A #M">volumn</rdg>
 					</app> 
           <!-- JJM: The next few variants produce a nearly even split in the tradition! 
           In B, C, K, P, R, T, U, V, Y, and Z, the sequence has four items in two symmetric phrases: "with violets and primroses, with roses and quatrefoil".
@@ -732,15 +766,17 @@
 						<rdg n="2" wit="#M">voses</rdg>
 					</app> 
           and 
+		  			<!-- JJM: Archaic spellings of the word "quatrefoil" include "quarterfoil" and "quaterfoil."
+					Transcriptionally, modernization to the spelling "quatrefoil" is more likely than the adoption of an archaizing spelling. -->
 					<app xml:id="app128">
 						<rdg n="1" wit="#A">quartrefoil</rdg>
-						<rdg n="2" wit="#B">guatrefoil</rdg>
+						<rdg n="2" wit="#M">guartrefoil</rdg>
 						<rdg n="3" wit="#C #E #F #J #K #L #P #T #U #V #Y">quatrefoil</rdg>
-						<rdg n="4" wit="#M">guartrefoil</rdg>
-						<rdg n="5" wit="#N">quatrefoel</rdg>
-						<rdg n="6" wit="#Q">quaterfoil</rdg>
+						<rdg n="4" wit="#B">guatrefoil</rdg>
+						<rdg n="5" wit="#Z">quatre foil</rdg>
+						<rdg n="6" wit="#N">quatrefoel</rdg>
 						<rdg n="7" wit="#R">greatrefoil</rdg>
-						<rdg n="8" wit="#Z">quatre foil</rdg>
+						<rdg n="8" wit="#Q">quaterfoil</rdg>
 					</app>
         </s>
         <app xml:id="app_s10a" type="sentence">
@@ -749,8 +785,8 @@
         </app>
         <s n="10a">
 					<app xml:id="app129">
-						<rdg n="1" wit="#A #M">the</rdg>
-						<rdg n="2" wit="#B #C #E #F #J #K #P #R #T #U #V #Y #Z">then</rdg>
+						<rdg n="1" wit="#B #C #E #F #J #K #P #R #T #U #V #Y #Z">then</rdg>
+						<rdg n="2" wit="#A #M">the</rdg>
 					</app> 
           he will use his 
 					<app xml:id="app130">
@@ -771,9 +807,9 @@
           then he will thump the white 
 					<app xml:id="app133">
 						<rdg n="1" wit="#A #B #C #K #L #M #P #Q #R #T #U #Y #Z">vellum</rdg>
-						<rdg n="2" wit="#E #F #J">parchment</rdg>
-						<rdg n="3" wit="#N">welling</rdg>
-						<rdg n="4" wit="#V">vellin</rdg>
+						<rdg n="2" wit="#N">welling</rdg>
+						<rdg n="3" wit="#V">vellin</rdg>
+						<rdg n="4" wit="#E #F #J">parchment</rdg>
 					</app> 
           with gloves 
 					<app xml:id="app134">
@@ -846,15 +882,24 @@
 						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Q #R #T #U #V #Y #Z">the</rdg>
 						<rdg n="2" wit="#L">te</rdg>
 					</app> 
+					<!-- JJM: Assuming that the author is describing the scholar's overreaction to a bug bite
+					(which itself seems to be his way of evoking the change from spring to summer),
+					"sting" seems more appropriate than "string" here.
+					Transcriptionally, "string" could have arisen as an absentminded replacement, 
+					though a correction of "string" to "sting" based on the context would also be common. 
+					Alternatively, there could have been a primitive error from an original "spring" to "string", 
+					which was subsequently corrected to "sting." -->
 					<app xml:id="app148">
-						<rdg n="1" wit="#A #C #M #U">string</rdg>
-						<rdg n="2" wit="#B #E #F #J #K #L #N #P #Q #R #T #V #Y #Z">sting</rdg>
+						<rdg n="1" type="conj" wit="">spring</rdg>
+						<rdg n="2" wit="#A #C #M #U">string</rdg>
+						<rdg n="3" wit="#B #E #F #J #K #L #N #P #Q #R #T #V #Y #Z">sting</rdg>
 					</app> 
           of the 
 					<app xml:id="app149">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">biting</rdg>
 						<rdg n="2" wit="#N">beting</rdg>
 					</app> 
+					<!-- JJM: "flee" and "fle" are archaic spellings of "flea"; the reading of Y is probably a modernization. -->
 					<app xml:id="app150">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">flee</rdg>
 						<rdg n="2" wit="#Y">flea</rdg>
@@ -888,20 +933,26 @@
 						<rdg n="2" wit="#Q">heavily sluit</rdg>
 					</app> 
           for 
+		  			<!-- JJM: How long is the book left open? 
+					Intrinsically, "for another month" seems more likely than "for another year," 
+					because students are not out of school for a full year. 
+					Transcriptionally, a scribe might have replaced "month" with "year"
+					because they thought that a longer period of time would be required for the book to become so dusty.
+					Meanwhile, the nonsensical reading "mouth" likely arose from a graphical confusion of "n" for "u." -->
 					<app xml:id="app157">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #R #T #U #V #Y #Z">another</rdg>
 						<rdg n="2" wit="#N #Q">and</rdg>
 					</app> 
 					<app xml:id="app158">
-						<rdg n="1" wit="#B #K #R #T #U #V #Z">year</rdg>
-						<rdg n="2" wit="#C #F #P #Y">month</rdg>
+						<rdg n="1" wit="#C #F #P #Y">month</rdg>
+						<rdg n="2" wit="#B #K #R #T #U #V #Z">year</rdg>
 						<rdg n="3" wit="#N">her</rdg>
 						<rdg n="4" wit="#Q">toe</rdg>
 						<rdg n="5" type="om" wit="#A #E #J #L #M"/>
 					</app> 
 					<app xml:id="app159">
-						<rdg n="1" wit="#A #E #J #L #M #N #Q">mouth</rdg>
-						<rdg n="2" type="om" wit="#B #C #F #K #P #R #T #U #V #Y #Z"/>
+						<rdg n="1" type="om" wit="#B #C #F #K #P #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#A #E #J #L #M #N #Q">mouth</rdg>
 					</app> 
           until it is 
 					<app xml:id="app160">
@@ -923,9 +974,9 @@
 					</app> 
           that 
 					<app xml:id="app164">
-						<rdg n="1" wit="#B">too</rdg>
-						<rdg n="2" wit="#M">had</rdg>
-						<rdg n="3" type="om" wit="#A #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z"/>
+						<rdg n="1" type="om" wit="#A #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z"/>
+						<rdg n="2" wit="#B">too</rdg>
+						<rdg n="3" wit="#M">had</rdg>
 					</app> 
 					<app xml:id="app165">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">has</rdg>
@@ -942,8 +993,8 @@
 						<rdg n="2" wit="#E">is</rdg>
 					</app> 
 					<app xml:id="app168">
-						<rdg n="1" wit="#A #E #F #J #M #Q">resist</rdg>
-						<rdg n="2" wit="#B #C #K #P #R #T #U #V #Y #Z">resists</rdg>
+						<rdg n="1" wit="#B #C #K #P #R #T #U #V #Y #Z">resists</rdg>
+						<rdg n="2" wit="#A #E #F #J #M #Q">resist</rdg>
 						<rdg n="3" wit="#L">resit</rdg>
 						<rdg n="4" wit="#N">reset</rdg>
 					</app> 
@@ -951,6 +1002,8 @@
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">the</rdg>
 						<rdg n="2" wit="#Y">every</rdg>
 					</app> 
+					<!-- JJM: Intrinsically, "the effort to close it" make sense, while "the effect to close it" does not.
+					Transcriptionally, the nonsense reading could easily have arisen by a confusion of the sequences "or" for "ec" -->
 					<app xml:id="app170">
 						<rdg n="1" wit="#A #C #E #F #J #L #M #N #P #Q #Y">effort</rdg>
 						<rdg n="2" wit="#B #K #R #T #U #V #Z">effect</rdg>
