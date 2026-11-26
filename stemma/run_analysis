@@ -1,14 +1,11 @@
 export SEED="1337"
 export RET="4"
-rm START
-rm Sxx
-~/bin/prep class_tradition
-~/bin/stemma class_tradition a
-mv SOLN class_tradition_SOLN
-~/bin/soln class_tradition class_tradition_SOLN
+export CORR="1"
 rm START
 rm Sxx
 ~/bin/prep class_tradition_jjmccollum
-~/bin/stemma class_tradition_jjmccollum a
+~/bin/stemma class_tradition_jjmccollum
 mv SOLN class_tradition_jjmccollum_SOLN
 ~/bin/soln class_tradition_jjmccollum class_tradition_jjmccollum_SOLN
+~/bin/stemma class_tradition_jjmccollum b 10000
+mv b.BOOT class_tradition_jjmccollum.BOOT
