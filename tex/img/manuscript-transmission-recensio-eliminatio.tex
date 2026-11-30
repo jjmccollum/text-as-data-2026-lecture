@@ -1,0 +1,18 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams} % Include the style file containing the code defining the structure and style of the document
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.5cm]
+	\node (scroll_1) at (0,2) {};
+	\node (scroll_2) at (0,0) {};
+	\node (scroll_4) at (0,-2) {};
+	\node (book_1) at (-2,-4) {};
+	\node[extantWit, minimum size=0.75cm] (scroll_3) at (-3,-2) {a};
+	\node[extantWit, minimum size=0.75cm] (book_6) at (-1.8,-6) {b};
+	\node[extantWit, minimum size=0.75cm] (book_3) at (-0.6,-6) {c\textsubscript{1}};
+	\node[extantWit, minimum size=0.75cm] (book_5) at (0.6,-6) {c\textsubscript{2}};
+	\node[extantWit, minimum size=0.75cm] (book_2) at (1.8,-4) {d\textsubscript{1}};
+	\node[extantWit, minimum size=0.75cm, line width=2pt, draw=red] (book_9) at (3,-6) {d\textsubscript{2}};
+	\draw (book_2) edge[directed,  dashed, line width=2pt,draw=red] (book_9);
+\end{tikzpicture}
+\end{document}

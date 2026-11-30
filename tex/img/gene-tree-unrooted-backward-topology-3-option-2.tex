@@ -1,0 +1,27 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams} % Include the style file containing the code defining the structure and style of the document
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.5cm]
+	\node[witReading] (archetype) at (0,0) {\textgreek{ω}\\{\color{blue}\textgreek{hid}}};
+	\node[witReading] (alpha) at (-4,-2) {\textgreek{α}\\{\color{red}\textgreek{his}}};
+	\node[witReading] (beta) at (-4,-4) {\textgreek{β}\\{\color{red}\textgreek{his}}};
+	\node[witReading] (a) at (-8,-4) {a\\{\color{red}\textgreek{his}}};
+	\node[witReading] (gamma) at (-4,-6) {\textgreek{γ}\\{\color{red}\textgreek{his}}};
+	\node[witReading] (b1) at (0,-6) {b\textsubscript{1}\\{\color{blue}\textgreek{hid}}};
+	\node[witReading] (b2) at (4,-2) {b\textsubscript{2}\\{\color{blue}\textgreek{hid}}};
+	\node[witReading] (c1) at (-5,-8) {c\textsubscript{1}\\{\color{darkgreen}\textgreek{this}}};
+	\node[witReading] (c2) at (-3,-8) {c\textsubscript{2}\\{\color{red}\textgreek{his}}};
+	\draw (archetype) edge[directed] (alpha);
+	\path[decoration={markings, mark=at position .5  with {\node[transform shape] {|};}}] (archetype) edge[decorate] (alpha);
+	\draw (archetype) edge[directed] (b2);
+	\draw (alpha) edge[directed, decorate] (a);
+	\draw (alpha) edge[directed] (beta);
+	\draw (beta) edge[directed] (b1);
+	\path[decoration={markings, mark=at position .5  with {\node[transform shape] {|};}}] (beta) edge[decorate] (b1);
+	\draw (beta) edge[directed] (gamma);
+	\draw (gamma) edge[directed] (c1);
+	\path[decoration={markings, mark=at position .5  with {\node[transform shape] {|};}}] (gamma) edge[decorate] (c1);
+	\draw (gamma) edge[directed] (c2);
+\end{tikzpicture}
+\end{document}

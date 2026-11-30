@@ -1,0 +1,21 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams} % Include the style file containing the code defining the structure and style of the document
+
+\begin{document}
+\begin{tikzpicture}
+	\node (table) at (0,0) {
+		\begin{tabular}{c||c|c|c}
+			A & {\color{red}–} & {\color{gray}may remind him of what} & {\color{red}his} \\
+			\hline
+			B & {\color{red}–} & {\color{gray}may remind him of what} & {\color{darkgreen}this} \\
+			\hline
+			$\vdots$ & $\vdots$ & {\color{gray}$\vdots$} & $\vdots$ \\
+			\hline
+			U & {\color{darkgreen}that is the straw} & {\color{gray}may remind him of what} & {\color{blue}hid} \\
+			\hline
+			$\vdots$ & $\vdots$ & {\color{gray}$\vdots$} & $\vdots$ \\
+			Z & {\color{darkgreen}that is the straw} & {\color{gray}may remind him of what} & {\color{red}his}
+		\end{tabular}
+	};
+\end{tikzpicture}
+\end{document}

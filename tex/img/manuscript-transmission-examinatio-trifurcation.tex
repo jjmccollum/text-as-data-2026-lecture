@@ -1,0 +1,15 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams} % Include the style file containing the code defining the structure and style of the document
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.5cm]
+	\node (origin) at (0,4) {};
+	\node[witReading] (archetype) at (0,0) {\textgreek{ω}\\{\color{blue}``a cobbler's apron''}};
+	\node[witReading] (descendant_1) at (-4,-4) {\textgreek{α}\\{\color{red}``a butcher's apron''}};
+	\node[witReading] (descendant_2) at (0,-4) {\textgreek{β}\\{\color{blue}``a cobbler's apron''}};
+	\node[witReading] (descendant_3) at (4,-4) {\textgreek{γ}\\{\color{blue}``a cobbler's apron''}};
+	\draw (archetype) edge[directed] (descendant_1);
+	\draw (archetype) edge[directed] (descendant_2);
+	\draw (archetype) edge[directed] (descendant_3);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,28 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams} % Include the style file containing the code defining the structure and style of the document
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.5cm]
+	\node[hypotheticalWit, minimum size=0.75cm] (scroll_1) at (0,2) {Ω};
+	\node[hypotheticalWit, minimum size=0.75cm] (scroll_2) at (0,0) {ω};
+	\node[extantWit, minimum size=0.75cm] (scroll_3) at (-2,-2) {a};
+	\node[hypotheticalWit, minimum size=0.75cm] (scroll_4) at (0,-2) {β};
+	\node[hypotheticalWit, minimum size=0.75cm] (book_1) at (-2,-4) {γ};
+	\node[extantWit, minimum size=0.75cm] (book_2) at (2,-4) {d\textsubscript{1}};
+	\node[extantWit, minimum size=0.75cm] (book_3) at (-3,-6) {c\textsubscript{1}};
+	\node[extantWit, minimum size=0.75cm] (book_5) at (-1,-6) {c\textsubscript{2}};
+	\node[extantWit, minimum size=0.75cm] (book_6) at (0,-6) {b};
+	\node[extantWit, minimum size=0.75cm] (book_9) at (3,-6) {d\textsubscript{2}};
+	\draw (scroll_1) edge[directed] (scroll_2);
+	\draw (scroll_2) edge[directed] (scroll_3);
+	\draw (scroll_2) edge[directed] (scroll_4);
+	\draw (scroll_2) edge[directed] (book_2);
+	\draw (scroll_3) edge[directed, red, dashed] (book_1);
+	\draw (scroll_4) edge[directed] (book_1);
+	\draw (scroll_4) edge[directed] (book_6);
+	\draw (scroll_4) edge[directed, red, dashed] (book_9);
+	\draw (book_1) edge[directed] (book_3);
+	\draw (book_1) edge[directed] (book_5);
+	\draw (book_2) edge[directed] (book_9);
+\end{tikzpicture}
+\end{document}

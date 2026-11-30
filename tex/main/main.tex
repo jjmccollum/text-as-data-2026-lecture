@@ -62,6 +62,7 @@
 \usepackage{xcolor}
 \definecolor{bluesky}{HTML}{1185FE}
 \definecolor{orcid}{HTML}{A6CE39}
+\definecolor{darkgreen}{HTML}{008000}
 
 \hyphenation{}
 
@@ -94,7 +95,7 @@
 		\item Principles (9:30–10:30)
 		\begin{itemize}
 			\item What Is Textual Criticism? (And Why Should You Care?)
-			\item Classical Stemmatics (\textquote{Lachmann's} Method and Hort's Classes of Evidence)
+			\item Classical Stemmatics (\textquote{Lachmann's} Method and Types of Internal Evidence)
 			\item Computer-Assisted Approaches from Biology (Froger and Phylogenetics)
 			\item Questions
 		\end{itemize}
@@ -172,8 +173,8 @@
 					\item<1,2,3> For editions and translations, we want the author's work
 					\item<1,2,3> For reception history, we're interested in how the text was read and changed over time
 				\end{itemize}
-				\item<2,3> But the original and many other copies are lost
-				\item<3> So we try to reconstruct the tradition like we build a family tree: starting with the surviving relatives
+				\item<2,3> But the original and many other copies are lost, and all of the surviving copies contain \emph{variant readings} at which they disagree
+				\item<3> So we try to reconstruct the tradition like we build a family tree: starting with the surviving relatives based on their shared features
 				\begin{itemize}
 					\item<3> as completely as the evidence allows
 				\end{itemize}
@@ -189,10 +190,28 @@
 
 \begin{frame}[KUL-standard]
 	\frametitle{What Is Textual Criticism? (And Why Should You Care?)}
+	\begin{columns}[T]
+		\begin{column}{0.5\textwidth}
+			\begin{itemize}
+				\item<1,2> You use your text-critical muscles every time you read something carefully, and the practice of textual criticism helps you to exercise those muscles 
+				\item<2> You have almost certainly benefited from the work of textual critics in all of the reading you've done in your life
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.45\textwidth}
+			\centering
+			\only<2>{
+				\includegraphics[width=0.55\textwidth]{../img/holbein-erasmus-swag.jpg}\\
+				\footnotesize Source: Hans Holbein the Younger, \emph{Portrait of Erasmus of Rotterdam} (1523, modernized)
+			}
+		\end{column}
+	\end{columns}
+\end{frame}
+	
+\begin{frame}[KUL-standard]
+	\frametitle{What Is Textual Criticism? (And Why Should You Care?)}
 	\begin{itemize}
-		\item Your have already benefited from the work of textual critics in your reading
-		\item You already practice the principles of textual criticism more often than you might realize
-		\item You have firsthand experience in creating a textual tradition (which we'll explore later!)
+		\item<1,2> You have firsthand experience in creating a textual tradition (which we'll explore later!)
+		\item<2> \textbf{It's fun!}
 	\end{itemize}
 	\begin{center}
 		\includegraphics[width=0.075\textwidth]{../img/A_r.jpg}
@@ -231,6 +250,446 @@
 		\hspace{1em}
 		\includegraphics[width=0.075\textwidth]{../img/Z_r.jpg}
 	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Classical Stemmatics: \textquote{Lachmann's} Method}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			\begin{itemize}
+				\item<1,2,3,4> The classical approach to textual criticism is called \emph{stemmatics}, or \emph{Lachmann's method} (after philologist Karl Lachmann)
+				\item<2,3,4> Lachmann didn't invent the method, but he did popularize taking a scientific approach to textual criticism
+				\item<3,4> The scientific element is the \emph{stemma codicum} (family tree of manuscripts), which is a model of textual transmission
+				\item<4> Basic idea: construct it based on the textual problems with more obvious solutions, and then we can use it to help us solve the harder problems
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\includegraphics[width=0.65\textwidth]{../img/lachmann.png}\\
+			\footnotesize Source: \emph{Karl Lachmann, 1793–1851} (The New York Public Library)
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Classical Stemmatics: The Stemma}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			\begin{itemize}
+				\item<1,2,3,4,5,6> A representation of a work's transmission as we have reconstructed it
+				\item<2,3,4,5,6> Labels included for convenience:
+				\begin{itemize}
+					\item<3,4,5,6> \emph{Surviving manuscripts}: lowercase Latin letters
+					\item<4,5,6> \emph{Hypothetical ancestors} reconstructed from their children: lowercase Greek letters
+					\item<5,6> The \emph{archetype}, the earliest ancestor we can reconstruct from the surviving data: little \emph{omega} (\textgreek{ω})
+					\item<6> The \emph{origin}, the original work as it entered circulation: big \emph{omega} (\textgreek{Ω})
+				\end{itemize}
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<1>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-reconstructed.pdf}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma.pdf}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-extant-witnesses-highlighted.pdf}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-hypothetical-ancestors-highlighted.pdf}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-archetype-highlighted.pdf}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-origin-highlighted.pdf}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Classical Stemmatics: The Stemma}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			So how does this help us?
+			\begin{itemize}
+				\item<2,3,4,5> It lets us measure how valuable different manuscripts are for reconstructing the archetype
+				\item<3,4,5> The archetype starts with a weight of $1$, and every ancestor's weight is divided evenly between its children until we reach a surviving witness
+				\item<4,5> The surviving witnesses have a total weight of $1$ (because we can reconstruct the archetype from them)
+				\item<5> \emph{Descriptive codices} (surviving copies/descendants of other surviving manuscripts) are assigned a weight of $0$ because they contribute no new information
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<1,2>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma.pdf}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-majority-principle.pdf}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-majority-principle-extant-witnesses-highlighted.pdf}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-majority-principle-direct-copy-highlighted.pdf}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Classical Stemmatics: Building and Using a Stemma}
+	\begin{columns}[T]
+		\begin{column}{0.45\textwidth}
+			But how do you build a stemma, and how do you use it to restore the original text?
+			\begin{itemize}
+				\item<1> Paul Maas's \emph{Textkritik} (1927), translated in English by Barbara Flower (1958), is a well-illustrated and short (c.\ 50 pages!) handbook that remains one of the best introductions
+				\begin{itemize}
+					\item<1> You can access it for free on the Internet Archive!
+				\end{itemize}
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\includegraphics[height=2in]{../img/maas-textkritik.png}
+			\hfill
+			\includegraphics[height=2in]{../img/maas-flower-textual-criticism.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Classical Stemmatics: Building and Using a Stemma}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			Maas outlines two main steps, which can be divided into smaller ones:
+			\begin{enumerate}
+				\item<1,2,3,4,5> \textit{Recensio}: First, review the surviving manuscripts and build the stemma from the bottom up based on their clearest evidence
+				\begin{itemize}
+					\item<2,3,4,5> Eliminate descriptive codices (\textit{eliminatio})
+					\item<3,4,5> Then identify the relationships of the remaining witnesses on the basis of their \emph{shared errors}
+					\begin{itemize}
+						\item<3,4,5> variant readings that are clearly \emph{not original} (\textquote{errors})
+						\item<3,4,5> found \emph{only in those witnesses}
+						\item<3,4,5> unlikely to be coincidental agreements
+					\end{itemize}
+				\end{itemize}
+			\end{enumerate}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-recensio-start.pdf}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-recensio-eliminatio.pdf}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-recensio-reconstruction-1.pdf}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-recensio-reconstruction-2.pdf}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-recensio-reconstruction-3.pdf}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Classical Stemmatics: Building and Using a Stemma}
+	\begin{columns}[T]
+		\begin{column}{0.5\textwidth}
+			Maas outlines two main steps, which can be divided into smaller ones:
+			\begin{enumerate}
+				\setcounter{enumi}{1}
+				\item<1,2,3,4> \textit{Examinatio}: Using the stemma, we examine the readings at the archetype (\textgreek{ω}) and origin (\textgreek{Ω}) for originality
+				\begin{itemize}
+					\item<2,3,4> Start with the archetype
+					\item<3,4> If $> 2$ descendants, then the reading shared by the majority of its descendants is most likely
+					\item<4> If $2$ descendants (or if there's a tie), then we have to choose between the readings using our judgment (\textit{selectio})
+				\end{itemize}
+			\end{enumerate}
+		\end{column}
+		\begin{column}{0.45\textwidth}
+			\centering
+			\only<2,3>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-examinatio-trifurcation.pdf}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-examinatio-bifurcation.pdf}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Classical Stemmatics: Building and Using a Stemma}
+	\begin{columns}[c]
+		\begin{column}{0.5\textwidth}
+			Maas outlines two main steps, which can be divided into smaller ones:
+			\begin{enumerate}
+				\setcounter{enumi}{1}
+				\item<1,2,3,4,5,6> \textit{Examinatio}: Using the stemma, we examine the readings at the archetype (\textgreek{ω}) and origin (\textgreek{Ω}) for originality
+				\begin{itemize}
+					\item<2,3,4,5,6> Next, we ask if the reading of \textgreek{ω} is original or if there was a change between \textgreek{Ω} and \textgreek{ω}
+					\item<3,4,5,6> The former case is easy
+					\item<4,5,6> In the latter case, we have to make an educated guess about the original reading (\textit{divinatio})
+				\end{itemize}
+			\end{enumerate}
+		\end{column}
+		\begin{column}{0.45\textwidth}
+			\centering
+			\only<3>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-examinatio-trifurcation-origin.pdf}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-examinatio-divinatio.pdf}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/trelawney.png}\\Sort of like divination...}
+			\only<6>{\includegraphics[width=\textwidth]{../img/legilimency.png}\\...but sometimes, more like legilimency}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Classical Stemmatics: Types of Evidence}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			\emph{Selectio} and \emph{divinatio} are based on judgments about two different kinds of evidence about variant readings 
+			\begin{itemize}
+				\item<2,3,4> B.\ F.\ Westcott and F.\ J.\ A.\ Hort concisely described these two types of evidence in their groundbreaking edition of the New Testament
+				\begin{enumerate}
+					\item<3,4> \emph{Intrinsic probability}: what \textbf{the author} was likely to write based on their argument, their style, and general usage in their day
+					\item<4> \emph{Transcriptional probability}: how \textbf{scribes and readers} would likely change the text based on their habits, interpretations, and changing usage over time
+				\end{enumerate}
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<2>{\includegraphics[width=\textwidth]{../img/westcott-hort-original.png}}
+			\only<3,4>{\includegraphics[width=\textwidth]{../img/westcott-hort-bookends.pdf}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Classical Stemmatics: Types of Evidence}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			\begin{itemize}
+				\item<1,2,3> Westcott and Hort gave a broader breakdown of evidence that fits nicely in the model of the stemma:
+				\begin{itemize}
+					\item<2,3> \emph{Internal evidence} is about the readings themselves: which ones are most likely at the {\color{red}\textbf{origin}} (intrinsic probability) and how they change along the {\color{darkgreen}\textbf{branches}} of the tree (transcriptional probability)
+					\item<3> \emph{External evidence} is about the {\color{blue}\textbf{manuscripts}} that preserve the readings: their dates, their places of origin, their physical features, and their textual relationships
+				\end{itemize}
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-evidence-overlay.pdf}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Computer-Assisted Approaches: Phylogenetics}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			In the twentienth century, textual critics considered how the time-consuming task of constructing the stemma could be done automatically
+			\begin{itemize}
+				\item In practice, shared readings that are obvious errors and obviously not coincidental are rare
+				\item Human judgments about which readings are \textquote{significant} are not always accurate or consistent
+				\item What if a computer could take all of the evidence into account, and human judgments could be made after this?
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\includegraphics[width=0.4\textwidth]{../img/manuscript-transmission-recensio-reconstruction-1.pdf}
+			\hfill
+			\raisebox{5mm}{$\Rightarrow$}
+			\hfill
+			\includegraphics[width=0.4\textwidth]{../img/manuscript-transmission-recensio-reconstruction-2.pdf}\\
+			\raisebox{5mm}{$\Rightarrow$}
+			\hspace{1em}
+			\includegraphics[width=0.4\textwidth]{../img/manuscript-transmission-recensio-reconstruction-3.pdf}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Computer-Assisted Approaches: Phylogenetics}
+	\begin{columns}[c]
+		\begin{column}{0.65\textwidth}
+			In 1968, Benedictine monk Jacques Froger, developing ideas of fellow Benedictine monk Henri Quentin, described how this could be done in two steps:
+			\begin{enumerate}
+				\item<2,3> The computer finds the \emph{enchaînement} (an unoriented stemma) by searching over the many possibilities and finding the pattern that best accounts for the external evidence
+				\item<3> Then the textual critic orients the stemma, selecting the placement of the root (archetype and origin) belong based on their evaluation of the internal evidence
+			\end{enumerate}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<1>{\includegraphics[width=0.75\textwidth]{../img/froger-la-critique-des-textes.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/stemma-unrooted.pdf}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/stemma-unrooted-potential-roots.pdf}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Phylogenetics: Finding the Best Unoriented Stemma}
+	But how does a computer determine how well an unoriented stemma accounts for the external evidence?
+	\begin{itemize}
+		\item<1,2,3,4> By borrowing ideas from biology!
+		\item<2,3,4> We treat the collation like a DNA sequence alignment: manuscripts = species, variation units = sites, variant readings = nucleotides
+	\end{itemize}
+	\begin{center}
+		\only<2>{\includegraphics[width=0.5\textwidth]{../img/sequence-alignment.jpg}}
+		\only<3>{\includegraphics[width=0.5\textwidth]{../img/variation-units.png}}
+		\only<4>{\includegraphics[scale=1]{../img/variation-units-aligned.pdf}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Phylogenetics: Finding the Best Unoriented Stemma}
+	\begin{itemize}
+		\item<1,2,3,4> Find the minimum number of changes in the stemma for each variation unit independently
+		\item<2,3,4> Place the archetype anywhere (it is arbitrary), then do a forward pass from the bottom-up and a backward pass from the top down to infer the readings of the lost ancestors
+	\end{itemize}
+	\begin{center}
+		\only<2>{\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-forward-topology-1.pdf}\hfill\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-forward-topology-2.pdf}}
+		\only<3>{\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-backward-topology-1-option-1.pdf}\hfill\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-backward-topology-2-option-1.pdf}}
+		\only<4>{\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-backward-topology-1-option-2.pdf}\hfill\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-backward-topology-2-option-2.pdf}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Phylogenetics: Finding the Best Unoriented Stemma}
+	\begin{itemize}
+		\item<1,2,3> Different stemmata can have different costs
+	\end{itemize}
+	\begin{center}
+		\only<1>{\raisebox{10mm}{\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-forward-topology-1.pdf}}\hfill\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-forward-topology-3.pdf}}
+		\only<2>{\raisebox{10mm}{\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-backward-topology-1-option-1.pdf}}\hfill\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-backward-topology-3-option-1.pdf}}
+		\only<3>{\raisebox{10mm}{\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-backward-topology-1-option-2.pdf}}\hfill\includegraphics[width=0.45\textwidth]{../img/gene-tree-unrooted-backward-topology-3-option-2.pdf}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Phylogenetics: Finding the Best Unoriented Stemma}
+	\begin{itemize}
+		\item For each stemma we check, we do this for all variation units and add up the results
+	\end{itemize}
+	\begin{center}
+		\includegraphics[scale=0.4]{../img/gene-tree-unrooted-site-1.pdf}
+		\raisebox{14mm}{$+$}
+		\includegraphics[scale=0.4]{../img/gene-tree-unrooted-site-2.pdf}
+		\raisebox{14mm}{$+$}
+		\includegraphics[scale=0.4]{../img/gene-tree-unrooted-site-3.pdf}
+		\raisebox{14mm}{$+$}
+		\includegraphics[scale=0.4]{../img/gene-tree-unrooted-site-4.pdf}
+		\raisebox{14mm}{$=$}
+		\includegraphics[scale=0.4]{../img/stemma-unrooted-branch-lengths.pdf}
+	\end{center}
+	\begin{itemize}
+		\item We swap around the branches of one stemma until we get another with a lower cost
+		\item If we can't improve the cost, we save the current best and start again at a random stemma
+	\end{itemize}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Phylogenetics: Orienting the Stemma}
+	Next, we have to place the root somewhere on the best-found stemma
+	\begin{itemize}
+		\item Here, knowledge of manuscript features and judgments about readings are important
+	\end{itemize}
+	\begin{center}
+		\only<1>{
+			\raisebox{3mm}{\includegraphics[scale=0.5]{../img/stemma-unrooted-potential-roots-option-1.pdf}}
+			\hspace{1em}
+			\raisebox{21mm}{\color{black}\LARGE$\Rightarrow$}
+			\hspace{1em}
+			\includegraphics[scale=0.5]{../img/stemma-rooted-option-1.pdf}
+		}
+		\only<2>{
+			\raisebox{3mm}{\includegraphics[scale=0.5]{../img/stemma-unrooted-potential-roots-option-2.pdf}}
+			\hspace{1em}
+			\raisebox{21mm}{\color{black}\LARGE$\Rightarrow$}
+			\hspace{1em}
+			\includegraphics[scale=0.5]{../img/stemma-rooted-option-2.pdf}
+		}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Phylogenetics: Orienting the Stemma}
+	\begin{itemize}
+		\item The root should be on a branch where the earliest reading is sometimes on either side
+		\item We use \textit{selectio} and \textit{divinatio} (with internal evidence) to determine the earliest readings
+	\end{itemize}
+	\begin{center}
+		\includegraphics[scale=0.5]{../img/stemma-rooted-option-1.pdf}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\begin{center}
+		{\color{KUL-BLUE}\Huge Questions?}\\
+		\vspace{\baselineskip}
+		\includegraphics[width=0.3333\textwidth]{../img/holbein-erasmus-swag.jpg}\\
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}	
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			\begin{itemize}
+				\item<1,2,3,4> Classical stemmatics and standard phylogenetic approaches assume that we are dealing with a \emph{closed tradition}, meaning that all branches of the stemma develop independently of one another
+				\item<2,3,4> In biological terms, all manuscripts in a closed tradition reproduce asexually (\textquote{by budding})
+				\item<3,4> But this is not always true in practice
+				\item<4> It is also possible for a tradition to be \emph{open}, so that a manuscript can have more than one parent
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<1,2,3>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma.pdf}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-contamination.pdf}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}	
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			Manuscripts can have sex for various reasons and in various ways
+			\begin{itemize}
+				\item<1,2,3,4,5,6> A manuscript can be copied from multiple exemplars
+				\begin{itemize}
+					\item<2,3,4,5,6> If one exemplar is missing part of the text
+					\item <3,4,5,6> If a scribe is comparing and combining features from multiple sources
+				\end{itemize}
+				\item<4,5,6> An exemplar can be corrected against a different source, and the correction can be copied into a new manuscript
+				\item<5,6> A scribe might remember a popular or preferred text from a different manuscript
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<2>{\includegraphics[width=\textwidth]{../img/contamination-block-mixture.pdf}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/contamination-exemplar-comparison.pdf}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/contamination-correction.pdf}}
+			\only<5>{
+				\includegraphics[width=0.75\textwidth]{../img/silva-lake.jpg}
+				\footnotesize Source: \emph{Silva Tipple New Lake (1898–1983)} (Smithsonian Institution Archives)
+			}
+			\only<6>{\fbox{\includegraphics[width=0.75\textwidth]{../img/lake-family-pi.png}}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}	
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			\begin{itemize}
+				\item<1,2,3,4> When manuscripts inherit readings from multiple sources, they can share common errors with different sets of relatives
+				\item<2,3,4> In classical stemmatics, this means we can't build the stemma using common errors
+				\item<3,4> In phylogenetics, mixture can make \textquote{later} witnesses look \textquote{earlier} than they are
+				\item<4> Easier to catch if we know a manuscript's ancestor, harder if we don't
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<1,2,3,4>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-contamination.pdf}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}	
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			Textual critics have long been aware of this problem
+			\begin{itemize}
+				\item<1,2,3,4> Westcott and Hort argued this \emph{contamination} of sources made a traditional stemmatic reconstruction of the New Testament impossible
+				\item<2,3,4> Maas: \textquote{\emph{Gegen die Kontamination ist noch kein Kraut gewachsen}}
+				\item<3,4> \phantom{Maas:} \textquote{No specific has yet been discovered against contamination}
+				\item<4> This traditional negative terminology reflects the frustration of textual critics, though it has been critiqued
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<1>{\includegraphics[width=\textwidth]{../img/westcott-hort-original.png}}
+			\only<2>{\includegraphics[height=2in]{../img/maas-textkritik.png}}
+			\only<3>{\includegraphics[height=2in]{../img/maas-flower-textual-criticism.png}}
+			\only<4>{\includegraphics[height=2in]{../img/lin-the-erotic-life-of-manuscripts.png}}
+		\end{column}
+	\end{columns}
 \end{frame}
 
 \end{document}

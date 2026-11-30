@@ -1,0 +1,24 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams} % Include the style file containing the code defining the structure and style of the document
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.5cm]
+	\node[witReading] (archetype) at (0,0) {\textgreek{ω}\\\{{\color{red}\textgreek{his}}\}};
+	\node[witReading] (alpha) at (-4,-2) {\textgreek{α}\\\{{\color{red}\textgreek{his}}, {\color{blue}\textgreek{hid}}\}};
+	\node[witReading] (gamma) at (4,-2) {\textgreek{γ}\\\{{\color{red}\textgreek{his}}, {\color{darkgreen}\textgreek{this}}\}};
+	\node[witReading] (a) at (-6,-4) {a\\\{{\color{red}\textgreek{his}}\}};
+	\node[witReading] (beta) at (-2,-4) {\textgreek{β}\\\{{\color{blue}\textgreek{hid}}\}};
+	\node[witReading] (c1) at (2,-4) {c\textsubscript{1}\\\{{\color{darkgreen}\textgreek{this}}\}};
+	\node[witReading] (c2) at (6,-4) {c\textsubscript{2}\\\{{\color{red}\textgreek{his}}\}};
+	\node[witReading] (b1) at (-3,-6) {b\textsubscript{1}\\\{{\color{blue}\textgreek{hid}}\}};
+	\node[witReading] (b2) at (-1,-6) {b\textsubscript{2}\\\{{\color{blue}\textgreek{hid}}\}};
+	\draw (archetype) edge[directed] (alpha);
+	\draw (archetype) edge[directed] (gamma);
+	\draw (alpha) edge[directed] (a);
+	\draw (alpha) edge[directed] (beta);
+	\draw (beta) edge[directed] (b1);
+	\draw (beta) edge[directed] (b2);
+	\draw (gamma) edge[directed] (c1);
+	\draw (gamma) edge[directed] (c2);
+\end{tikzpicture}
+\end{document}

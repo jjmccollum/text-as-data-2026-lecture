@@ -1,0 +1,12 @@
+\documentclass[tikz]{standalone}
+\usepackage{../sty/phylogenetic-diagrams}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.5cm]
+	\node[extantWit] (ancestor_1) at (-2,0) {α\textsubscript{1}};
+	\node[extantWit] (ancestor_2) at (2,0) {α\textsubscript{2}};
+	\node[extantWit] (descendant) at (0,-4) {δ};
+	\draw[directed] (ancestor_1) -- (descendant) node [midway, above, sloped] () {first half};
+	\draw[directed] (ancestor_2) -- (descendant) node [midway, above, sloped] () {second half};
+\end{tikzpicture}
+\end{document}
