@@ -692,4 +692,97 @@
 	\end{columns}
 \end{frame}
 
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}
+	How can we detect mixture of sources in a tradition?
+	\begin{itemize}
+		\item In cases where a scribe changes sources partway through copying, we can use a \textquote{sliding window} approach with the manuscript's agreements with other manuscripts to find where the change occurred
+	\end{itemize}
+	\begin{center}
+		\includegraphics[width=0.3\textwidth]{../img/maximum-chi-squared-1.png}
+		\hspace{1em}
+		\includegraphics[width=0.3\textwidth]{../img/maximum-chi-squared-2.png}\\
+		\footnotesize Source: Wendy J. Phillips-Rodriguez, Christopher J. Howe, and Heather F. Windram, \textquote{Chi-Squares and the Phenomenon of \enquote{Change of Exemplar} in the Dyūtaparvan}, in \emph{Sanskrit Computational Linguistics}, ed. Gérard Huet, Amba Kulkarni, and Peter Scharf, Lecture Notes in Computer Science 5402 (Berlin: Springer, 2009)
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}
+	How can we detect mixture of sources in a tradition?
+	\begin{columns}[T]
+		\begin{column}{0.45\textwidth}
+			\begin{itemize}
+				\item<1,2,3> Changes that make a manuscript agree with a popular text are easy to detect when we know the popular text
+				\item<2,3> Ignore agreements with the popular text when we look for common errors
+				\item<3> No need to look for a specific source, as there may not be a single manuscript responsible for the popular readings
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\centering
+			\includegraphics[height=2in]{../img/lake-codex-1-of-the-gospels-and-its-allies.png}
+			\includegraphics[height=2in]{../img/lake-and-lake-family-13.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			How can we detect mixture of sources in a tradition?	
+			\begin{itemize}
+				\item<1,2,3,4> Correction or production involving a specific and distinct source is harder to detect
+				\item<2,3,4> We can model these events with additional branches in the stemma
+				\item<3,4> But finding the lowest-cost stemma in the usual way and then adding branches to it doesn't work
+				\item<4> Our construction of the stemma has to involve checking for witnesses that might have multiple ancestors 
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<1>{
+				\includegraphics[width=0.65\textwidth]{../img/contamination-exemplar-comparison.pdf}\\
+				\vfill
+				\includegraphics[width=0.65\textwidth]{../img/contamination-correction.pdf}
+			}
+			\only<2,3,4>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-contamination.pdf}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}
+	One approach to reconstructing a tradition with multiple transmissional pathways is the \emph{NeighborNet} algorithm
+	\begin{itemize}
+		\item<1,2> A variant reading produces a \emph{split} of the manuscript evidence
+		\item<2> In a simple tree, all splits are \emph{compatible}, and we have no conflicting genealogical signals
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.45\textwidth}
+			\centering
+			\includegraphics[width=\textwidth]{../img/compatible-splits.png}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\footnotesize Source: David Bryant and Vincent Moulton, \textquote{Neighbor-Net: An Agglomerative Method for the Construction of Phylogenetic Networks}, \emph{Molecular Biology and Evolution} 21.2 (2004): 255–265
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}
+	\frametitle{What to Expect When Books Have Sex}
+	One approach to reconstructing a tradition with multiple transmissional pathways is the \emph{NeighborNet} algorithm
+	\begin{itemize}
+		\item<1,2> When a tradition cannot be represented by a simple tree, some of these splits are incompatible with one another (e.g., $ef|abcdg$ and $de|abcfg$)
+		\item<2> We represent these splits with boxes made of parallel edges rather than single edges
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.45\textwidth}
+			\centering
+			\includegraphics[width=0.5\textwidth]{../img/incompatible-splits.png}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\footnotesize Source: David Bryant and Vincent Moulton, \textquote{Neighbor-Net: An Agglomerative Method for the Construction of Phylogenetic Networks}, \emph{Molecular Biology and Evolution} 21.2 (2004): 255–265
+		\end{column}
+	\end{columns}
+\end{frame}
+
 \end{document}

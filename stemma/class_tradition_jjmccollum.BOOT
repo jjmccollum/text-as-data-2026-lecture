@@ -1,62 +1,43 @@
 BOOTSTRAP RESULTS:
 reps=10000
-tsets=39
+tsets=53
 
 Node: A
-     count:   6424 0.64 A
-      leaf: mixed=     0 (0.00);  kids: M=3576
+     count:   6324 0.63 A
+      leaf: mixed=     0 (0.00);  kids: M=3676
 
-Node: B:0
-     count:  10000 1.00 B:0 B:1
-      leaf: mixed=     0 (0.00);  kids: B:1=10000
-
-Node: B:1
-     count:  10000 1.00 B:1
+Node: B
+     count:  10000 1.00 B
       leaf: mixed=     0 (0.00);  kids:
 
 Node: C
-     count:  10000 1.00 C
+     count:   9999 1.00 C
       leaf: mixed=     0 (0.00);  kids:
 
 Node: E
-     count:   9936 0.99 E
+     count:   9945 0.99 E
       leaf: mixed=     0 (0.00);  kids:
 
-Node: F:0
-     count:  10000 1.00 A B:0 B:1 C E F:0 F:1 K:0 K:1 L:0 L:1 M N P Q:0 Q:1 R:0 R:1 T U V:0 V:1 Y:0 Y:1 Z
-      leaf: mixed=     0 (0.00);  kids: A=10000 B:0=10000 B:1=10000 C=10000 E=10000 F:1=10000 K:0=10000 K:1=10000 L:0=10000 L:1=10000 M=10000 N=10000 P=10000 Q:0=10000 Q:1=10000 R:0=10000 R:1=10000 T=10000 U=10000 V:0=10000 V:1=10000 Y:0=10000 Y:1=10000 Z=10000
+Node: F
+     count:  10000 1.00 A B C E F K L M N P Q R T U V Y Z
+    subset:     87 0.01 A B           M                  
+    subset:    887 0.09 A B C     K L M N P Q R T U V Y Z
+      leaf: mixed=     0 (0.00);  kids: A=9970 B=9970 C=10000 E=9970 K=10000 L=10000 M=9970 N=10000 P=10000 Q=10000 R=10000 T=10000 U=10000 V=10000 Y=10000 Z=10000
 
-Node: F:1
-     count:  10000 1.00 A B:0 B:1 E F:1 M
-    subset:   3949 0.39 A B:0 B:1       M
-      leaf: mixed=     0 (0.00);  kids: A=10000 B:0=10000 B:1=10000 E=10000 M=10000
+Node: J
+     count:  10000 1.00 A B C E F J K L M N P Q R T U V Y Z
+      leaf: mixed=     0 (0.00);  kids: A=10000 B=10000 C=10000 E=10000 F=10000 K=10000 L=10000 M=10000 N=10000 P=10000 Q=10000 R=10000 T=10000 U=10000 V=10000 Y=10000 Z=10000
 
-Node: J:0
-     count:  10000 1.00 A B:0 B:1 C E F:0 F:1 J:0 J:1 K:0 K:1 L:0 L:1 M N P Q:0 Q:1 R:0 R:1 T U V:0 V:1 Y:0 Y:1 Z
-      leaf: mixed=     0 (0.00);  kids: A=10000 B:0=10000 B:1=10000 C=10000 E=10000 F:0=10000 F:1=10000 J:1=10000 K:0=10000 K:1=10000 L:0=10000 L:1=10000 M=10000 N=10000 P=10000 Q:0=10000 Q:1=10000 R:0=10000 R:1=10000 T=10000 U=10000 V:0=10000 V:1=10000 Y:0=10000 Y:1=10000 Z=10000
+Node: K
+     count:   9831 0.98 K
+      leaf: mixed=     0 (0.00);  kids: T=169
 
-Node: J:1
-     count:  10000 1.00 A B:0 B:1 C E F:0 F:1 J:1 K:0 K:1 L:0 L:1 M N P Q:0 Q:1 R:0 R:1 T U V:0 V:1 Y:0 Y:1 Z
-      leaf: mixed=     0 (0.00);  kids: A=10000 B:0=10000 B:1=10000 C=10000 E=10000 F:0=10000 F:1=10000 K:0=10000 K:1=10000 L:0=10000 L:1=10000 M=10000 N=10000 P=10000 Q:0=10000 Q:1=10000 R:0=10000 R:1=10000 T=10000 U=10000 V:0=10000 V:1=10000 Y:0=10000 Y:1=10000 Z=10000
-
-Node: K:0
-     count:  10000 1.00 C K:0 K:1 P R:0 R:1 T U V:0 V:1 Y:0 Y:1 Z
-      leaf: mixed=     0 (0.00);  kids: C=10000 K:1=10000 P=10000 R:0=10000 R:1=10000 T=10000 U=10000 V:0=10000 V:1=10000 Y:0=10000 Y:1=10000 Z=10000
-
-Node: K:1
-     count:  10000 1.00 C K:1 P R:0 R:1 T U V:0 V:1 Y:0 Y:1 Z
-      leaf: mixed=     0 (0.00);  kids: C=10000 P=10000 R:0=10000 R:1=10000 T=10000 U=10000 V:0=10000 V:1=10000 Y:0=10000 Y:1=10000 Z=10000
-
-Node: L:0
-     count:  10000 1.00 L:0 L:1 N Q:0 Q:1
-      leaf: mixed=     0 (0.00);  kids: L:1=10000 N=10000 Q:0=10000 Q:1=10000
-
-Node: L:1
-     count:  10000 1.00 L:1 N Q:0 Q:1
-      leaf: mixed=     0 (0.00);  kids: N=10000 Q:0=10000 Q:1=10000
+Node: L
+     count:   9998 1.00 L
+      leaf: mixed=     0 (0.00);  kids:
 
 Node: M
-     count:   9951 1.00 M
+     count:   9957 1.00 M
       leaf: mixed=     0 (0.00);  kids:
 
 Node: N
@@ -64,77 +45,73 @@ Node: N
       leaf: mixed=     0 (0.00);  kids:
 
 Node: P
-     count:   6346 0.63 P
-      leaf: mixed=     0 (0.00);  kids: C=3654
+     count:   8665 0.87 P
+      leaf: mixed=     0 (0.00);  kids: C=1335
 
-Node: Q:0
-     count:  10000 1.00 Q:0 Q:1
-      leaf: mixed=     0 (0.00);  kids: Q:1=10000
-
-Node: Q:1
-     count:  10000 1.00 Q:1
+Node: Q
+     count:  10000 1.00 Q
       leaf: mixed=     0 (0.00);  kids:
 
-Node: R:0
-     count:  10000 1.00 R:0 R:1 U
-      leaf: mixed=     0 (0.00);  kids: R:1=10000 U=10000
-
-Node: R:1
-     count:  10000 1.00 R:1 U
-      leaf: mixed=     0 (0.00);  kids: U=10000
+Node: R
+     count:   9997 1.00 R
+      leaf: mixed=     0 (0.00);  kids:
 
 Node: T
-     count:   6567 0.66 T
-      leaf: mixed=     0 (0.00);  kids: C=3433 P=3433 R:0=3433 R:1=3433 U=3433 V:0=3433 V:1=3433 Y:0=3433 Y:1=3433 Z=3433
+     count:   6363 0.64 T
+      leaf: mixed=     0 (0.00);  kids: K=3637 V=464
 
 Node: U
      count:  10000 1.00 U
       leaf: mixed=     0 (0.00);  kids:
 
-Node: V:0
-     count:   9988 1.00 V:0 V:1
-      leaf: mixed=     0 (0.00);  kids: V:1=10000
-
-Node: V:1
-     count:  10000 1.00 V:1
+Node: V
+     count:  10000 1.00 V
       leaf: mixed=     0 (0.00);  kids:
 
-Node: Y:0
-     count:   9998 1.00 Y:0 Y:1
-      leaf: mixed=     0 (0.00);  kids: Y:1=10000
-
-Node: Y:1
-     count:  10000 1.00 Y:1
+Node: Y
+     count:   9999 1.00 Y
       leaf: mixed=     0 (0.00);  kids:
 
 Node: Z
-     count:   9829 0.98 Z
-      leaf: mixed=     0 (0.00);  kids: C=171 P=171 Y:0=171 Y:1=171
+     count:   9934 0.99 Z
+      leaf: mixed=     0 (0.00);  kids:
 
 Node: [1]
-     count:   9957 1.00 C P Y:0 Y:1
+     count:   9894 0.99 L N Q
+    subset:    650 0.07 L   Q
+    subset:    849 0.08 L N  
 
 Node: [2]
-     count:   9998 1.00 N Q:0 Q:1
+     count:   9879 0.99 C K P R T U V Y Z
 
 Node: [3]
-     count:   9740 0.97 C P R:0 R:1 U Y:0 Y:1 Z
+     count:   9993 1.00 K R T U V Z
 
 Node: [4]
-     count:   9973 1.00 C K:0 K:1 L:0 L:1 N P Q:0 Q:1 R:0 R:1 T U V:0 V:1 Y:0 Y:1 Z
+     count:   5194 0.52 A C K M P R T U V Y Z
+    subset:     86 0.01 A C   M P            
 
 Node: [5]
      count:  10000 1.00 A M
 
 Node: [6]
-     count:   9537 0.95 C P R:0 R:1 T U V:0 V:1 Y:0 Y:1 Z
-    subset:    243 0.02 C P             V:0 V:1 Y:0 Y:1 Z
+     count:   9734 0.97 A C K L M N P Q R T U V Y Z
+    subset:   3419 0.34   C K L   N P Q R T U V Y Z
 
 Node: [7]
-     count:   5861 0.59 B:0 B:1 E
+     count:   9798 0.98 K T V
 
 Node: [8]
-     count:   9965 1.00 C P
+     count:   9931 0.99 C P
 
 Node: [9]
-     count:   6317 0.63 C P Y:0 Y:1 Z
+     count:   9500 0.95 R U
+
+Node: [10]
+     count:   8867 0.89 B E
+
+Node: [11]
+     count:   8441 0.84 N Q
+
+Node: [12]
+     count:   8687 0.87 K T

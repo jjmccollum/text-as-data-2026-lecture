@@ -1,6 +1,7 @@
 export SEED="1337"
 export RET="4"
-export CORR="1"
+# Uncomment the next line to include correctors
+# export CORR="1"
 rm START
 rm Sxx
 ~/bin/prep class_tradition_jjmccollum
