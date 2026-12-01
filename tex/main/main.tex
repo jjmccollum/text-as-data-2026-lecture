@@ -122,8 +122,9 @@
 			\vspace{\baselineskip}
 			\includegraphics[width=\textwidth]{../img/jjmccollum-headshot.png}\\
 			\vspace{\baselineskip}
-			{\color{black}\fabrandsfont }\ {\footnotesize jjmccollum}\\
-			{\color{bluesky}\fabrandsfont }\ {\footnotesize @joeymccollum.bsky.social}
+			\makebox[1em][l]{\color{black}\fafont }\ {\footnotesize joey.mccollum@kuleuven.be}\\
+			\makebox[1em][l]{\color{black}\fabrandsfont }\ {\footnotesize jjmccollum}\\
+			\makebox[1em][l]{\color{bluesky}\fabrandsfont }\ {\footnotesize @joeymccollum.bsky.social}
 		\end{column}
 		\begin{column}{0.65\textwidth}
 			\centering
@@ -783,6 +784,221 @@
 			\footnotesize Source: David Bryant and Vincent Moulton, \textquote{Neighbor-Net: An Agglomerative Method for the Construction of Phylogenetic Networks}, \emph{Molecular Biology and Evolution} 21.2 (2004): 255–265
 		\end{column}
 	\end{columns}
+\end{frame}
+
+\begin{frame}
+	\frametitle{What to Expect When Books Have Sex}
+	One approach to reconstructing a tradition with multiple transmissional pathways is the \emph{NeighborNet} algorithm
+	\begin{itemize}
+		\item<1,2,3> At each step of the forward pass, find the closest pair of witnesses
+		\item<2,3> If the split with them on one side is incompatible with other splits, then combine these splits (changing the edge of the split into a box) and compress them into new \textquote{witnesses} 
+		\item<3> Add their common ancestor as a new witness; calculate its distances to other witnesses
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.45\textwidth}
+			\centering
+			\includegraphics[width=\textwidth]{../img/neighbornet-agglomeration.png}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\footnotesize Source: David Bryant and Vincent Moulton, \textquote{Neighbor-Net: An Agglomerative Method for the Construction of Phylogenetic Networks}, \emph{Molecular Biology and Evolution} 21.2 (2004): 255–265
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}
+	\frametitle{What to Expect When Books Have Sex}
+	One approach to reconstructing a tradition with multiple transmissional pathways is the \emph{NeighborNet} algorithm
+	\begin{itemize}
+		\item Then, in a backward pass, we expand all of the boxes that we compressed, and this gives us the final network
+	\end{itemize}
+	\vfill
+	\begin{columns}[c]
+		\begin{column}{0.45\textwidth}
+			\centering
+			\includegraphics[width=\textwidth]{../img/neighbornet-expansion.png}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\footnotesize Source: David Bryant and Vincent Moulton, \textquote{Neighbor-Net: An Agglomerative Method for the Construction of Phylogenetic Networks}, \emph{Molecular Biology and Evolution} 21.2 (2004): 255–265
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}
+	\frametitle{What to Expect When Books Have Sex}
+	NeighborNet is fast, but it is not ideal for detecting specific instances of mixture
+	\begin{itemize}
+		\item Boxes indicate unclear genealogical signal, not where mixture necessarily happened
+		\item The resulting networks often feature dense webs of boxes that are hard to interpret
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.6\textwidth}
+			\centering
+			\includegraphics[width=\textwidth]{../img/mark-neighbornet.eps}
+		\end{column}
+		\begin{column}{0.35\textwidth}
+			\footnotesize Source: Pasi Hyytiäinen, Joey McCollum, and Timothy J. Finney, \textquote{Comparative Computational Textual Criticism of the Gospel of Mark and the Paradigm of Textual Clusters}, \emph{Digital Scholarship in the Humanities} 41.2 (2026): 759–777
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}
+	\frametitle{What to Expect When Books Have Sex}
+	\emph{Median-joining networks} work in a similar way
+	\begin{itemize}
+		\item For every three manuscripts, create a \textquote{median} manuscript that contains the majority vote of their readings
+		\item If the median isn't an existing witness, add it to the network
+		\item Repeat until no new witnesses can be added
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.25\textwidth}
+			\centering
+			\includegraphics[width=0.75\textwidth]{../img/median-joining-network-construction.png}
+		\end{column}
+		\begin{column}{0.7\textwidth}
+			\footnotesize Source: Matthew Spencer, Klaus Wachtel, and Christopher J. Howe, \textquote{Representing Multiple Pathways of Textual Flow in the Greek Manuscripts of the Letter of James Using Reduced Median Networks}, \emph{Computers and the Humanities} 38 (2004): 1–14
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}
+	\frametitle{What to Expect When Books Have Sex}
+	\emph{Median-joining networks} work in a similar way
+	\begin{itemize}
+		\item<1,2> But they are either too dense or too unresolved when they are simplified 
+	\end{itemize}
+	\vfill
+	\begin{columns}[c]
+		\begin{column}{0.6\textwidth}
+			\centering
+			\only<1>{\includegraphics[scale=0.35]{../img/james-median-joining-network-initial.png}}
+			\only<2>{\includegraphics[scale=0.35]{../img/james-median-joining-network-simplified.png}}
+		\end{column}
+		\begin{column}{0.35\textwidth}
+			\footnotesize Source: Matthew Spencer, Klaus Wachtel, and Christopher J. Howe, \textquote{Representing Multiple Pathways of Textual Flow in the Greek Manuscripts of the Letter of James Using Reduced Median Networks}, \emph{Computers and the Humanities} 38 (2004): 1–14
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			A more promising approach is \emph{reticulating cladistics}
+			\begin{itemize}
+				\item<1,2,3> Models specific mixture events explicitly by adding reticulation edges to the stemma while constructing it
+				\item<2,3> Implemented in the \texttt{stemma} program by my PhD supervisor Stephen Carlson for his dissertation on the New Testament Epistle to the Galatians
+				\item<3> Works well in practice (and my method of choice for today's demonstration!)
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\only<1>{\includegraphics[width=\textwidth]{../img/manuscript-transmission-stemma-contamination.pdf}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/carlson-screenshot.jpg}}
+			\only<3>{\includegraphics[width=0.9\textwidth]{../img/carlson-the-text-of-galatians-and-its-history.png}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{What to Expect When Books Have Sex}
+	A more promising approach is \emph{reticulating cladistics}
+	\begin{itemize}
+		\item<1,2,3> To prevent reticulation edges from being overused to explain all variation, \texttt{stemma} assigns a cost to the addition of a reticulation edge
+		\item<2,3> It adds a constraint that an ancestor cannot have more mixed descendants than unmixed descendants
+		\item<3> In proposing a reticulation for a witness, it attempts to choose sources that are at opposite \textquote{poles} textually (i.e., they rarely or never agree in errors)
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.6\textwidth}
+			\centering
+			\includegraphics[scale=0.35]{../img/bipolarity-assumption.png}
+		\end{column}
+		\begin{column}{0.35\textwidth}
+			\footnotesize Source: Michael P. Weitzman, \textquote{The Analysis of Open Traditions}, \emph{Studies in Bibliography} 38 (1985): 82–120
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{How Do We Know This Works?}
+	Another practical issue is that we can't check the correctness of a phylogenetic analysis of a real tradition
+	\begin{itemize}
+		\item<1,2> We could check if we knew how the work was transmitted, but then why run the analysis?
+		\item<2> We need test datasets where the ground-truth stemma is known!
+	\end{itemize}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{How Do We Know This Works?}
+	The solution is to use \emph{artificial traditions} as test datasets
+	\begin{itemize}
+		\item<1,2,3> Earlier examples like \emph{Parzival} are simpler closed traditions
+		\item<2,3> Subsequent examples like \emph{Notre besoin} and \emph{Heinrichi} are more complex, open traditions
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.6\textwidth}
+			\centering
+			\only<1>{\includegraphics[width=0.35\textwidth]{../img/parzival.png}}
+			\only<2>{\includegraphics[width=0.25\textwidth]{../img/notre-besoin.png}}
+			\only<3>{\includegraphics[width=0.9\textwidth]{../img/heinrichi.png}}
+		\end{column}
+		\begin{column}{0.35\textwidth}
+			\footnotesize%
+			\only<1>{Source: Matthew Spencer et al., \textquote{Phylogenetics of Artificial Manuscripts}, \emph{Journal of Theoretical Biology} 227.4 (2004): 503–511}%
+			\only<2,3>{Source: Teemu Roos and Tuomas Heikkilä,\textquote{Evaluating Methods for Computer-assisted Stemmatology Using Artificial Benchmark Data Sets}, \emph{Literary and Linguistic Computing} 24.4 (2009): 417–433}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{How Do We Know This Works?}
+	But we will putting today's principles into practice with a new artificial tradition, which you have kindly produced
+	\begin{itemize}
+		\item (Wish me luck!)
+	\end{itemize}
+	\begin{center}
+		\includegraphics[width=0.075\textwidth]{../img/A_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/B_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/C_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/E_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/F_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/J_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/K_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/L_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/M_r.jpg}\\
+		\vspace{\baselineskip}
+		\includegraphics[width=0.075\textwidth]{../img/N_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/P_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/Q_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/R_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/T_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/U_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/V_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/Y_r.jpg}
+		\hspace{1em}
+		\includegraphics[width=0.075\textwidth]{../img/Z_r.jpg}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\vspace{6\baselineskip}
+	\begin{center}
+		{\color{KUL-BLUE}\Huge Questions?}
+	\end{center}
 \end{frame}
 
 \end{document}
