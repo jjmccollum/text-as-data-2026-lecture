@@ -3,79 +3,91 @@ Extant descendents of A: A
 
 @ app30-32
 >     fetid.filth
-1*  28  1=any.fetid.filth 2=foul.filth 3=1.word.space.filth
-        [10](0) -> A(1)
+1*  29  1=any.fetid.filth 2=foul.filth 3=1.2.word.space.filth
+        [13](0) -> A(1)
 
-Var 28: [11]:=0  A=1* V=3* Y=2* 
+Var 29: [12]:=0  A=1* V=3* Y=2* 
 
 @ app128
 >     and.quatrefoil
 6* 104  1=and.guatrefoil 2=and.quatre.foil 3=and.quatrefoel 4=and.greatrefoil 5=and.quaterfoil 6=and.quartrefoil 7=and.guartrefoil
-        [10](0) -> A(6)
+        [13](0) -> A(6)
 
-Var 104: [11]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
+Var 104: [12]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
 
 
-Node B (cost=   27):
+Node B (cost=   24):
 Extant descendents of B: B
+
+@ app38
+>     any
+1   32  1=dry
+        [1](0) -> B(1)
+
+Var 32: [12]:=0  B=1  [10]=1  
+    0 :=
+         A C F K L M N P Q R T U V Y Z [12]
+    1 := B
+         E J
+ci=0.50, ri=0.50
 
 @ app46
 >     in.different.places
-2*  38  1=in.many.places 2=in.multiple.places
-        [8](0) -> B(2)
+2*  39  1=in.many.places 2=in.multiple.places
+        [1](0) -> B(2)
 
-Var 38: [11]:=0  B=2* E=1* 
+Var 39: [12]:=0  B=2* E=1* 
 
 @ app51
 >     his
-1*  41  1=this 2=hid
-        [8](0) -> B(1)
+1*  42  1=this 2=hid
+        [1](0) -> B(1)
 
-Var 41: [11]:=0  B=1* U=2* 
+Var 42: [12]:=0  B=1* U=2* 
 
 @ app54
 >     the.book
-1*  44  1=the.boor
-        [8](0) -> B(1)
+1*  45  1=the.boor
+        [1](0) -> B(1)
 
-Var 44: [11]:=0  B=1* 
+Var 45: [12]:=0  B=1* 
 
 @ app63
 >     book
-1*  51  1=boor
-        [8](0) -> B(1)
+1*  52  1=boor
+        [1](0) -> B(1)
 
-Var 51: [11]:=0  B=1* 
+Var 52: [12]:=0  B=1* 
 
 @ app69-70
 >     to.oblivion
-1*  55  1=–
-        [8](0) -> B(1)
+1*  56  1=–
+        [1](0) -> B(1)
 
-Var 55: [11]:=0  B=1* 
+Var 56: [12]:=0  B=1* 
 
 @ app75
 >     book
-1*  58  1=boor
-        [8](0) -> B(1)
+1*  59  1=boor
+        [1](0) -> B(1)
 
-Var 58: [11]:=0  B=1* 
+Var 59: [12]:=0  B=1* 
 
 @ app83
 >     books
-1*  66  1=boors
-        [8](0) -> B(1)
+1*  67  1=boors
+        [1](0) -> B(1)
 
-Var 66: [11]:=0  B=1* 
+Var 67: [12]:=0  B=1* 
 
 @ app88
 >     arms
-2*  71  1=hands 2=crumbs
-        [8](0) -> B(2)
+2*  72  1=hands 2=crumbs
+        [1](0) -> B(2)
 
-Var 71: [11]:=0  B=2* [1]=1  
+Var 72: [12]:=0  B=2* [8]=1  
     0 :=
-         A C E F J K M P R T U V Y Z [11]
+         A C E F J K M P R T U V Y Z [12]
     1 :=
          L N Q
     2 := B
@@ -84,77 +96,45 @@ ci=1.00, ri=1.00
 
 @ app91
 >     forward.on.the.book
-1*  74  1=over
-        [8](0) -> B(1)
+1*  75  1=over.the.book
+        [1](0) -> B(1)
 
-Var 74: [11]:=0  B=1* 
+Var 75: [12]:=0  B=1* 
 
 @ app92.5
 >     of.instinct
-0*  76  1=of
-        [8](1) -> B(0)
+0*  77  1=of
+        [1](1) -> B(0)
 
-Var 76: [11]:=1  B=0* 
+Var 77: [12]:=1  B=0* 
 
 @ app104
 >     of.the.book
-1*  86  1=of.the.boor
-        [8](0) -> B(1)
+1*  87  1=of.the.boor
+        [1](0) -> B(1)
 
-Var 86: [11]:=0  B=1* 
+Var 87: [12]:=0  B=1* 
 
 @ app109
 >     have.appeared
-1   91  1=have.opened
-        [8](0) -> B(1)
+1   92  1=have.opened
+        [1](0) -> B(1)
 
-Var 91: [11]:=0  B=1  [14]=1  
+Var 92: [12]:=0  B=1  [6]=1  
     0 :=
-         A C E F J L M N P Q Y [11]
+         A C E F J L M N P Q Y [12]
     1 := B
          K R T U V Z
 ci=0.50, ri=0.83
 
-@ app113-114
->     then.the.scholar
-0   94  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
-        [8](1) -> B(0)
-
-Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2* 
-    ? :=
-         C
-    0 := B
-         A K M P R T V Y Z [11]
-    1 :=
-         E F J L
-    2 :=
-         U
-    3 :=
-         Q
-    4 :=
-         N
-ci=0.67, ri=0.33
-
-@ app120-121
->     an.inspecter
-1   98  1=an.inspector
-        [8](0) -> B(1)
-
-Var 98: [11]:=1  B=1  T=0  U=0  [13]=0  
-    0 :=
-         A E F J M T U
-    1 := B
-         C K L N P Q R V Y Z [11]
-ci=0.25, ri=0.50
-
 @ app125-126
 >     and.primroses
 0  102  1=–
-        [8](1) -> B(0)
+        [1](1) -> B(0)
 
-Var 102: [11]:=0  B=0  [2]=1  
+Var 102: [12]:=0  B=0  [14]=1  
     0 := B
-         C K P R T U V Y Z [11]
+         C K P R T U V Y Z [12]
     1 :=
          A E F J L M N Q
 ci=0.50, ri=0.86
@@ -162,46 +142,18 @@ ci=0.50, ri=0.86
 @ app128
 >     and.quatrefoil
 1* 104  1=and.guatrefoil 2=and.quatre.foil 3=and.quatrefoel 4=and.greatrefoil 5=and.quaterfoil 6=and.quartrefoil 7=and.guartrefoil
-        [8](0) -> B(1)
+        [1](0) -> B(1)
 
-Var 104: [11]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
-
-@ app133
->     vellum
-0  107  1=parchment
-        [8](1) -> B(0)
-
-Var 107: [11]:=0  B=0  F=1  
-    0 := B
-         A C K L M N P Q R T U V Y Z [11]
-    1 :=
-         E F J
-ci=0.50, ri=0.50
-
-@ app144
->     will.hunt
-1  117  1=will.hurt 2=will.wet 3=will.hort.hust
-        [8](0) -> B(1)
-
-Var 117: [11]:=0  B=1  E=1  L=1  R=3* U=1  [1]=2  
-    0 :=
-         A C F J K M P T V Y Z [11]
-    1 := B
-         E L U
-    2 :=
-         N Q
-    3 :=
-         R
-ci=0.50, ri=0.25
+Var 104: [12]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
 
 @ app148
 >     sting
 1  121  1=string
-        [8](0) -> B(1)
+        [1](0) -> B(1)
 
-Var 121: [11]:=0  B=1  C=1  U=1  [10]=1  
+Var 121: [12]:=0  B=1  C=1  U=1  [13]=1  
     0 :=
-         E F J K L N P Q R T V Y Z [11]
+         E F J K L N P Q R T V Y Z [12]
     1 := B
          A C M U
 ci=0.25, ri=0.25
@@ -209,11 +161,11 @@ ci=0.25, ri=0.25
 @ app152
 >     is
 1  125  1=to
-        [8](0) -> B(1)
+        [1](0) -> B(1)
 
-Var 125: [11]:=0  B=1  U=1  
+Var 125: [12]:=0  B=1  U=1  
     0 :=
-         A C E F J K L M N P Q R T V Y Z [11]
+         A C E F J K L M N P Q R T V Y Z [12]
     1 := B
          U
 ci=0.50, ri=0.00
@@ -221,11 +173,11 @@ ci=0.50, ri=0.00
 @ app157-159
 >     for.another.month
 1  130  1=for.another.year
-        [8](0) -> B(1)
+        [1](0) -> B(1)
 
-Var 130: [11]:=0  B=1  [14]=1  
+Var 130: [12]:=0  B=1  [6]=1  
     0 :=
-         A C E F J L M N P Q Y [11]
+         A C E F J L M N P Q Y [12]
     1 := B
          K R T U V Z
 ci=0.50, ri=0.83
@@ -233,11 +185,11 @@ ci=0.50, ri=0.83
 @ app160
 >     so
 1  131  1=too
-        [8](0) -> B(1)
+        [1](0) -> B(1)
 
-Var 131: [11]:=0  B=1  U=1  
+Var 131: [12]:=0  B=1  U=1  
     0 :=
-         A C E F J K L M N P Q R T V Y Z [11]
+         A C E F J K L M N P Q R T V Y Z [12]
     1 := B
          U
 ci=0.50, ri=0.00
@@ -245,25 +197,25 @@ ci=0.50, ri=0.00
 @ app161
 >     full
 1* 132  1=fell
-        [8](0) -> B(1)
+        [1](0) -> B(1)
 
-Var 132: [11]:=0  B=1* 
+Var 132: [12]:=0  B=1* 
 
 @ app164
 >     –
 1* 134  1=too
-        [8](0) -> B(1)
+        [1](0) -> B(1)
 
-Var 134: [11]:=0  B=1* 
+Var 134: [12]:=0  B=1* 
 
 @ app165-166
 >     has.found.its.way.within
 3* 135  1=had.found.its.way.within 2=has.found.its.way.in 3=has.formed.within
-        [8](0) -> B(3)
+        [1](0) -> B(3)
 
-Var 135: [11]:=0  B=3* J=2  M=2  
+Var 135: [12]:=0  B=3* J=2  M=2  
     0 :=
-         A C E F K L N P Q R T U V Y Z [11]
+         A C E F K L N P Q R T U V Y Z [12]
     2 :=
          J M
     3 := B
@@ -272,12 +224,12 @@ ci=0.67, ri=0.00
 
 @ app168
 >     resists
-0  137  1=resist 2=resit 3=reset
-        [8](1) -> B(0)
+0  136  1=resist 2=resit 3=reset
+        [1](1) -> B(0)
 
-Var 137: [11]:=0  B=0  L=2* N=3* [2]=1  
+Var 136: [12]:=0  B=0  L=2* N=3* [14]=1  
     0 := B
-         C K P R T U V Y Z [11]
+         C K P R T U V Y Z [12]
     1 :=
          A E F J M Q
     2 :=
@@ -288,12 +240,12 @@ ci=0.75, ri=0.80
 
 @ app170
 >     effect
-0  139  1=effort
-        [8](1) -> B(0)
+0  138  1=effort
+        [1](1) -> B(0)
 
-Var 139: [11]:=0  B=0  [16]=1  
+Var 138: [12]:=0  B=0  [17]=1  
     0 := B
-         K R T U V Z [11]
+         K R T U V Z [12]
     1 :=
          A C E F J L M N P Q Y
 ci=0.50, ri=0.83
@@ -304,196 +256,105 @@ Extant descendents of C: C
 
 @ app36-37
 >     he.marks
-1*  30  1=he.marked
-        [7](0) -> C(1)
+1*  31  1=he.marked
+        [2](0) -> C(1)
 
-Var 30: [11]:=0  C=1* 
+Var 31: [12]:=0  C=1* 
 
 @ app87
 >     hastily
-1   70  1=hostily
-        [7](0) -> C(1)
+1   71  1=hostily
+        [2](0) -> C(1)
 
-Var 70: [11]:=0  C=1  J=1  
+Var 71: [12]:=0  C=1  J=1  
     0 :=
-         A B E F K L M N P Q R T U V Y Z [11]
+         A B E F K L M N P Q R T U V Y Z [12]
     1 := C
          J
 ci=0.50, ri=0.00
 
 @ app110-118
 >     app110.112.app113.114.app115.116.app117.118
-1*  92  1=neglecter
-        [7](0) -> C(1)
+1*  93  1=neglecter
+        [2](0) -> C(1)
 
-Var 92: [11]:=0  C=1* 
+Var 93: [12]:=0  C=1* 
 
 @ app122
 >     of.books
 1*  99  1=by.books
-        [7](0) -> C(1)
+        [2](0) -> C(1)
 
-Var 99: [11]:=0  C=1* 
+Var 99: [12]:=0  C=1* 
 
 @ app134
 >     covered
 1* 108  1=–
-        [7](0) -> C(1)
+        [2](0) -> C(1)
 
-Var 108: [11]:=0  C=1* 
+Var 108: [12]:=0  C=1* 
 
 @ app142
 >     long.used
 1* 115  1=old
-        [7](0) -> C(1)
+        [2](0) -> C(1)
 
-Var 115: [11]:=0  C=1* 
+Var 115: [12]:=0  C=1* 
 
 @ app148
 >     sting
 1  121  1=string
-        [7](0) -> C(1)
+        [2](0) -> C(1)
 
-Var 121: [11]:=0  B=1  C=1  U=1  [10]=1  
+Var 121: [12]:=0  B=1  C=1  U=1  [13]=1  
     0 :=
-         E F J K L N P Q R T V Y Z [11]
+         E F J K L N P Q R T V Y Z [12]
     1 := C
          A B M U
 ci=0.25, ri=0.25
 
 
-Node E (cost=    5):
+Node E (cost=    3):
 Extant descendents of E: E
 
 @ app46
 >     in.different.places
-1*  38  1=in.many.places 2=in.multiple.places
-        [4](0) -> E(1)
+1*  39  1=in.many.places 2=in.multiple.places
+        [10](0) -> E(1)
 
-Var 38: [11]:=0  B=2* E=1* 
+Var 39: [12]:=0  B=2* E=1* 
 
 @ app47-48
 >     so.that.the.halm
-2*  39  1=so.that.the.balm 2=so.that.the.tralm 3=so.that.the.holm
-        [4](0) -> E(2)
+2*  40  1=so.that.the.balm 2=so.that.the.tralm 3=so.that.the.holm
+        [10](0) -> E(2)
 
-Var 39: [11]:=0  E=2* K=3* N=1* 
+Var 40: [12]:=0  E=2* K=3* N=1* 
 
 @ app115-116
 >     we.are.speaking.of
-1*  95  1=we.are.spearing.of
-        [4](0) -> E(1)
+1*  96  1=we.are.spearing.of
+        [10](0) -> E(1)
 
-Var 95: [11]:=0  E=1* 
+Var 96: [12]:=0  E=1* 
     ? :=
-         C
-
-@ app144
->     will.hunt
-1  117  1=will.hurt 2=will.wet 3=will.hort.hust
-        [4](0) -> E(1)
-
-Var 117: [11]:=0  B=1  E=1  L=1  R=3* U=1  [1]=2  
-    0 :=
-         A C F J K M P T V Y Z [11]
-    1 := E
-         B L U
-    2 :=
-         N Q
-    3 :=
-         R
-ci=0.50, ri=0.25
-
-@ app167
->     it
-1* 136  1=is
-        [4](0) -> E(1)
-
-Var 136: [11]:=0  E=1* 
+         C F
 
 
-Node F (cost=    6):
-Extant descendents of F: B E F J
+Node F (cost=    1):
+Extant descendents of F: F
 
-@ app39
->     passage
-1   32  1=panage
-        [13](0) -> F(1) -> [8](1)
+@ app33-35
+>     as.black.as.yet
+0   30  1=as.black.as.jet
+        [5](1) -> F(0)
 
-Var 32: [11]:=0  F=1  
-    0 :=
-         A C K L M N P Q R T U V Y Z [11]
-    1 := B E F J
-        
-ci=1.00, ri=1.00
-
-@ app56
->     to.digest.them
-1   46  1=to.digest.then
-        [13](0) -> F(1) -> [8](1)
-
-Var 46: [11]:=0  F=1  R=1  [12]=1  
-    0 :=
-         A C L M N P Q U V Y Z [11]
-    1 := B E F J
-         K R T
-ci=0.33, ri=0.67
-
-@ app57-59
->     and.no.one.takes.them.out
-1   47  1=–
-        [13](0) -> F(1) -> [8](1)
-
-Var 47: [11]:=0  F=1  
-    0 :=
-         A C K L M N P Q R T U V Y Z [11]
-    1 := B E F J
-        
-ci=1.00, ri=1.00
-
-@ app97
->     the.wrinkles
-1   81  1=the.creases
-        [13](0) -> F(1) -> [8](1)
-
-Var 81: [11]:=0  F=1  
-    0 :=
-         A C K L M N P Q R T U V Y Z [11]
-    1 := B E F J
-        
-ci=1.00, ri=1.00
-
-@ app113-114
->     then.the.scholar
-1   94  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
-        [13](0) -> F(1) -> [8](1)
-
-Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2* 
-    ? :=
-         C
-    0 := B
-         A K M P R T V Y Z [11]
-    1 := E F J
-         L
-    2 :=
-         U
-    3 :=
-         Q
-    4 :=
-         N
-ci=0.67, ri=0.33
-
-@ app133
->     vellum
-1  107  1=parchment
-        [13](0) -> F(1) -> [8](1)
-
-Var 107: [11]:=0  B=0  F=1  
-    0 := B
-         A C K L M N P Q R T U V Y Z [11]
-    1 := E F J
-        
-ci=0.50, ri=0.50
+Var 30: [12]:=0  F=0  [11]=1  
+    0 := F
+         C K L N P Q R T U V Y Z [12]
+    1 :=
+         A B E J M
+ci=0.50, ri=0.75
 
 
 Node J (cost=    4):
@@ -501,40 +362,40 @@ Extant descendents of J: J
 
 @ app87
 >     hastily
-1   70  1=hostily
-        [4](0) -> J(1)
+1   71  1=hostily
+        [10](0) -> J(1)
 
-Var 70: [11]:=0  C=1  J=1  
+Var 71: [12]:=0  C=1  J=1  
     0 :=
-         A B E F K L M N P Q R T U V Y Z [11]
+         A B E F K L M N P Q R T U V Y Z [12]
     1 := J
          C
 ci=0.50, ri=0.00
 
 @ app106
 >     the.rain
-1*  88  1=the.trian
-        [4](0) -> J(1)
+1*  89  1=the.trian
+        [10](0) -> J(1)
 
-Var 88: [11]:=0  J=1* 
+Var 89: [12]:=0  J=1* 
 
 @ app135-136
 >     with.all.kinds
 1* 110  1=in.all.kinds
-        [4](0) -> J(1)
+        [10](0) -> J(1)
 
-Var 110: [11]:=0  J=1* 
+Var 110: [12]:=0  J=1* 
     ? :=
          U
 
 @ app165-166
 >     has.found.its.way.within
 2  135  1=had.found.its.way.within 2=has.found.its.way.in 3=has.formed.within
-        [4](0) -> J(2)
+        [10](0) -> J(2)
 
-Var 135: [11]:=0  B=3* J=2  M=2  
+Var 135: [12]:=0  B=3* J=2  M=2  
     0 :=
-         A C E F K L N P Q R T U V Y Z [11]
+         A C E F K L N P Q R T U V Y Z [12]
     2 := J
          M
     3 :=
@@ -548,32 +409,32 @@ Extant descendents of K: K
 @ app11
 >     his.nose.running
 1*  15  1=his.nose.running.down 2=his.mere.swimming 3=his.more.comming
-        [12](0) -> K(1)
+        [9](0) -> K(1)
 
-Var 15: [11]:=0  K=1* N=2* Q=3* 
+Var 15: [12]:=0  K=1* N=2* Q=3* 
 
 @ app25-26
 >     before.him.no.book
-1*  25  1=no.book.before.him
-        [12](0) -> K(1)
+1*  26  1=no.book.before.him
+        [9](0) -> K(1)
 
-Var 25: [11]:=0  K=1* 
+Var 26: [12]:=0  K=1* 
 
 @ app47-48
 >     so.that.the.halm
-3*  39  1=so.that.the.balm 2=so.that.the.tralm 3=so.that.the.holm
-        [12](0) -> K(3)
+3*  40  1=so.that.the.balm 2=so.that.the.tralm 3=so.that.the.holm
+        [9](0) -> K(3)
 
-Var 39: [11]:=0  E=2* K=3* N=1* 
+Var 40: [12]:=0  E=2* K=3* N=1* 
 
 @ app60
 >     first
-0   48  1=finst 2=jinst
-        [12](1) -> K(0)
+0   49  1=finst 2=jinst
+        [9](1) -> K(0)
 
-Var 48: [11]:=0  K=0  L=1  Q=1  V=2* [14]=1  
+Var 49: [12]:=0  K=0  L=1  Q=1  V=2* [6]=1  
     0 := K
-         A B C E F J M N P Y [11]
+         A B C E F J M N P Y [12]
     1 :=
          L Q R T U Z
     2 :=
@@ -587,11 +448,11 @@ Extant descendents of L: L
 @ app8-10
 >     is.sharp
 2*  14  1=io.sharp 2=is.in.sharp 3=is.shown
-        [1](3) -> L(2)
+        [8](0) -> L(2)
 
-Var 14: [11]:=0  L=2* R=1* [1]=3  
+Var 14: [12]:=0  L=2* R=1* [3]=3  
     0 :=
-         A B C E F J K M P T U V Y Z [11]
+         A B C E F J K M P T U V Y Z [12]
     1 :=
          R
     2 := L
@@ -602,26 +463,26 @@ ci=1.00, ri=1.00
 
 @ app20-21
 >     until
-1*  21  1=unith 2=of.until
-        [1](0) -> L(1)
+1*  22  1=umtil
+        [8](0) -> L(1)
 
-Var 21: [11]:=0  L=1* R=2* 
+Var 22: [12]:=0  L=1* 
 
 @ app55
 >     no.stomach
-1*  45  1=ho.stomach
-        [1](0) -> L(1)
+1*  46  1=ho.stomach
+        [8](0) -> L(1)
 
-Var 45: [11]:=0  L=1* 
+Var 46: [12]:=0  L=1* 
 
 @ app60
 >     first
-1   48  1=finst 2=jinst
-        [1](0) -> L(1)
+1   49  1=finst 2=jinst
+        [8](0) -> L(1)
 
-Var 48: [11]:=0  K=0  L=1  Q=1  V=2* [14]=1  
+Var 49: [12]:=0  K=0  L=1  Q=1  V=2* [6]=1  
     0 :=
-         A B C E F J K M N P Y [11]
+         A B C E F J K M N P Y [12]
     1 := L
          Q R T U Z
     2 :=
@@ -630,19 +491,19 @@ ci=0.40, ri=0.40
 
 @ app81
 >     he
-1*  63  1=be
-        [1](0) -> L(1)
+1*  64  1=be
+        [8](0) -> L(1)
 
-Var 63: [11]:=0  L=1* 
+Var 64: [12]:=0  L=1* 
 
 @ app96
 >     of.mending
-1   80  1=of.wending 2=of.merding
-        [1](0) -> L(1)
+1   81  1=of.wending 2=of.merding
+        [8](0) -> L(1)
 
-Var 80: [11]:=0  L=1  N=1  [5]=2  
+Var 81: [12]:=0  L=1  N=1  [15]=2  
     0 :=
-         A B C E F J K M P Q T V Y Z [11]
+         A B C E F J K M P Q T V Y Z [12]
     1 := L
          N
     2 :=
@@ -651,14 +512,14 @@ ci=0.67, ri=0.50
 
 @ app113-114
 >     then.the.scholar
-1   94  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
-        [1](0) -> L(1)
+1   95  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
+        [8](0) -> L(1)
 
-Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2* 
+Var 95: [12]:=0  L=1  N=4* Q=3* U=2* [5]=1  
     ? :=
          C
     0 :=
-         A B K M P R T V Y Z [11]
+         A B K M P R T V Y Z [12]
     1 := L
          E F J
     2 :=
@@ -667,53 +528,53 @@ Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2*
          Q
     4 :=
          N
-ci=0.67, ri=0.33
+ci=0.80, ri=0.67
 
 @ app137-138
 >     of.dust
 1  111  1=of.dirst 2=of.direst
-        [1](0) -> L(1)
+        [8](0) -> L(1)
 
-Var 111: [11]:=0  L=1  N=2* [4]=1  
+Var 111: [12]:=0  L=1  N=2* [5]=1  
     0 :=
-         A B C F K M P Q R T U V Y Z [11]
+         A B C K M P Q R T U V Y Z [12]
     1 := L
-         E J
+         E F J
     2 :=
          N
-ci=0.67, ri=0.50
+ci=0.67, ri=0.67
 
 @ app144
 >     will.hunt
-1  117  1=will.hurt 2=will.wet 3=will.hort.hust
-        [1](2) -> L(1)
+1  117  1=will.hurt 2=will.wet
+        [8](0) -> L(1)
 
-Var 117: [11]:=0  B=1  E=1  L=1  R=3* U=1  [1]=2  
+Var 117: [12]:=0  L=1  [1]=1  [3]=2  [15]=1  
+    ? :=
+         F
     0 :=
-         A C F J K M P T V Y Z [11]
+         A C K M P T V Y Z [12]
     1 := L
-         B E U
+         B E J R U
     2 :=
          N Q
-    3 :=
-         R
-ci=0.50, ri=0.25
+ci=0.50, ri=0.67
 
 @ app147
 >     the
 1* 120  1=te
-        [1](0) -> L(1)
+        [8](0) -> L(1)
 
-Var 120: [11]:=0  L=1* 
+Var 120: [12]:=0  L=1* 
 
 @ app168
 >     resists
-2* 137  1=resist 2=resit 3=reset
-        [1](1) -> L(2)
+2* 136  1=resist 2=resit 3=reset
+        [8](1) -> L(2)
 
-Var 137: [11]:=0  B=0  L=2* N=3* [2]=1  
+Var 136: [12]:=0  B=0  L=2* N=3* [14]=1  
     0 :=
-         B C K P R T U V Y Z [11]
+         B C K P R T U V Y Z [12]
     1 :=
          A E F J M Q
     2 := L
@@ -728,47 +589,47 @@ Extant descendents of M: M
 
 @ app41
 >     –
-1*  34  1=most
-        [10](0) -> M(1)
+1*  35  1=most
+        [13](0) -> M(1)
 
-Var 34: [11]:=0  M=1* 
+Var 35: [12]:=0  M=1* 
 
 @ app90
 >     leans
-1*  73  1=lean
-        [10](0) -> M(1)
+1*  74  1=lean
+        [13](0) -> M(1)
 
-Var 73: [11]:=0  M=1* 
+Var 74: [12]:=0  M=1* 
 
 @ app127
 >     with.roses
 1* 103  1=with.voses
-        [10](0) -> M(1)
+        [13](0) -> M(1)
 
-Var 103: [11]:=0  M=1* 
+Var 103: [12]:=0  M=1* 
 
 @ app128
 >     and.quatrefoil
 7* 104  1=and.guatrefoil 2=and.quatre.foil 3=and.quatrefoel 4=and.greatrefoil 5=and.quaterfoil 6=and.quartrefoil 7=and.guartrefoil
-        [10](0) -> M(7)
+        [13](0) -> M(7)
 
-Var 104: [11]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
+Var 104: [12]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
 
 @ app154
 >     aside
 1* 127  1=asid
-        [10](0) -> M(1)
+        [13](0) -> M(1)
 
-Var 127: [11]:=0  M=1* 
+Var 127: [12]:=0  M=1* 
 
 @ app165-166
 >     has.found.its.way.within
 2  135  1=had.found.its.way.within 2=has.found.its.way.in 3=has.formed.within
-        [10](0) -> M(2)
+        [13](0) -> M(2)
 
-Var 135: [11]:=0  B=3* J=2  M=2  
+Var 135: [12]:=0  B=3* J=2  M=2  
     0 :=
-         A C E F K L N P Q R T U V Y Z [11]
+         A C E F K L N P Q R T U V Y Z [12]
     2 := M
          J
     3 :=
@@ -776,7 +637,7 @@ Var 135: [11]:=0  B=3* J=2  M=2
 ci=0.67, ri=0.00
 
 
-Node N (cost=   30):
+Node N (cost=   27):
 Extant descendents of N: N
 
 @ app-incipit-3
@@ -784,7 +645,7 @@ Extant descendents of N: N
 1*   2  1=Philobiblom
         [3](0) -> N(1)
 
-Var 2: [11]:=0  N=1* 
+Var 2: [12]:=0  N=1* 
     ? :=
          V
 
@@ -793,7 +654,7 @@ Var 2: [11]:=0  N=1*
 1*   3  1=de.XVII
         [3](0) -> N(1)
 
-Var 3: [11]:=0  N=1* 
+Var 3: [12]:=0  N=1* 
     ? :=
          V
 
@@ -802,7 +663,7 @@ Var 3: [11]:=0  N=1*
 2*   4  1=teams 2=grams
         [3](0) -> N(2)
 
-Var 4: [11]:=0  N=2* Q=1* 
+Var 4: [12]:=0  N=2* Q=1* 
     ? :=
          V
 
@@ -811,11 +672,11 @@ Var 4: [11]:=0  N=2* Q=1*
 1*   5  1=E.C.Ghamas 2=E.C.Thoman
         [3](0) -> N(1)
 
-Var 5: [11]:=0  N=1* [10]=2  
+Var 5: [12]:=0  N=1* [13]=2  
     ? :=
          V
     0 :=
-         B C E F J K L P Q R T U Y Z [11]
+         B C E F J K L P Q R T U Y Z [12]
     1 := N
         
     2 :=
@@ -827,37 +688,37 @@ ci=1.00, ri=1.00
 1*   9  1=larily
         [3](0) -> N(1)
 
-Var 9: [11]:=0  N=1* 
+Var 9: [12]:=0  N=1* 
 
 @ app5
 >     studies
 1*  11  1=studios
         [3](0) -> N(1)
 
-Var 11: [11]:=0  N=1* 
+Var 11: [12]:=0  N=1* 
 
 @ app11
 >     his.nose.running
 2*  15  1=his.nose.running.down 2=his.mere.swimming 3=his.more.comming
         [3](0) -> N(2)
 
-Var 15: [11]:=0  K=1* N=2* Q=3* 
+Var 15: [12]:=0  K=1* N=2* Q=3* 
 
 @ app13
 >     drips.down
 1*  17  1=drives.down
         [3](0) -> N(1)
 
-Var 17: [11]:=0  N=1* 
+Var 17: [12]:=0  N=1* 
 
 @ app14
 >     nor
 2*  18  1=now 2=more 3=moe
         [3](0) -> N(2)
 
-Var 18: [11]:=0  N=2* Q=3* [4]=1  
+Var 18: [12]:=0  N=2* Q=3* [10]=1  
     0 :=
-         A B C F K L M P R T U V Y Z [11]
+         A B C F K L M P R T U V Y Z [12]
     1 :=
          E J
     2 := N
@@ -868,19 +729,19 @@ ci=1.00, ri=1.00
 
 @ app17-19
 >     with.his.pocket.handkerchief
-1*  20  1=with.his.handkerchief
+1*  21  1=with.his.handkerchief
         [3](0) -> N(1)
 
-Var 20: [11]:=0  N=1* 
+Var 21: [12]:=0  N=1* 
 
 @ app22
 >     he.has.bedewed
-2*  22  1=he.has.bedwed 2=he.has.bedowed 3=he.had.bedewed
+2*  23  1=he.has.bedwed 2=he.has.bedowed 3=he.had.bedewed
         [3](0) -> N(2)
 
-Var 22: [11]:=0  N=2* R=3* [10]=1  
+Var 23: [12]:=0  N=2* R=3* [13]=1  
     0 :=
-         B C E F J K L P Q T U V Y Z [11]
+         B C E F J K L P Q T U V Y Z [12]
     1 :=
          A M
     2 := N
@@ -889,70 +750,56 @@ Var 22: [11]:=0  N=2* R=3* [10]=1
          R
 ci=1.00, ri=1.00
 
-@ app29
->     his.nails
-1*  27  1=this.rails 2=his.apron
-        [3](0) -> N(1)
-
-Var 27: [11]:=0  N=1* P=2* 
-
 @ app40
 >     him
-1*  33  1=tim
+1*  34  1=tim
         [3](0) -> N(1)
 
-Var 33: [11]:=0  N=1* 
-
-@ app42-43
->     he
-1*  35  1=then 2=then.he
-        [3](0) -> N(1)
-
-Var 35: [11]:=0  N=1* Q=2* 
+Var 34: [12]:=0  N=1* 
 
 @ app47-48
 >     so.that.the.halm
-1*  39  1=so.that.the.balm 2=so.that.the.tralm 3=so.that.the.holm
+1*  40  1=so.that.the.balm 2=so.that.the.tralm 3=so.that.the.holm
         [3](0) -> N(1)
 
-Var 39: [11]:=0  E=2* K=3* N=1* 
+Var 40: [12]:=0  E=2* K=3* N=1* 
 
 @ app61
 >     distend
-1*  49  1=distant 2=disterd 3=disterol
+1*  50  1=distant 2=disterd 3=disterol
         [3](0) -> N(1)
 
-Var 49: [11]:=0  N=1* R=2* U=3* 
+Var 50: [12]:=0  N=1* R=2* U=3* 
 
 @ app62
 >     the
-1*  50  1=that
+1*  51  1=that
         [3](0) -> N(1)
 
-Var 50: [11]:=0  N=1* 
+Var 51: [12]:=0  N=1* 
 
 @ app76
 >     or
-1*  59  1=a
+1*  60  1=a
         [3](0) -> N(1)
 
-Var 59: [11]:=0  N=1* 
+Var 60: [12]:=0  N=1* 
 
 @ app89
 >     he
-1*  72  1=be
+1*  73  1=be
         [3](0) -> N(1)
 
-Var 72: [11]:=0  N=1* 
+Var 73: [12]:=0  N=1* 
 
 @ app96
 >     of.mending
-1   80  1=of.wending 2=of.merding
+1   81  1=of.wending 2=of.merding
         [3](0) -> N(1)
 
-Var 80: [11]:=0  L=1  N=1  [5]=2  
+Var 81: [12]:=0  L=1  N=1  [15]=2  
     0 :=
-         A B C E F J K M P Q T V Y Z [11]
+         A B C E F J K M P Q T V Y Z [12]
     1 := N
          L
     2 :=
@@ -961,21 +808,21 @@ ci=0.67, ri=0.50
 
 @ app98
 >     he
-1*  82  1=has
+1*  83  1=has
         [3](0) -> N(1)
 
-Var 82: [11]:=0  N=1* 
+Var 83: [12]:=0  N=1* 
 
 @ app113-114
 >     then.the.scholar
-4*  94  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
+4*  95  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
         [3](0) -> N(4)
 
-Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2* 
+Var 95: [12]:=0  L=1  N=4* Q=3* U=2* [5]=1  
     ? :=
          C
     0 :=
-         A B K M P R T V Y Z [11]
+         A B K M P R T V Y Z [12]
     1 :=
          E F J L
     2 :=
@@ -984,72 +831,67 @@ Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2*
          Q
     4 := N
         
-ci=0.67, ri=0.33
+ci=0.80, ri=0.67
 
 @ app117-118
 >     a.neglecter
-1*  96  1=a.neglector 2=a.neglected
+1*  97  1=a.neglector 2=a.neglected
         [3](0) -> N(1)
 
-Var 96: [11]:=0  N=1* Q=2* 
-
-@ app119
->     rather.than
-1*  97  1=rathex.than
-        [3](0) -> N(1)
-
-Var 97: [11]:=0  N=1* 
+Var 97: [12]:=0  N=1* Q=2* 
+    ? :=
+         J
 
 @ app128
 >     and.quatrefoil
 3* 104  1=and.guatrefoil 2=and.quatre.foil 3=and.quatrefoel 4=and.greatrefoil 5=and.quaterfoil 6=and.quartrefoil 7=and.guartrefoil
         [3](0) -> N(3)
 
-Var 104: [11]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
+Var 104: [12]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
 
 @ app137-138
 >     of.dust
 2* 111  1=of.dirst 2=of.direst
         [3](0) -> N(2)
 
-Var 111: [11]:=0  L=1  N=2* [4]=1  
+Var 111: [12]:=0  L=1  N=2* [5]=1  
     0 :=
-         A B C F K M P Q R T U V Y Z [11]
+         A B C K M P Q R T U V Y Z [12]
     1 :=
-         E J L
+         E F J L
     2 := N
         
-ci=0.67, ri=0.50
+ci=0.67, ri=0.67
 
 @ app143
 >     leather
 2* 116  1=leatter 2=batter
         [3](0) -> N(2)
 
-Var 116: [11]:=0  N=2* V=1* 
+Var 116: [12]:=0  N=2* V=1* 
 
 @ app145
 >     line.by.line
 1* 118  1=line.by.live
         [3](0) -> N(1)
 
-Var 118: [11]:=0  N=1* 
+Var 118: [12]:=0  N=1* 
 
 @ app149
 >     biting
 1* 122  1=beting
         [3](0) -> N(1)
 
-Var 122: [11]:=0  N=1* 
+Var 122: [12]:=0  N=1* 
 
 @ app168
 >     resists
-3* 137  1=resist 2=resit 3=reset
+3* 136  1=resist 2=resit 3=reset
         [3](1) -> N(3)
 
-Var 137: [11]:=0  B=0  L=2* N=3* [2]=1  
+Var 136: [12]:=0  B=0  L=2* N=3* [14]=1  
     0 :=
-         B C K P R T U V Y Z [11]
+         B C K P R T U V Y Z [12]
     1 :=
          A E F J M Q
     2 :=
@@ -1064,20 +906,20 @@ Extant descendents of P: P
 
 @ app29
 >     his.nails
-2*  27  1=this.rails 2=his.apron
-        [7](0) -> P(2)
+1*  28  1=his.apron
+        [2](0) -> P(1)
 
-Var 27: [11]:=0  N=1* P=2* 
+Var 28: [12]:=0  P=1* 
 
 @ app82
 >     no
-1*  64  1=–
-        [7](0) -> P(1)
+1*  65  1=–
+        [2](0) -> P(1)
 
-Var 64: [11]:=0  P=1* 
+Var 65: [12]:=0  P=1* 
 
 
-Node Q (cost=   20):
+Node Q (cost=   19):
 Extant descendents of Q: Q
 
 @ app-incipit-5
@@ -1085,7 +927,7 @@ Extant descendents of Q: Q
 1*   4  1=teams 2=grams
         [3](0) -> Q(1)
 
-Var 4: [11]:=0  N=2* Q=1* 
+Var 4: [12]:=0  N=2* Q=1* 
     ? :=
          V
 
@@ -1094,30 +936,30 @@ Var 4: [11]:=0  N=2* Q=1*
 1*   7  1=same
         [3](0) -> Q(1)
 
-Var 7: [11]:=0  Q=1* 
+Var 7: [12]:=0  Q=1* 
 
 @ app6
 >     the.winter.s
 1*  12  1=winter.s
         [3](0) -> Q(1)
 
-Var 12: [11]:=0  Q=1* 
+Var 12: [12]:=0  Q=1* 
 
 @ app11
 >     his.nose.running
 3*  15  1=his.nose.running.down 2=his.mere.swimming 3=his.more.comming
         [3](0) -> Q(3)
 
-Var 15: [11]:=0  K=1* N=2* Q=3* 
+Var 15: [12]:=0  K=1* N=2* Q=3* 
 
 @ app14
 >     nor
 3*  18  1=now 2=more 3=moe
         [3](0) -> Q(3)
 
-Var 18: [11]:=0  N=2* Q=3* [4]=1  
+Var 18: [12]:=0  N=2* Q=3* [10]=1  
     0 :=
-         A B C F K L M P R T U V Y Z [11]
+         A B C F K L M P R T U V Y Z [12]
     1 :=
          E J
     2 :=
@@ -1126,35 +968,35 @@ Var 18: [11]:=0  N=2* Q=3* [4]=1
         
 ci=1.00, ri=1.00
 
-@ app24
->     with.the.ugly.moisture
-1*  24  1=until.the.ugly.moisture
+@ app14.5
+>     does.he.think
+1*  19  1=does.the.think
         [3](0) -> Q(1)
 
-Var 24: [11]:=0  Q=1* 
+Var 19: [12]:=0  Q=1* 
 
-@ app42-43
->     he
-2*  35  1=then 2=then.he
-        [3](0) -> Q(2)
+@ app24
+>     with.the.ugly.moisture
+1*  25  1=until.the.ugly.moisture
+        [3](0) -> Q(1)
 
-Var 35: [11]:=0  N=1* Q=2* 
+Var 25: [12]:=0  Q=1* 
 
 @ app53
 >     these.straws
-1*  43  1=these.states
+1*  44  1=these.states
         [3](0) -> Q(1)
 
-Var 43: [11]:=0  Q=1* 
+Var 44: [12]:=0  Q=1* 
 
 @ app60
 >     first
-1   48  1=finst 2=jinst
+1   49  1=finst 2=jinst
         [3](0) -> Q(1)
 
-Var 48: [11]:=0  K=0  L=1  Q=1  V=2* [14]=1  
+Var 49: [12]:=0  K=0  L=1  Q=1  V=2* [6]=1  
     0 :=
-         A B C E F J K M N P Y [11]
+         A B C E F J K M N P Y [12]
     1 := Q
          L R T U Z
     2 :=
@@ -1163,35 +1005,35 @@ ci=0.40, ri=0.40
 
 @ app78
 >     a.cup
-1*  61  1=an.egg
+1*  62  1=an.egg
         [3](0) -> Q(1)
 
-Var 61: [11]:=0  Q=1* 
+Var 62: [12]:=0  Q=1* 
 
 @ app83.5
 >     drops
-1*  65  1=drives
+1*  66  1=drives
         [3](0) -> Q(1)
 
-Var 65: [11]:=0  Q=1* 
+Var 66: [12]:=0  Q=1* 
 
 @ app93
 >     a.prolonged.nap
-1*  77  1=a.prearranged.nap 2=a.long.nap
+1*  78  1=a.prearranged.nap 2=a.long.nap
         [3](0) -> Q(1)
 
-Var 77: [11]:=0  Q=1* Z=2* 
+Var 78: [12]:=0  Q=1* Z=2* 
 
 @ app113-114
 >     then.the.scholar
-3*  94  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
+3*  95  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
         [3](0) -> Q(3)
 
-Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2* 
+Var 95: [12]:=0  L=1  N=4* Q=3* U=2* [5]=1  
     ? :=
          C
     0 :=
-         A B K M P R T V Y Z [11]
+         A B K M P R T V Y Z [12]
     1 :=
          E F J L
     2 :=
@@ -1200,69 +1042,64 @@ Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2*
         
     4 :=
          N
-ci=0.67, ri=0.33
+ci=0.80, ri=0.67
 
 @ app117-118
 >     a.neglecter
-2*  96  1=a.neglector 2=a.neglected
+2*  97  1=a.neglector 2=a.neglected
         [3](0) -> Q(2)
 
-Var 96: [11]:=0  N=1* Q=2* 
-
-@ app123
->     will.stuff
-1* 100  1=will.staff 2=will.fill
-        [3](0) -> Q(1)
-
-Var 100: [11]:=0  Q=1* Z=2* 
+Var 97: [12]:=0  N=1* Q=2* 
+    ? :=
+         J
 
 @ app128
 >     and.quatrefoil
 5* 104  1=and.guatrefoil 2=and.quatre.foil 3=and.quatrefoel 4=and.greatrefoil 5=and.quaterfoil 6=and.quartrefoil 7=and.guartrefoil
         [3](0) -> Q(5)
 
-Var 104: [11]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
+Var 104: [12]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
 
 @ app139
 >     finger
 1* 112  1=fingers
         [3](0) -> Q(1)
 
-Var 112: [11]:=0  Q=1* 
+Var 112: [12]:=0  Q=1* 
 
 @ app141
 >     in
 1* 114  1=on
         [3](0) -> Q(1)
 
-Var 114: [11]:=0  Q=1* 
+Var 114: [12]:=0  Q=1* 
 
 @ app156
 >     hardly.shut
 1* 129  1=heavily.sluit
         [3](0) -> Q(1)
 
-Var 129: [11]:=0  Q=1* 
+Var 129: [12]:=0  Q=1* 
 
 @ app162-163
 >     of.the.dust
 2* 133  1=of.dust 2=of.the.dirt 3=of.dirt
         [3](0) -> Q(2)
 
-Var 133: [11]:=0  Q=2* Y=1* 
+Var 133: [12]:=0  Q=2* Y=1* 
 
 
-Node R (cost=   11):
+Node R (cost=   10):
 Extant descendents of R: R
 
 @ app8-10
 >     is.sharp
 1*  14  1=io.sharp 2=is.in.sharp 3=is.shown
-        [5](0) -> R(1)
+        [15](0) -> R(1)
 
-Var 14: [11]:=0  L=2* R=1* [1]=3  
+Var 14: [12]:=0  L=2* R=1* [3]=3  
     0 :=
-         A B C E F J K M P T U V Y Z [11]
+         A B C E F J K M P T U V Y Z [12]
     1 := R
         
     2 :=
@@ -1274,25 +1111,18 @@ ci=1.00, ri=1.00
 @ app12
 >     from.the.nipping.cold
 1*  16  1=from.the.ripping.cold 2=from.the.sipping.cold
-        [5](0) -> R(1)
+        [15](0) -> R(1)
 
-Var 16: [11]:=0  R=1* U=2* 
-
-@ app20-21
->     until
-2*  21  1=unith 2=of.until
-        [5](0) -> R(2)
-
-Var 21: [11]:=0  L=1* R=2* 
+Var 16: [12]:=0  R=1* U=2* 
 
 @ app22
 >     he.has.bedewed
-3*  22  1=he.has.bedwed 2=he.has.bedowed 3=he.had.bedewed
-        [5](0) -> R(3)
+3*  23  1=he.has.bedwed 2=he.has.bedowed 3=he.had.bedewed
+        [15](0) -> R(3)
 
-Var 22: [11]:=0  N=2* R=3* [10]=1  
+Var 23: [12]:=0  N=2* R=3* [13]=1  
     0 :=
-         B C E F J K L P Q T U V Y Z [11]
+         B C E F J K L P Q T U V Y Z [12]
     1 :=
          A M
     2 :=
@@ -1301,157 +1131,125 @@ Var 22: [11]:=0  N=2* R=3* [10]=1
         
 ci=1.00, ri=1.00
 
+@ app42-43
+>     he
+2*  36  1=the 2=his
+        [15](0) -> R(2)
+
+Var 36: [12]:=0  R=2* [3]=1  
+    0 :=
+         A B C E F J K L M P T U V Y Z [12]
+    1 :=
+         N Q
+    2 := R
+        
+ci=1.00, ri=1.00
+
 @ app56
 >     to.digest.them
-1   46  1=to.digest.then
-        [5](0) -> R(1)
+1   47  1=to.digest.then
+        [15](0) -> R(1)
 
-Var 46: [11]:=0  F=1  R=1  [12]=1  
+Var 47: [12]:=0  R=1  [1]=1  [9]=1  
     0 :=
-         A C L M N P Q U V Y Z [11]
+         A C L M N P Q U V Y Z [12]
     1 := R
          B E F J K T
 ci=0.33, ri=0.67
 
 @ app61
 >     distend
-2*  49  1=distant 2=disterd 3=disterol
-        [5](0) -> R(2)
+2*  50  1=distant 2=disterd 3=disterol
+        [15](0) -> R(2)
 
-Var 49: [11]:=0  N=1* R=2* U=3* 
+Var 50: [12]:=0  N=1* R=2* U=3* 
 
 @ app86
 >     then
-1*  69  1=ther
-        [5](0) -> R(1)
+1*  70  1=ther
+        [15](0) -> R(1)
 
-Var 69: [11]:=0  R=1* 
+Var 70: [12]:=0  R=1* 
 
 @ app95
 >     by.way
-1*  79  1=by
-        [5](0) -> R(1)
+1*  80  1=by
+        [15](0) -> R(1)
 
-Var 79: [11]:=0  R=1* 
+Var 80: [12]:=0  R=1* 
 
 @ app99
 >     folds.back
-1*  83  1=fold.back
-        [5](0) -> R(1)
+1*  84  1=fold.back
+        [15](0) -> R(1)
 
-Var 83: [11]:=0  R=1* 
+Var 84: [12]:=0  R=1* 
 
 @ app128
 >     and.quatrefoil
 4* 104  1=and.guatrefoil 2=and.quatre.foil 3=and.quatrefoel 4=and.greatrefoil 5=and.quaterfoil 6=and.quartrefoil 7=and.guartrefoil
-        [5](0) -> R(4)
+        [15](0) -> R(4)
 
-Var 104: [11]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
-
-@ app144
->     will.hunt
-3* 117  1=will.hurt 2=will.wet 3=will.hort.hust
-        [5](0) -> R(3)
-
-Var 117: [11]:=0  B=1  E=1  L=1  R=3* U=1  [1]=2  
-    0 :=
-         A C F J K M P T V Y Z [11]
-    1 :=
-         B E L U
-    2 :=
-         N Q
-    3 := R
-        
-ci=0.50, ri=0.25
+Var 104: [12]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
 
 
 Node T (cost=    1):
 Extant descendents of T: T
 
-@ app120-121
->     an.inspecter
-0   98  1=an.inspector
-        [12](1) -> T(0)
+@ app119-121
+>     rather.than.an.inspecter
+0   98  1=rather.than.an.inspector
+        [9](1) -> T(0)
 
-Var 98: [11]:=1  B=1  T=0  U=0  [13]=0  
+Var 98: [12]:=1  T=0  U=0  [5]=0  [13]=0  
     0 := T
          A E F J M U
     1 :=
-         B C K L N P Q R V Y Z [11]
+         B C K L N P Q R V Y Z [12]
 ci=0.25, ri=0.50
 
 
-Node U (cost=   15):
+Node U (cost=   12):
 Extant descendents of U: U
-
-@ app-incipit-2
->     Richard.de.Bury
-1*   1  1=Richard.de.Buy 2=Richard.de.Bevey
-        [5](0) -> U(1)
-
-Var 1: [11]:=0  U=1* [3]=2  
-    ? :=
-         V
-    0 :=
-         A B C E F J K L M P R T Y Z [11]
-    1 := U
-        
-    2 :=
-         N Q
-ci=1.00, ri=1.00
 
 @ app-incipit-7
 >     1881
 1*   6  1=18881
-        [5](0) -> U(1)
+        [15](0) -> U(1)
 
-Var 6: [11]:=0  U=1* 
+Var 6: [12]:=0  U=1* 
     ? :=
          V
 
 @ app12
 >     from.the.nipping.cold
 2*  16  1=from.the.ripping.cold 2=from.the.sipping.cold
-        [5](0) -> U(2)
+        [15](0) -> U(2)
 
-Var 16: [11]:=0  R=1* U=2* 
+Var 16: [12]:=0  R=1* U=2* 
 
 @ app51
 >     his
-2*  41  1=this 2=hid
-        [5](0) -> U(2)
+2*  42  1=this 2=hid
+        [15](0) -> U(2)
 
-Var 41: [11]:=0  B=1* U=2* 
+Var 42: [12]:=0  B=1* U=2* 
 
 @ app61
 >     distend
-3*  49  1=distant 2=disterd 3=disterol
-        [5](0) -> U(3)
+3*  50  1=distant 2=disterd 3=disterol
+        [15](0) -> U(3)
 
-Var 49: [11]:=0  N=1* R=2* U=3* 
-
-@ app68
->     being.carelessly.abandoned
-2*  54  1=being.conelessly.abandoned 2=being.carelesssly.abandoned
-        [5](0) -> U(2)
-
-Var 54: [11]:=0  U=2* [9]=1  
-    0 :=
-         A B C E F J L M N P Q R Y Z [11]
-    1 :=
-         K T V
-    2 := U
-        
-ci=1.00, ri=1.00
+Var 50: [12]:=0  N=1* R=2* U=3* 
 
 @ app100
 >     the.margin
-2*  84  1=the.margins 2=the.corners
-        [5](0) -> U(2)
+2*  85  1=the.margins 2=the.corners
+        [15](0) -> U(2)
 
-Var 84: [11]:=0  U=2* [10]=1  
+Var 85: [12]:=0  U=2* [13]=1  
     0 :=
-         B C E F J K L N P Q R T V Y Z [11]
+         B C E F J K L N P Q R T V Y Z [12]
     1 :=
          A M
     2 := U
@@ -1460,12 +1258,12 @@ ci=1.00, ri=1.00
 
 @ app101-103
 >     to.the.no.small.injury
-4*  85  1=to.no.small.injury 2=to.the.great.injury 3=to.the.great.in 4=to.great.injury
-        [5](0) -> U(4)
+4*  86  1=to.no.small.injury 2=to.the.great.injury 3=to.the.great.in 4=to.great.injury
+        [15](0) -> U(4)
 
-Var 85: [11]:=0  U=4* [7]=1  
+Var 86: [12]:=0  U=4* [2]=1  
     0 :=
-         A B E F J K L M N Q R T V Y Z [11]
+         A B E F J K L M N Q R T V Y Z [12]
     1 :=
          C P
     4 := U
@@ -1474,14 +1272,14 @@ ci=1.00, ri=1.00
 
 @ app113-114
 >     then.the.scholar
-2*  94  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
-        [5](0) -> U(2)
+2*  95  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
+        [15](0) -> U(2)
 
-Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2* 
+Var 95: [12]:=0  L=1  N=4* Q=3* U=2* [5]=1  
     ? :=
          C
     0 :=
-         A B K M P R T V Y Z [11]
+         A B K M P R T V Y Z [12]
     1 :=
          E F J L
     2 := U
@@ -1490,51 +1288,35 @@ Var 94: [11]:=0  B=0  F=1  L=1  N=4* Q=3* U=2*
          Q
     4 :=
          N
-ci=0.67, ri=0.33
+ci=0.80, ri=0.67
 
-@ app120-121
->     an.inspecter
-0   98  1=an.inspector
-        [5](1) -> U(0)
+@ app119-121
+>     rather.than.an.inspecter
+0   98  1=rather.than.an.inspector
+        [15](1) -> U(0)
 
-Var 98: [11]:=1  B=1  T=0  U=0  [13]=0  
+Var 98: [12]:=1  T=0  U=0  [5]=0  [13]=0  
     0 := U
          A E F J M T
     1 :=
-         B C K L N P Q R V Y Z [11]
+         B C K L N P Q R V Y Z [12]
 ci=0.25, ri=0.50
 
 @ app135-138
 >     app135.136.app137.138
 1* 109  1=with.dust
-        [5](0) -> U(1)
+        [15](0) -> U(1)
 
-Var 109: [11]:=0  U=1* 
-
-@ app144
->     will.hunt
-1  117  1=will.hurt 2=will.wet 3=will.hort.hust
-        [5](0) -> U(1)
-
-Var 117: [11]:=0  B=1  E=1  L=1  R=3* U=1  [1]=2  
-    0 :=
-         A C F J K M P T V Y Z [11]
-    1 := U
-         B E L
-    2 :=
-         N Q
-    3 :=
-         R
-ci=0.50, ri=0.25
+Var 109: [12]:=0  U=1* 
 
 @ app148
 >     sting
 1  121  1=string
-        [5](0) -> U(1)
+        [15](0) -> U(1)
 
-Var 121: [11]:=0  B=1  C=1  U=1  [10]=1  
+Var 121: [12]:=0  B=1  C=1  U=1  [13]=1  
     0 :=
-         E F J K L N P Q R T V Y Z [11]
+         E F J K L N P Q R T V Y Z [12]
     1 := U
          A B C M
 ci=0.25, ri=0.25
@@ -1542,11 +1324,11 @@ ci=0.25, ri=0.25
 @ app152
 >     is
 1  125  1=to
-        [5](0) -> U(1)
+        [15](0) -> U(1)
 
-Var 125: [11]:=0  B=1  U=1  
+Var 125: [12]:=0  B=1  U=1  
     0 :=
-         A C E F J K L M N P Q R T V Y Z [11]
+         A C E F J K L M N P Q R T V Y Z [12]
     1 := U
          B
 ci=0.50, ri=0.00
@@ -1554,11 +1336,11 @@ ci=0.50, ri=0.00
 @ app160
 >     so
 1  131  1=too
-        [5](0) -> U(1)
+        [15](0) -> U(1)
 
-Var 131: [11]:=0  B=1  U=1  
+Var 131: [12]:=0  B=1  U=1  
     0 :=
-         A C E F J K L M N P Q R T V Y Z [11]
+         A C E F J K L M N P Q R T V Y Z [12]
     1 := U
          B
 ci=0.50, ri=0.00
@@ -1570,13 +1352,13 @@ Extant descendents of V: V
 @ app-incipit-1
 >     –
 3*   0  1=O 2=D 3=–
-        [9](0) -> V(3)
+        [7](0) -> V(3)
 
-Var 0: [11]:=1  V=3* Z=2* [14]=0  
+Var 0: [12]:=1  V=3* Z=2* [6]=0  
     0 :=
          K R T U
     1 :=
-         A B C E F J L M N P Q Y [11]
+         A B C E F J L M N P Q Y [12]
     2 :=
          Z
     3 := V
@@ -1585,19 +1367,19 @@ ci=1.00, ri=1.00
 
 @ app30-32
 >     fetid.filth
-3*  28  1=any.fetid.filth 2=foul.filth 3=1.word.space.filth
-        [9](0) -> V(3)
+3*  29  1=any.fetid.filth 2=foul.filth 3=1.2.word.space.filth
+        [7](0) -> V(3)
 
-Var 28: [11]:=0  A=1* V=3* Y=2* 
+Var 29: [12]:=0  A=1* V=3* Y=2* 
 
 @ app60
 >     first
-2*  48  1=finst 2=jinst
-        [9](1) -> V(2)
+2*  49  1=finst 2=jinst
+        [7](1) -> V(2)
 
-Var 48: [11]:=0  K=0  L=1  Q=1  V=2* [14]=1  
+Var 49: [12]:=0  K=0  L=1  Q=1  V=2* [6]=1  
     0 :=
-         A B C E F J K M N P Y [11]
+         A B C E F J K M N P Y [12]
     1 :=
          L Q R T U Z
     2 := V
@@ -1607,11 +1389,11 @@ ci=0.40, ri=0.40
 @ app140
 >     clad
 2* 113  1=lad 2=–
-        [9](0) -> V(2)
+        [7](0) -> V(2)
 
-Var 113: [11]:=0  V=2* [1]=1  
+Var 113: [12]:=0  V=2* [8]=1  
     0 :=
-         A B C E F J K M P R T U Y Z [11]
+         A B C E F J K M P R T U Y Z [12]
     1 :=
          L N Q
     2 := V
@@ -1621,16 +1403,16 @@ ci=1.00, ri=1.00
 @ app143
 >     leather
 1* 116  1=leatter 2=batter
-        [9](0) -> V(1)
+        [7](0) -> V(1)
 
-Var 116: [11]:=0  N=2* V=1* 
+Var 116: [12]:=0  N=2* V=1* 
 
 @ app155
 >     and
 1* 128  1=ad
-        [9](0) -> V(1)
+        [7](0) -> V(1)
 
-Var 128: [11]:=0  V=1* 
+Var 128: [12]:=0  V=1* 
 
 
 Node Y (cost=    8):
@@ -1639,58 +1421,58 @@ Extant descendents of Y: Y
 @ app4
 >     lounging
 1*  10  1=louging
-        [16](0) -> Y(1)
+        [17](0) -> Y(1)
 
-Var 10: [11]:=0  Y=1* 
+Var 10: [12]:=0  Y=1* 
 
 @ app30-32
 >     fetid.filth
-2*  28  1=any.fetid.filth 2=foul.filth 3=1.word.space.filth
-        [16](0) -> Y(2)
+2*  29  1=any.fetid.filth 2=foul.filth 3=1.2.word.space.filth
+        [17](0) -> Y(2)
 
-Var 28: [11]:=0  A=1* V=3* Y=2* 
+Var 29: [12]:=0  A=1* V=3* Y=2* 
 
 @ app94
 >     and.then
-1*  78  1=an.then
-        [16](0) -> Y(1)
+1*  79  1=an.then
+        [17](0) -> Y(1)
 
-Var 78: [11]:=0  Y=1* 
+Var 79: [12]:=0  Y=1* 
 
 @ app105
 >     now
-1*  87  1=nowe
-        [16](0) -> Y(1)
+1*  88  1=nowe
+        [17](0) -> Y(1)
 
-Var 87: [11]:=0  Y=1* 
+Var 88: [12]:=0  Y=1* 
 
 @ app107
 >     over.and.gone
-1*  89  1=past.and.gone
-        [16](0) -> Y(1)
+1*  90  1=past.and.gone
+        [17](0) -> Y(1)
 
-Var 89: [11]:=0  Y=1* 
+Var 90: [12]:=0  Y=1* 
 
 @ app150
 >     flee
 1* 123  1=flea
-        [16](0) -> Y(1)
+        [17](0) -> Y(1)
 
-Var 123: [11]:=0  Y=1* 
+Var 123: [12]:=0  Y=1* 
 
 @ app162-163
 >     of.the.dust
 1* 133  1=of.dust 2=of.the.dirt 3=of.dirt
-        [16](0) -> Y(1)
+        [17](0) -> Y(1)
 
-Var 133: [11]:=0  Q=2* Y=1* 
+Var 133: [12]:=0  Q=2* Y=1* 
 
 @ app169
 >     the
-1* 138  1=every
-        [16](0) -> Y(1)
+1* 137  1=every
+        [17](0) -> Y(1)
 
-Var 138: [11]:=0  Y=1* 
+Var 137: [12]:=0  Y=1* 
 
 
 Node Z (cost=    5):
@@ -1699,13 +1481,13 @@ Extant descendents of Z: Z
 @ app-incipit-1
 >     –
 2*   0  1=O 2=D 3=–
-        [14](0) -> Z(2)
+        [4](0) -> Z(2)
 
-Var 0: [11]:=1  V=3* Z=2* [14]=0  
+Var 0: [12]:=1  V=3* Z=2* [6]=0  
     0 :=
          K R T U
     1 :=
-         A B C E F J L M N P Q Y [11]
+         A B C E F J L M N P Q Y [12]
     2 := Z
         
     3 :=
@@ -1714,360 +1496,148 @@ ci=1.00, ri=1.00
 
 @ app85
 >     aye
-1*  68  1=yes
-        [14](0) -> Z(1)
+1*  69  1=yes
+        [4](0) -> Z(1)
 
-Var 68: [11]:=0  Z=1* 
+Var 69: [12]:=0  Z=1* 
 
 @ app93
 >     a.prolonged.nap
-2*  77  1=a.prearranged.nap 2=a.long.nap
-        [14](0) -> Z(2)
+2*  78  1=a.prearranged.nap 2=a.long.nap
+        [4](0) -> Z(2)
 
-Var 77: [11]:=0  Q=1* Z=2* 
+Var 78: [12]:=0  Q=1* Z=2* 
 
 @ app123
 >     will.stuff
-2* 100  1=will.staff 2=will.fill
-        [14](0) -> Z(2)
+1* 100  1=will.fill
+        [4](0) -> Z(1)
 
-Var 100: [11]:=0  Q=1* Z=2* 
+Var 100: [12]:=0  Z=1* 
 
 @ app128
 >     and.quatrefoil
 2* 104  1=and.guatrefoil 2=and.quatre.foil 3=and.quatrefoel 4=and.greatrefoil 5=and.quaterfoil 6=and.quartrefoil 7=and.guartrefoil
-        [14](0) -> Z(2)
+        [4](0) -> Z(2)
 
-Var 104: [11]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
+Var 104: [12]:=0  A=6* B=1* M=7* N=3* Q=5* R=4* Z=2* 
 
 
-Node [1] (cost=    6):
-Extant descendents of [1]: L N Q
+Node [1] (cost=    5):
+Extant descendents of [1]: B E F J
 
-@ app8-10
->     is.sharp
-3   14  1=io.sharp 2=is.in.sharp 3=is.shown
-        [2](0) -> [1](3) -> L(2) [3](3)
+@ app39
+>     passage
+1   33  1=panage
+        [11](0) -> [1](1) -> B(1) [5](1)
 
-Var 14: [11]:=0  L=2* R=1* [1]=3  
+Var 33: [12]:=0  [1]=1  
     0 :=
-         A B C E F J K M P T U V Y Z [11]
-    1 :=
-         R
-    2 := L
+         A C K L M N P Q R T U V Y Z [12]
+    1 := B E F J
         
-    3 := N Q
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=1, tn=15, phi=0.791
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=4, fp=0, fn=0, tn=14, phi=1.000
 
-@ app88
->     arms
-1   71  1=hands 2=crumbs
-        [2](0) -> [1](1) -> L(1) [3](1)
+@ app56
+>     to.digest.them
+1   47  1=to.digest.then
+        [11](0) -> [1](1) -> B(1) [5](1)
 
-Var 71: [11]:=0  B=2* [1]=1  
+Var 47: [12]:=0  R=1  [1]=1  [9]=1  
     0 :=
-         A C E F J K M P R T U V Y Z [11]
-    1 := L N Q
-        
-    2 :=
-         B
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+         A C L M N P Q U V Y Z [12]
+    1 := B E F J
+         K R T
+ci=0.33, ri=0.67, ai=0.571, si=0.286, tp=4, fp=3, fn=0, tn=11, phi=0.670
 
-@ app129-132
->     app129.app130.132
-1  105  1=–
-        [2](0) -> [1](1) -> L(1) [3](1)
+@ app57-59
+>     and.no.one.takes.them.out
+1   48  1=–
+        [11](0) -> [1](1) -> B(1) [5](1)
 
-Var 105: [11]:=0  [1]=1  
+Var 48: [12]:=0  [1]=1  
     0 :=
-         A B C E F J K M P R T U V Y Z [11]
-    1 := L N Q
+         A C K L M N P Q R T U V Y Z [12]
+    1 := B E F J
         
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=4, fp=0, fn=0, tn=14, phi=1.000
 
-@ app140
->     clad
-1  113  1=lad 2=–
-        [2](0) -> [1](1) -> L(1) [3](1)
+@ app97
+>     the.wrinkles
+1   82  1=the.creases
+        [11](0) -> [1](1) -> B(1) [5](1)
 
-Var 113: [11]:=0  V=2* [1]=1  
+Var 82: [12]:=0  [1]=1  
     0 :=
-         A B C E F J K M P R T U Y Z [11]
-    1 := L N Q
+         A C K L M N P Q R T U V Y Z [12]
+    1 := B E F J
         
-    2 :=
-         V
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=4, fp=0, fn=0, tn=14, phi=1.000
 
 @ app144
 >     will.hunt
-2  117  1=will.hurt 2=will.wet 3=will.hort.hust
-        [2](0) -> [1](2) -> L(1) [3](2)
+1  117  1=will.hurt 2=will.wet
+        [11](0) -> [1](1) -> B(1) [5](1)
 
-Var 117: [11]:=0  B=1  E=1  L=1  R=3* U=1  [1]=2  
-    0 :=
-         A C F J K M P T V Y Z [11]
-    1 := L
-         B E U
-    2 := N Q
+Var 117: [12]:=0  L=1  [1]=1  [3]=2  [15]=1  
+    ? := F
         
-    3 :=
-         R
-ci=0.50, ri=0.25, ai=1.000, si=1.000, tp=2, fp=0, fn=1, tn=15, phi=0.791
-
-@ app153
->     flung
-1  126  1=fling
-        [2](0) -> [1](1) -> L(1) [3](1)
-
-Var 126: [11]:=0  [1]=1  
     0 :=
-         A B C E F J K M P R T U V Y Z [11]
-    1 := L N Q
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+         A C K M P T V Y Z [12]
+    1 := B E J
+         L R U
+    2 :=
+         N Q
+ci=0.50, ri=0.67, ai=0.500, si=0.200, tp=3, fp=3, fn=0, tn=11, phi=0.627
 
 
 Node [2] (cost=    5):
-Extant descendents of [2]: A B E F J L M N Q
-
-@ app27-28
->     but.a.cobbler.s.apron
-1   26  1=but.a.butcher.s.apron
-        [16](0) -> [2](1) -> [1](1) [13](1)
-
-Var 26: [11]:=0  [2]=1  
-    0 :=
-         C K P R T U V Y Z [11]
-    1 := A B E F J L M N Q
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=9, fp=0, fn=0, tn=9, phi=1.000
-
-@ app66-67
->     and.at.length
-1   53  1=and.the.length
-        [16](0) -> [2](1) -> [1](1) [13](1)
-
-Var 53: [11]:=0  [2]=1  
-    0 :=
-         C K P R T U V Y Z [11]
-    1 := A B E F J L M N Q
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=9, fp=0, fn=0, tn=9, phi=1.000
-
-@ app71-73
->     fruit.or.cheese
-1   56  1=cheese.or.fruit
-        [16](0) -> [2](1) -> [1](1) [13](1)
-
-Var 56: [11]:=0  [2]=1  
-    0 :=
-         C K P R T U V Y Z [11]
-    1 := A B E F J L M N Q
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=9, fp=0, fn=0, tn=9, phi=1.000
-
-@ app125-126
->     and.primroses
-1  102  1=–
-        [16](0) -> [2](1) -> [1](1) [13](1)
-
-Var 102: [11]:=0  B=0  [2]=1  
-    0 := B
-         C K P R T U V Y Z [11]
-    1 := A E F J L M N Q
-        
-ci=0.50, ri=0.86, ai=1.000, si=1.000, tp=8, fp=0, fn=1, tn=9, phi=0.894
-
-@ app168
->     resists
-1  137  1=resist 2=resit 3=reset
-        [16](0) -> [2](1) -> [1](1) [13](1)
-
-Var 137: [11]:=0  B=0  L=2* N=3* [2]=1  
-    0 := B
-         C K P R T U V Y Z [11]
-    1 := A E F J M Q
-        
-    2 := L
-        
-    3 := N
-        
-ci=0.75, ri=0.80, ai=1.000, si=1.000, tp=6, fp=0, fn=3, tn=9, phi=0.707
-
-
-Node [3] (cost=    3):
-Extant descendents of [3]: N Q
-
-@ app-incipit-2
->     Richard.de.Bury
-2    1  1=Richard.de.Buy 2=Richard.de.Bevey
-        [1](0) -> [3](2) -> N(2) Q(2)
-
-Var 1: [11]:=0  U=1* [3]=2  
-    ? :=
-         V
-    0 :=
-         A B C E F J K L M P R T Y Z [11]
-    1 :=
-         U
-    2 := N Q
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=15, phi=1.000
-
-@ app52
->     memory
-1   42  1=mind
-        [1](0) -> [3](1) -> N(1) Q(1)
-
-Var 42: [11]:=0  [3]=1  
-    0 :=
-         A B C E F J K L M P R T U V Y Z [11]
-    1 := N Q
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
-
-@ app77
->     carry
-1   60  1=convey
-        [1](0) -> [3](1) -> N(1) Q(1)
-
-Var 60: [11]:=0  [3]=1  
-    0 :=
-         A B C E F J K L M P R T U V Y Z [11]
-    1 := N Q
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
-
-
-Node [4] (cost=    2):
-Extant descendents of [4]: E J
-
-@ app14
->     nor
-1   18  1=now 2=more 3=moe
-        [8](0) -> [4](1) -> E(1) J(1)
-
-Var 18: [11]:=0  N=2* Q=3* [4]=1  
-    0 :=
-         A B C F K L M P R T U V Y Z [11]
-    1 := E J
-        
-    2 :=
-         N
-    3 :=
-         Q
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
-
-@ app137-138
->     of.dust
-1  111  1=of.dirst 2=of.direst
-        [8](0) -> [4](1) -> E(1) J(1)
-
-Var 111: [11]:=0  L=1  N=2* [4]=1  
-    0 :=
-         A B C F K M P Q R T U V Y Z [11]
-    1 := E J
-         L
-    2 :=
-         N
-ci=0.67, ri=0.50, ai=0.667, si=0.333, tp=2, fp=1, fn=0, tn=15, phi=0.791
-
-
-Node [5] (cost=    3):
-Extant descendents of [5]: R U
-
-@ app45
->     a.multitude
-1   37  1=a.great.multitude
-        [14](0) -> [5](1) -> R(1) U(1)
-
-Var 37: [11]:=0  [5]=1  
-    0 :=
-         A B C E F J K L M N P Q T V Y Z [11]
-    1 := R U
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
-
-@ app64-65
->     from.its.wonted.clothing
-1   52  1=from.its.wonted.closing 2=from.its.wanted.closing
-        [14](2) -> [5](1) -> R(1) U(1)
-
-Var 52: [11]:=2  [5]=1  [7]=0  [10]=0  
-    0 :=
-         A C M P
-    1 := R U
-        
-    2 :=
-         B E F J K L N Q T V Y Z [11]
-ci=0.67, ri=0.75, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
-
-@ app96
->     of.mending
-2   80  1=of.wending 2=of.merding
-        [14](0) -> [5](2) -> R(2) U(2)
-
-Var 80: [11]:=0  L=1  N=1  [5]=2  
-    0 :=
-         A B C E F J K M P Q T V Y Z [11]
-    1 :=
-         L N
-    2 := R U
-        
-ci=0.67, ri=0.50, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
-
-
-Node [7] (cost=    5):
-Extant descendents of [7]: C P
+Extant descendents of [2]: C P
 
 @ app2
 >     youth
 1    8  1=young.man
-        [16](0) -> [7](1) -> C(1) P(1)
+        [17](0) -> [2](1) -> C(1) P(1)
 
-Var 8: [11]:=0  [7]=1  
+Var 8: [12]:=0  [2]=1  
     0 :=
-         A B E F J K L M N Q R T U V Y Z [11]
+         A B E F J K L M N Q R T U V Y Z [12]
     1 := C P
         
 ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
 
 @ app64-65
 >     from.its.wonted.clothing
-0   52  1=from.its.wonted.closing 2=from.its.wanted.closing
-        [16](2) -> [7](0) -> C(0) P(0)
+0   53  1=from.its.wanted.closing
+        [17](1) -> [2](0) -> C(0) P(0)
 
-Var 52: [11]:=2  [5]=1  [7]=0  [10]=0  
+Var 53: [12]:=1  [2]=0  [13]=0  
     0 := C P
          A M
     1 :=
-         R U
-    2 :=
-         B E F J K L N Q T V Y Z [11]
-ci=0.67, ri=0.75, ai=0.500, si=0.167, tp=2, fp=2, fn=0, tn=14, phi=0.661
+         B E F J K L N Q R T U V Y Z [12]
+ci=0.50, ri=0.67, ai=0.500, si=0.167, tp=2, fp=2, fn=0, tn=14, phi=0.661
 
 @ app84
 >     fragments
-1   67  1=crumbs
-        [16](0) -> [7](1) -> C(1) P(1)
+1   68  1=crumbs
+        [17](0) -> [2](1) -> C(1) P(1)
 
-Var 67: [11]:=0  [7]=1  
+Var 68: [12]:=0  [2]=1  
     0 :=
-         A B E F J K L M N Q R T U V Y Z [11]
+         A B E F J K L M N Q R T U V Y Z [12]
     1 := C P
         
 ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
 
 @ app101-103
 >     to.the.no.small.injury
-1   85  1=to.no.small.injury 2=to.the.great.injury 3=to.the.great.in 4=to.great.injury
-        [16](0) -> [7](1) -> C(1) P(1)
+1   86  1=to.no.small.injury 2=to.the.great.injury 3=to.the.great.in 4=to.great.injury
+        [17](0) -> [2](1) -> C(1) P(1)
 
-Var 85: [11]:=0  U=4* [7]=1  
+Var 86: [12]:=0  U=4* [2]=1  
     0 :=
-         A B E F J K L M N Q R T V Y Z [11]
+         A B E F J K L M N Q R T V Y Z [12]
     1 := C P
         
     4 :=
@@ -2077,400 +1647,197 @@ ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
 @ app146
 >     through.the.page
 1  119  1=through.the.book
-        [16](0) -> [7](1) -> C(1) P(1)
+        [17](0) -> [2](1) -> C(1) P(1)
 
-Var 119: [11]:=0  [7]=1  
+Var 119: [12]:=0  [2]=1  
     0 :=
-         A B E F J K L M N Q R T U V Y Z [11]
+         A B E F J K L M N Q R T U V Y Z [12]
     1 := C P
         
 ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
 
 
-Node [8] (cost=    2):
-Extant descendents of [8]: B E J
+Node [3] (cost=    6):
+Extant descendents of [3]: N Q
 
-@ app33-35
->     as.black.as.yet
-1   29  1=as.black.as.jet
-        F(0) -> [8](1) -> B(1) [4](1)
+@ app-incipit-2
+>     Richard.de.Bury
+2    1  1=Richard.de.Buy 2=Richard.de.Bevey
+        [8](0) -> [3](2) -> N(2) Q(2)
 
-Var 29: [11]:=0  [8]=1  [10]=1  
-    ? :=
-         Q
-    0 :=
-         C F K L N P R T U V Y Z [11]
-    1 := B E J
-         A M
-ci=0.50, ri=0.75, ai=0.600, si=0.300, tp=3, fp=2, fn=0, tn=12, phi=0.717
-
-@ app38
->     any
-1   31  1=dry
-        F(0) -> [8](1) -> B(1) [4](1)
-
-Var 31: [11]:=0  [8]=1  
-    0 :=
-         A C F K L M N P Q R T U V Y Z [11]
-    1 := B E J
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
-
-
-Node [9] (cost=    4):
-Extant descendents of [9]: K T V
-
-@ app23
->     the.book
-1   23  1=the.page
-        [14](0) -> [9](1) -> V(1) [12](1)
-
-Var 23: [11]:=0  [9]=1  
-    0 :=
-         A B C E F J L M N P Q R U Y Z [11]
-    1 := K T V
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
-
-@ app68
->     being.carelessly.abandoned
-1   54  1=being.conelessly.abandoned 2=being.carelesssly.abandoned
-        [14](0) -> [9](1) -> V(1) [12](1)
-
-Var 54: [11]:=0  U=2* [9]=1  
-    0 :=
-         A B C E F J L M N P Q R Y Z [11]
-    1 := K T V
-        
-    2 :=
-         U
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
-
-@ app108
->     and.the.flowers
-1   90  1=and.the.howers
-        [14](0) -> [9](1) -> V(1) [12](1)
-
-Var 90: [11]:=0  [9]=1  
-    0 :=
-         A B C E F J L M N P Q R U Y Z [11]
-    1 := K T V
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
-
-@ app151
->     the.sacred.book
-1  124  1=the.holy.book
-        [14](0) -> [9](1) -> V(1) [12](1)
-
-Var 124: [11]:=0  [9]=1  
-    0 :=
-         A B C E F J L M N P Q R U Y Z [11]
-    1 := K T V
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
-
-
-Node [10] (cost=   13):
-Extant descendents of [10]: A M
-
-@ app-incipit-6
->     E.C.Thomas
-2    5  1=E.C.Ghamas 2=E.C.Thoman
-        [13](0) -> [10](2) -> A(2) M(2)
-
-Var 5: [11]:=0  N=1* [10]=2  
+Var 1: [12]:=0  [3]=2  [15]=1  
     ? :=
          V
     0 :=
-         B C E F J K L P Q R T U Y Z [11]
+         A B C E F J K L M P T Y Z [12]
     1 :=
-         N
-    2 := A M
+         R U
+    2 := N Q
         
 ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=15, phi=1.000
 
-@ app15-16
->     of.wiping.it
-1   19  1=to.wipe.it
-        [13](0) -> [10](1) -> A(1) M(1)
+@ app8-10
+>     is.sharp
+3   14  1=io.sharp 2=is.in.sharp 3=is.shown
+        [8](0) -> [3](3) -> N(3) Q(3)
 
-Var 19: [11]:=0  [10]=1  
+Var 14: [12]:=0  L=2* R=1* [3]=3  
     0 :=
-         B C E F J K L N P Q R T U V Y Z [11]
-    1 := A M
+         A B C E F J K M P T U V Y Z [12]
+    1 :=
+         R
+    2 :=
+         L
+    3 := N Q
         
 ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
 
-@ app22
->     he.has.bedewed
-1   22  1=he.has.bedwed 2=he.has.bedowed 3=he.had.bedewed
-        [13](0) -> [10](1) -> A(1) M(1)
+@ app42-43
+>     he
+1   36  1=the 2=his
+        [8](0) -> [3](1) -> N(1) Q(1)
 
-Var 22: [11]:=0  N=2* R=3* [10]=1  
+Var 36: [12]:=0  R=2* [3]=1  
     0 :=
-         B C E F J K L P Q T U V Y Z [11]
-    1 := A M
+         A B C E F J K L M P T U V Y Z [12]
+    1 := N Q
         
     2 :=
-         N
-    3 :=
          R
 ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
 
-@ app33-35
->     as.black.as.yet
-1   29  1=as.black.as.jet
-        [13](0) -> [10](1) -> A(1) M(1)
+@ app52
+>     memory
+1   43  1=mind
+        [8](0) -> [3](1) -> N(1) Q(1)
 
-Var 29: [11]:=0  [8]=1  [10]=1  
+Var 43: [12]:=0  [3]=1  
+    0 :=
+         A B C E F J K L M P R T U V Y Z [12]
+    1 := N Q
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app77
+>     carry
+1   61  1=convey
+        [8](0) -> [3](1) -> N(1) Q(1)
+
+Var 61: [12]:=0  [3]=1  
+    0 :=
+         A B C E F J K L M P R T U V Y Z [12]
+    1 := N Q
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app144
+>     will.hunt
+2  117  1=will.hurt 2=will.wet
+        [8](0) -> [3](2) -> N(2) Q(2)
+
+Var 117: [12]:=0  L=1  [1]=1  [3]=2  [15]=1  
     ? :=
-         Q
+         F
     0 :=
-         C F K L N P R T U V Y Z [11]
-    1 := A M
-         B E J
-ci=0.50, ri=0.75, ai=0.400, si=0.100, tp=2, fp=3, fn=0, tn=12, phi=0.566
-
-@ app44
->     distributes
-1   36  1=distribute
-        [13](0) -> [10](1) -> A(1) M(1)
-
-Var 36: [11]:=0  [10]=1  
-    0 :=
-         B C E F J K L N P Q R T U V Y Z [11]
-    1 := A M
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
-
-@ app64-65
->     from.its.wonted.clothing
-0   52  1=from.its.wonted.closing 2=from.its.wanted.closing
-        [13](2) -> [10](0) -> A(0) M(0)
-
-Var 52: [11]:=2  [5]=1  [7]=0  [10]=0  
-    0 := A M
-         C P
+         A C K M P T V Y Z [12]
     1 :=
-         R U
-    2 :=
-         B E F J K L N Q T V Y Z [11]
-ci=0.67, ri=0.75, ai=0.500, si=0.167, tp=2, fp=2, fn=0, tn=14, phi=0.661
-
-@ app79-80
->     to.his.mouth
-0   62  1=to.and.from.his.mouth
-        [13](1) -> [10](0) -> A(0) M(0)
-
-Var 62: [11]:=1  [10]=0  
-    0 := A M
+         B E J L R U
+    2 := N Q
         
-    1 :=
-         B C E F J K L N P Q R T U V Y Z [11]
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+ci=0.50, ri=0.67, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=15, phi=1.000
 
-@ app92
->     spell
-1   75  1=nap
-        [13](0) -> [10](1) -> A(1) M(1)
 
-Var 75: [11]:=0  [10]=1  
+Node [4] (cost=    1):
+Extant descendents of [4]: K T V Z
+
+@ app68
+>     being.carelessly.abandoned
+1   55  1=being.conelessly.abandoned
+        [6](0) -> [4](1) -> Z(1) [7](1)
+
+Var 55: [12]:=0  [4]=1  
     0 :=
-         B C E F J K L N P Q R T U V Y Z [11]
-    1 := A M
+         A B C E F J L M N P Q R U Y [12]
+    1 := K T V Z
         
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=4, fp=0, fn=0, tn=14, phi=1.000
 
-@ app100
->     the.margin
-1   84  1=the.margins 2=the.corners
-        [13](0) -> [10](1) -> A(1) M(1)
 
-Var 84: [11]:=0  U=2* [10]=1  
-    0 :=
-         B C E F J K L N P Q R T V Y Z [11]
-    1 := A M
-        
-    2 :=
-         U
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+Node [5] (cost=    4):
+Extant descendents of [5]: E F J
 
-@ app110-112
->     in.our.land
-1   93  1=in.the.land
-        [13](0) -> [10](1) -> A(1) M(1)
+@ app113-114
+>     then.the.scholar
+1   95  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
+        [1](0) -> [5](1) -> F(1) [10](1)
 
-Var 93: [11]:=0  [10]=1  
+Var 95: [12]:=0  L=1  N=4* Q=3* U=2* [5]=1  
     ? :=
          C
     0 :=
-         B E F J K L N P Q R T U V Y Z [11]
-    1 := A M
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=15, phi=1.000
+         A B K M P R T V Y Z [12]
+    1 := E F J
+         L
+    2 :=
+         U
+    3 :=
+         Q
+    4 :=
+         N
+ci=0.80, ri=0.67, ai=0.750, si=0.500, tp=3, fp=1, fn=0, tn=13, phi=0.835
 
-@ app124
->     his.volume
-1  101  1=his.volumn
-        [13](0) -> [10](1) -> A(1) M(1)
+@ app119-121
+>     rather.than.an.inspecter
+0   98  1=rather.than.an.inspector
+        [1](1) -> [5](0) -> F(0) [10](0)
 
-Var 101: [11]:=0  [10]=1  
+Var 98: [12]:=1  T=0  U=0  [5]=0  [13]=0  
+    0 := E F J
+         A M T U
+    1 :=
+         B C K L N P Q R V Y Z [12]
+ci=0.25, ri=0.50, ai=0.429, si=0.143, tp=3, fp=4, fn=0, tn=11, phi=0.561
+
+@ app133
+>     vellum
+1  107  1=parchment
+        [1](0) -> [5](1) -> F(1) [10](1)
+
+Var 107: [12]:=0  [5]=1  
     0 :=
-         B C E F J K L N P Q R T U V Y Z [11]
-    1 := A M
+         A B C K L M N P Q R T U V Y Z [12]
+    1 := E F J
         
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
 
-@ app129
->     then.he.will.use
-1  106  1=the.he.will.use
-        [13](0) -> [10](1) -> A(1) M(1)
+@ app137-138
+>     of.dust
+1  111  1=of.dirst 2=of.direst
+        [1](0) -> [5](1) -> F(1) [10](1)
 
-Var 106: [11]:=0  [10]=1  
-    ? :=
-         L N Q
+Var 111: [12]:=0  L=1  N=2* [5]=1  
     0 :=
-         B C E F J K P R T U V Y Z [11]
-    1 := A M
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=13, phi=1.000
-
-@ app148
->     sting
-1  121  1=string
-        [13](0) -> [10](1) -> A(1) M(1)
-
-Var 121: [11]:=0  B=1  C=1  U=1  [10]=1  
-    0 :=
-         E F J K L N P Q R T V Y Z [11]
-    1 := A M
-         B C U
-ci=0.25, ri=0.25, ai=0.400, si=0.100, tp=2, fp=3, fn=0, tn=13, phi=0.570
+         A B C K M P Q R T U V Y Z [12]
+    1 := E F J
+         L
+    2 :=
+         N
+ci=0.67, ri=0.67, ai=0.750, si=0.500, tp=3, fp=1, fn=0, tn=14, phi=0.837
 
 
-Node [11] (cost=    0):
-Extant descendents of [11]: A B C E F J K L M N P Q R T U V Y Z
-
-@ app-incipit-1
->     –
-1    0  1=O 2=D 3=–
-        -> [11](1) -> [14](0) [16](1)
-
-Var 0: [11]:=1  V=3* Z=2* [14]=0  
-    0 := K R T U
-        
-    1 := A B C E F J L M N P Q Y [11]
-        
-    2 := Z
-        
-    3 := V
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=12, fp=0, fn=6, tn=0, phi=0.000
-
-@ app64-65
->     from.its.wonted.clothing
-2   52  1=from.its.wonted.closing 2=from.its.wanted.closing
-        -> [11](2) -> [14](2) [16](2)
-
-Var 52: [11]:=2  [5]=1  [7]=0  [10]=0  
-    0 := A C M P
-        
-    1 := R U
-        
-    2 := B E F J K L N Q T V Y Z [11]
-        
-ci=0.67, ri=0.75, ai=1.000, si=1.000, tp=12, fp=0, fn=6, tn=0, phi=0.000
-
-@ app79-80
->     to.his.mouth
-1   62  1=to.and.from.his.mouth
-        -> [11](1) -> [14](1) [16](1)
-
-Var 62: [11]:=1  [10]=0  
-    0 := A M
-        
-    1 := B C E F J K L N P Q R T U V Y Z [11]
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=16, fp=0, fn=2, tn=0, phi=0.000
-
-@ app92.5
->     of.instinct
-1*  76  1=of
-        -> [11](1) -> [14](1) [16](1)
-
-Var 76: [11]:=1  B=0* 
-
-@ app120-121
->     an.inspecter
-1   98  1=an.inspector
-        -> [11](1) -> [14](1) [16](1)
-
-Var 98: [11]:=1  B=1  T=0  U=0  [13]=0  
-    0 := A E F J M T U
-        
-    1 := B C K L N P Q R V Y Z [11]
-        
-ci=0.25, ri=0.50, ai=1.000, si=1.000, tp=11, fp=0, fn=7, tn=0, phi=0.000
-
-
-Node [12] (cost=    2):
-Extant descendents of [12]: K T
-
-@ app56
->     to.digest.them
-1   46  1=to.digest.then
-        [9](0) -> [12](1) -> K(1) T(1)
-
-Var 46: [11]:=0  F=1  R=1  [12]=1  
-    0 :=
-         A C L M N P Q U V Y Z [11]
-    1 := K T
-         B E F J R
-ci=0.33, ri=0.67, ai=0.286, si=0.048, tp=2, fp=5, fn=0, tn=11, phi=0.443
-
-@ app74
->     open
-1   57  1=opened
-        [9](0) -> [12](1) -> K(1) T(1)
-
-Var 57: [11]:=0  [12]=1  
-    0 :=
-         A B C E F J L M N P Q R U V Y Z [11]
-    1 := K T
-        
-ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
-
-
-Node [13] (cost=    1):
-Extant descendents of [13]: A B E F J M
-
-@ app120-121
->     an.inspecter
-0   98  1=an.inspector
-        [2](1) -> [13](0) -> F(0) [10](0)
-
-Var 98: [11]:=1  B=1  T=0  U=0  [13]=0  
-    0 := A E F J M
-         T U
-    1 := B
-         C K L N P Q R V Y Z [11]
-ci=0.25, ri=0.50, ai=0.714, si=0.476, tp=5, fp=2, fn=1, tn=10, phi=0.645
-
-
-Node [14] (cost=    6):
-Extant descendents of [14]: K R T U V Z
+Node [6] (cost=    6):
+Extant descendents of [6]: K R T U V Z
 
 @ app-incipit-1
 >     –
 0    0  1=O 2=D 3=–
-        [11](1) -> [14](0) -> Z(2) [5](0) [9](0)
+        [12](1) -> [6](0) -> [4](0) [15](0)
 
-Var 0: [11]:=1  V=3* Z=2* [14]=0  
+Var 0: [12]:=1  V=3* Z=2* [6]=0  
     0 := K R T U
         
     1 :=
-         A B C E F J L M N P Q Y [11]
+         A B C E F J L M N P Q Y [12]
     2 := Z
         
     3 := V
@@ -2480,35 +1847,35 @@ ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=4, fp=0, fn=2, tn=12, phi=0.756
 @ app7
 >     frost
 1   13  1=cold
-        [11](0) -> [14](1) -> Z(1) [5](1) [9](1)
+        [12](0) -> [6](1) -> [4](1) [15](1)
 
-Var 13: [11]:=0  [14]=1  
+Var 13: [12]:=0  [6]=1  
     0 :=
-         A B C E F J L M N P Q Y [11]
+         A B C E F J L M N P Q Y [12]
     1 := K R T U V Z
         
 ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=6, fp=0, fn=0, tn=12, phi=1.000
 
 @ app49-50
 >     –
-1   40  1=that.is.the.straw
-        [11](0) -> [14](1) -> Z(1) [5](1) [9](1)
+1   41  1=that.is.the.straw
+        [12](0) -> [6](1) -> [4](1) [15](1)
 
-Var 40: [11]:=0  [14]=1  
+Var 41: [12]:=0  [6]=1  
     0 :=
-         A B C E F J L M N P Q Y [11]
+         A B C E F J L M N P Q Y [12]
     1 := K R T U V Z
         
 ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=6, fp=0, fn=0, tn=12, phi=1.000
 
 @ app60
 >     first
-1   48  1=finst 2=jinst
-        [11](0) -> [14](1) -> Z(1) [5](1) [9](1)
+1   49  1=finst 2=jinst
+        [12](0) -> [6](1) -> [4](1) [15](1)
 
-Var 48: [11]:=0  K=0  L=1  Q=1  V=2* [14]=1  
+Var 49: [12]:=0  K=0  L=1  Q=1  V=2* [6]=1  
     0 := K
-         A B C E F J M N P Y [11]
+         A B C E F J M N P Y [12]
     1 := R T U Z
          L Q
     2 := V
@@ -2517,12 +1884,12 @@ ci=0.40, ri=0.40, ai=0.667, si=0.400, tp=4, fp=2, fn=2, tn=10, phi=0.500
 
 @ app109
 >     have.appeared
-1   91  1=have.opened
-        [11](0) -> [14](1) -> Z(1) [5](1) [9](1)
+1   92  1=have.opened
+        [12](0) -> [6](1) -> [4](1) [15](1)
 
-Var 91: [11]:=0  B=1  [14]=1  
+Var 92: [12]:=0  B=1  [6]=1  
     0 :=
-         A C E F J L M N P Q Y [11]
+         A C E F J L M N P Q Y [12]
     1 := K R T U V Z
          B
 ci=0.50, ri=0.83, ai=0.857, si=0.714, tp=6, fp=1, fn=0, tn=11, phi=0.886
@@ -2530,27 +1897,554 @@ ci=0.50, ri=0.83, ai=0.857, si=0.714, tp=6, fp=1, fn=0, tn=11, phi=0.886
 @ app157-159
 >     for.another.month
 1  130  1=for.another.year
-        [11](0) -> [14](1) -> Z(1) [5](1) [9](1)
+        [12](0) -> [6](1) -> [4](1) [15](1)
 
-Var 130: [11]:=0  B=1  [14]=1  
+Var 130: [12]:=0  B=1  [6]=1  
     0 :=
-         A C E F J L M N P Q Y [11]
+         A C E F J L M N P Q Y [12]
     1 := K R T U V Z
          B
 ci=0.50, ri=0.83, ai=0.857, si=0.714, tp=6, fp=1, fn=0, tn=11, phi=0.886
 
 
-Node [16] (cost=    1):
-Extant descendents of [16]: A B C E F J L M N P Q Y
+Node [7] (cost=    3):
+Extant descendents of [7]: K T V
+
+@ app23
+>     the.book
+1   24  1=the.page
+        [4](0) -> [7](1) -> V(1) [9](1)
+
+Var 24: [12]:=0  [7]=1  
+    0 :=
+         A B C E F J L M N P Q R U Y Z [12]
+    1 := K T V
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+
+@ app108
+>     and.the.flowers
+1   91  1=and.the.howers
+        [4](0) -> [7](1) -> V(1) [9](1)
+
+Var 91: [12]:=0  [7]=1  
+    0 :=
+         A B C E F J L M N P Q R U Y Z [12]
+    1 := K T V
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+
+@ app151
+>     the.sacred.book
+1  124  1=the.holy.book
+        [4](0) -> [7](1) -> V(1) [9](1)
+
+Var 124: [12]:=0  [7]=1  
+    0 :=
+         A B C E F J L M N P Q R U Y Z [12]
+    1 := K T V
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+
+
+Node [8] (cost=    4):
+Extant descendents of [8]: L N Q
+
+@ app88
+>     arms
+1   72  1=hands 2=crumbs
+        [14](0) -> [8](1) -> L(1) [3](1)
+
+Var 72: [12]:=0  B=2* [8]=1  
+    0 :=
+         A C E F J K M P R T U V Y Z [12]
+    1 := L N Q
+        
+    2 :=
+         B
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+
+@ app129-132
+>     app129.app130.132
+1  105  1=–
+        [14](0) -> [8](1) -> L(1) [3](1)
+
+Var 105: [12]:=0  [8]=1  
+    0 :=
+         A B C E F J K M P R T U V Y Z [12]
+    1 := L N Q
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+
+@ app140
+>     clad
+1  113  1=lad 2=–
+        [14](0) -> [8](1) -> L(1) [3](1)
+
+Var 113: [12]:=0  V=2* [8]=1  
+    0 :=
+         A B C E F J K M P R T U Y Z [12]
+    1 := L N Q
+        
+    2 :=
+         V
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+
+@ app153
+>     flung
+1  126  1=fling
+        [14](0) -> [8](1) -> L(1) [3](1)
+
+Var 126: [12]:=0  [8]=1  
+    0 :=
+         A B C E F J K M P R T U V Y Z [12]
+    1 := L N Q
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=3, fp=0, fn=0, tn=15, phi=1.000
+
+
+Node [9] (cost=    2):
+Extant descendents of [9]: K T
+
+@ app56
+>     to.digest.them
+1   47  1=to.digest.then
+        [7](0) -> [9](1) -> K(1) T(1)
+
+Var 47: [12]:=0  R=1  [1]=1  [9]=1  
+    0 :=
+         A C L M N P Q U V Y Z [12]
+    1 := K T
+         B E F J R
+ci=0.33, ri=0.67, ai=0.286, si=0.048, tp=2, fp=5, fn=0, tn=11, phi=0.443
+
+@ app74
+>     open
+1   58  1=opened
+        [7](0) -> [9](1) -> K(1) T(1)
+
+Var 58: [12]:=0  [9]=1  
+    0 :=
+         A B C E F J L M N P Q R U V Y Z [12]
+    1 := K T
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+
+Node [10] (cost=    2):
+Extant descendents of [10]: E J
+
+@ app14
+>     nor
+1   18  1=now 2=more 3=moe
+        [5](0) -> [10](1) -> E(1) J(1)
+
+Var 18: [12]:=0  N=2* Q=3* [10]=1  
+    0 :=
+         A B C F K L M P R T U V Y Z [12]
+    1 := E J
+        
+    2 :=
+         N
+    3 :=
+         Q
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app38
+>     any
+1   32  1=dry
+        [5](0) -> [10](1) -> E(1) J(1)
+
+Var 32: [12]:=0  B=1  [10]=1  
+    0 :=
+         A C F K L M N P Q R T U V Y Z [12]
+    1 := E J
+         B
+ci=0.50, ri=0.50, ai=0.667, si=0.333, tp=2, fp=1, fn=0, tn=15, phi=0.791
+
+
+Node [11] (cost=    1):
+Extant descendents of [11]: A B E F J M
+
+@ app33-35
+>     as.black.as.yet
+1   30  1=as.black.as.jet
+        [14](0) -> [11](1) -> [1](1) [13](1)
+
+Var 30: [12]:=0  F=0  [11]=1  
+    0 := F
+         C K L N P Q R T U V Y Z [12]
+    1 := A B E J M
+        
+ci=0.50, ri=0.75, ai=1.000, si=1.000, tp=5, fp=0, fn=1, tn=12, phi=0.877
+
+
+Node [12] (cost=    0):
+Extant descendents of [12]: A B C E F J K L M N P Q R T U V Y Z
+
+@ app-incipit-1
+>     –
+1    0  1=O 2=D 3=–
+        -> [12](1) -> [6](0) [17](1)
+
+Var 0: [12]:=1  V=3* Z=2* [6]=0  
+    0 := K R T U
+        
+    1 := A B C E F J L M N P Q Y [12]
+        
+    2 := Z
+        
+    3 := V
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=12, fp=0, fn=6, tn=0, phi=0.000
+
+@ app64-65
+>     from.its.wonted.clothing
+1   53  1=from.its.wanted.closing
+        -> [12](1) -> [6](1) [17](1)
+
+Var 53: [12]:=1  [2]=0  [13]=0  
+    0 := A C M P
+        
+    1 := B E F J K L N Q R T U V Y Z [12]
+        
+ci=0.50, ri=0.67, ai=1.000, si=1.000, tp=14, fp=0, fn=4, tn=0, phi=0.000
+
+@ app92.5
+>     of.instinct
+1*  77  1=of
+        -> [12](1) -> [6](1) [17](1)
+
+Var 77: [12]:=1  B=0* 
+
+@ app119-121
+>     rather.than.an.inspecter
+1   98  1=rather.than.an.inspector
+        -> [12](1) -> [6](1) [17](1)
+
+Var 98: [12]:=1  T=0  U=0  [5]=0  [13]=0  
+    0 := A E F J M T U
+        
+    1 := B C K L N P Q R V Y Z [12]
+        
+ci=0.25, ri=0.50, ai=1.000, si=1.000, tp=11, fp=0, fn=7, tn=0, phi=0.000
+
+
+Node [13] (cost=   13):
+Extant descendents of [13]: A M
+
+@ app-incipit-6
+>     E.C.Thomas
+2    5  1=E.C.Ghamas 2=E.C.Thoman
+        [11](0) -> [13](2) -> A(2) M(2)
+
+Var 5: [12]:=0  N=1* [13]=2  
+    ? :=
+         V
+    0 :=
+         B C E F J K L P Q R T U Y Z [12]
+    1 :=
+         N
+    2 := A M
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=15, phi=1.000
+
+@ app15-16
+>     of.wiping.it
+1   20  1=to.wipe.it
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 20: [12]:=0  [13]=1  
+    0 :=
+         B C E F J K L N P Q R T U V Y Z [12]
+    1 := A M
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app22
+>     he.has.bedewed
+1   23  1=he.has.bedwed 2=he.has.bedowed 3=he.had.bedewed
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 23: [12]:=0  N=2* R=3* [13]=1  
+    0 :=
+         B C E F J K L P Q T U V Y Z [12]
+    1 := A M
+        
+    2 :=
+         N
+    3 :=
+         R
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app44
+>     distributes
+1   37  1=distribute
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 37: [12]:=0  [13]=1  
+    0 :=
+         B C E F J K L N P Q R T U V Y Z [12]
+    1 := A M
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app64-65
+>     from.its.wonted.clothing
+0   53  1=from.its.wanted.closing
+        [11](1) -> [13](0) -> A(0) M(0)
+
+Var 53: [12]:=1  [2]=0  [13]=0  
+    0 := A M
+         C P
+    1 :=
+         B E F J K L N Q R T U V Y Z [12]
+ci=0.50, ri=0.67, ai=0.500, si=0.167, tp=2, fp=2, fn=0, tn=14, phi=0.661
+
+@ app79-80
+>     to.and.from.his.mouth
+1   63  1=to.his.mouth
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 63: [12]:=0  [13]=1  
+    0 :=
+         B C E F J K L N P Q R T U V Y Z [12]
+    1 := A M
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app92
+>     spell
+1   76  1=nap
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 76: [12]:=0  [13]=1  
+    0 :=
+         B C E F J K L N P Q R T U V Y Z [12]
+    1 := A M
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app100
+>     the.margin
+1   85  1=the.margins 2=the.corners
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 85: [12]:=0  U=2* [13]=1  
+    0 :=
+         B C E F J K L N P Q R T V Y Z [12]
+    1 := A M
+        
+    2 :=
+         U
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app110-112
+>     in.our.land
+1   94  1=in.the.land
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 94: [12]:=0  [13]=1  
+    ? :=
+         C
+    0 :=
+         B E F J K L N P Q R T U V Y Z [12]
+    1 := A M
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=15, phi=1.000
+
+@ app119-121
+>     rather.than.an.inspecter
+0   98  1=rather.than.an.inspector
+        [11](1) -> [13](0) -> A(0) M(0)
+
+Var 98: [12]:=1  T=0  U=0  [5]=0  [13]=0  
+    0 := A M
+         E F J T U
+    1 :=
+         B C K L N P Q R V Y Z [12]
+ci=0.25, ri=0.50, ai=0.286, si=0.048, tp=2, fp=5, fn=0, tn=11, phi=0.443
+
+@ app124
+>     his.volume
+1  101  1=his.volumn
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 101: [12]:=0  [13]=1  
+    0 :=
+         B C E F J K L N P Q R T U V Y Z [12]
+    1 := A M
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app129
+>     then.he.will.use
+1  106  1=the.he.will.use
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 106: [12]:=0  [13]=1  
+    ? :=
+         L N Q
+    0 :=
+         B C E F J K P R T U V Y Z [12]
+    1 := A M
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=13, phi=1.000
+
+@ app148
+>     sting
+1  121  1=string
+        [11](0) -> [13](1) -> A(1) M(1)
+
+Var 121: [12]:=0  B=1  C=1  U=1  [13]=1  
+    0 :=
+         E F J K L N P Q R T V Y Z [12]
+    1 := A M
+         B C U
+ci=0.25, ri=0.25, ai=0.400, si=0.100, tp=2, fp=3, fn=0, tn=13, phi=0.570
+
+
+Node [14] (cost=    5):
+Extant descendents of [14]: A B E F J L M N Q
+
+@ app27-28
+>     but.a.cobbler.s.apron
+1   27  1=but.a.butcher.s.apron
+        [17](0) -> [14](1) -> [8](1) [11](1)
+
+Var 27: [12]:=0  [14]=1  
+    0 :=
+         C K P R T U V Y Z [12]
+    1 := A B E F J L M N Q
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=9, fp=0, fn=0, tn=9, phi=1.000
+
+@ app66-67
+>     and.at.length
+1   54  1=and.the.length
+        [17](0) -> [14](1) -> [8](1) [11](1)
+
+Var 54: [12]:=0  [14]=1  
+    0 :=
+         C K P R T U V Y Z [12]
+    1 := A B E F J L M N Q
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=9, fp=0, fn=0, tn=9, phi=1.000
+
+@ app71-73
+>     fruit.or.cheese
+1   57  1=cheese.or.fruit
+        [17](0) -> [14](1) -> [8](1) [11](1)
+
+Var 57: [12]:=0  [14]=1  
+    0 :=
+         C K P R T U V Y Z [12]
+    1 := A B E F J L M N Q
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=9, fp=0, fn=0, tn=9, phi=1.000
+
+@ app125-126
+>     and.primroses
+1  102  1=–
+        [17](0) -> [14](1) -> [8](1) [11](1)
+
+Var 102: [12]:=0  B=0  [14]=1  
+    0 := B
+         C K P R T U V Y Z [12]
+    1 := A E F J L M N Q
+        
+ci=0.50, ri=0.86, ai=1.000, si=1.000, tp=8, fp=0, fn=1, tn=9, phi=0.894
+
+@ app168
+>     resists
+1  136  1=resist 2=resit 3=reset
+        [17](0) -> [14](1) -> [8](1) [11](1)
+
+Var 136: [12]:=0  B=0  L=2* N=3* [14]=1  
+    0 := B
+         C K P R T U V Y Z [12]
+    1 := A E F J M Q
+        
+    2 := L
+        
+    3 := N
+        
+ci=0.75, ri=0.80, ai=1.000, si=1.000, tp=6, fp=0, fn=3, tn=9, phi=0.707
+
+
+Node [15] (cost=    4):
+Extant descendents of [15]: R U
+
+@ app-incipit-2
+>     Richard.de.Bury
+1    1  1=Richard.de.Buy 2=Richard.de.Bevey
+        [6](0) -> [15](1) -> R(1) U(1)
+
+Var 1: [12]:=0  [3]=2  [15]=1  
+    ? :=
+         V
+    0 :=
+         A B C E F J K L M P T Y Z [12]
+    1 := R U
+        
+    2 :=
+         N Q
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=15, phi=1.000
+
+@ app45
+>     a.multitude
+1   38  1=a.great.multitude
+        [6](0) -> [15](1) -> R(1) U(1)
+
+Var 38: [12]:=0  [15]=1  
+    0 :=
+         A B C E F J K L M N P Q T V Y Z [12]
+    1 := R U
+        
+ci=1.00, ri=1.00, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app96
+>     of.mending
+2   81  1=of.wending 2=of.merding
+        [6](0) -> [15](2) -> R(2) U(2)
+
+Var 81: [12]:=0  L=1  N=1  [15]=2  
+    0 :=
+         A B C E F J K M P Q T V Y Z [12]
+    1 :=
+         L N
+    2 := R U
+        
+ci=0.67, ri=0.50, ai=1.000, si=1.000, tp=2, fp=0, fn=0, tn=16, phi=1.000
+
+@ app144
+>     will.hunt
+1  117  1=will.hurt 2=will.wet
+        [6](0) -> [15](1) -> R(1) U(1)
+
+Var 117: [12]:=0  L=1  [1]=1  [3]=2  [15]=1  
+    ? :=
+         F
+    0 :=
+         A C K M P T V Y Z [12]
+    1 := R U
+         B E J L
+    2 :=
+         N Q
+ci=0.50, ri=0.67, ai=0.333, si=0.067, tp=2, fp=4, fn=0, tn=11, phi=0.494
+
+
+Node [17] (cost=    1):
+Extant descendents of [17]: A B C E F J L M N P Q Y
 
 @ app170
 >     effect
-1  139  1=effort
-        [11](0) -> [16](1) -> Y(1) [2](1) [7](1)
+1  138  1=effort
+        [12](0) -> [17](1) -> Y(1) [2](1) [14](1)
 
-Var 139: [11]:=0  B=0  [16]=1  
+Var 138: [12]:=0  B=0  [17]=1  
     0 := B
-         K R T U V Z [11]
+         K R T U V Z [12]
     1 := A C E F J L M N P Q Y
         
 ci=0.50, ri=0.83, ai=1.000, si=1.000, tp=11, fp=0, fn=1, tn=6, phi=0.886

@@ -94,405 +94,405 @@
 >     nor
   18  1=now 2=more 3=moe
 
+@ app14.5
+
+>     does.he.think
+  19  1=does.the.think
+
 @ app15-16
 
 >     of.wiping.it
-  19  1=to.wipe.it
+  20  1=to.wipe.it
 
 @ app17-19
 
 >     with.his.pocket.handkerchief
-  20  1=with.his.handkerchief
+  21  1=with.his.handkerchief
 
 @ app20-21
 
 >     until
-  21  1=unith 2=of.until
+  22  1=umtil
 
 @ app22
 
 >     he.has.bedewed
-  22  1=he.has.bedwed 2=he.has.bedowed 3=he.had.bedewed
+  23  1=he.has.bedwed 2=he.has.bedowed 3=he.had.bedewed
 
 @ app23
 
 >     the.book
-  23  1=the.page
+  24  1=the.page
 
 @ app24
 
 >     with.the.ugly.moisture
-  24  1=until.the.ugly.moisture
+  25  1=until.the.ugly.moisture
 
 @ app25-26
 
 >     before.him.no.book
-  25  1=no.book.before.him
+  26  1=no.book.before.him
 
 @ app27-28
 
 >     but.a.cobbler.s.apron
-  26  1=but.a.butcher.s.apron
+  27  1=but.a.butcher.s.apron
 
 @ app29
 
 >     his.nails
-  27  1=this.rails 2=his.apron
+  28  1=his.apron
 
 @ app30-32
 
 >     fetid.filth
-  28  1=any.fetid.filth 2=foul.filth 3=1.word.space.filth
+  29  1=any.fetid.filth 2=foul.filth 3=1.2.word.space.filth
 
 @ app33-35
 
 >     as.black.as.yet
-  29  1=as.black.as.jet
+  30  1=as.black.as.jet
 
 @ app36-37
 
 >     he.marks
-  30  1=he.marked
+  31  1=he.marked
 
 @ app38
 
 >     any
-  31  1=dry
+  32  1=dry
 
 @ app39
 
 >     passage
-  32  1=panage
+  33  1=panage
 
 @ app40
 
 >     him
-  33  1=tim
+  34  1=tim
 
 @ app41
 
 >     –
-  34  1=most
+  35  1=most
 
 @ app42-43
 
 >     he
-  35  1=then 2=then.he
+  36  1=the 2=his
 
 @ app44
 
 >     distributes
-  36  1=distribute
+  37  1=distribute
 
 @ app45
 
 >     a.multitude
-  37  1=a.great.multitude
+  38  1=a.great.multitude
 
 @ app46
 
 >     in.different.places
-  38  1=in.many.places 2=in.multiple.places
+  39  1=in.many.places 2=in.multiple.places
 
 @ app47-48
 
 >     so.that.the.halm
-  39  1=so.that.the.balm 2=so.that.the.tralm 3=so.that.the.holm
+  40  1=so.that.the.balm 2=so.that.the.tralm 3=so.that.the.holm
 
 @ app49-50
 
 >     –
-  40  1=that.is.the.straw
+  41  1=that.is.the.straw
 
 @ app51
 
 >     his
-  41  1=this 2=hid
+  42  1=this 2=hid
 
 @ app52
 
 >     memory
-  42  1=mind
+  43  1=mind
 
 @ app53
 
 >     these.straws
-  43  1=these.states
+  44  1=these.states
 
 @ app54
 
 >     the.book
-  44  1=the.boor
+  45  1=the.boor
 
 @ app55
 
 >     no.stomach
-  45  1=ho.stomach
+  46  1=ho.stomach
 
 @ app56
 
 >     to.digest.them
-  46  1=to.digest.then
+  47  1=to.digest.then
 
 @ app57-59
 
 >     and.no.one.takes.them.out
-  47  1=–
+  48  1=–
 
 @ app60
 
 >     first
-  48  1=finst 2=jinst
+  49  1=finst 2=jinst
 
 @ app61
 
 >     distend
-  49  1=distant 2=disterd 3=disterol
+  50  1=distant 2=disterd 3=disterol
 
 @ app62
 
 >     the
-  50  1=that
+  51  1=that
 
 @ app63
 
 >     book
-  51  1=boor
+  52  1=boor
 
 @ app64-65
 
 >     from.its.wonted.clothing
-  52  1=from.its.wonted.closing 2=from.its.wanted.closing
+  53  1=from.its.wanted.closing
 
 @ app66-67
 
 >     and.at.length
-  53  1=and.the.length
+  54  1=and.the.length
 
 @ app68
 
 >     being.carelessly.abandoned
-  54  1=being.conelessly.abandoned 2=being.carelesssly.abandoned
+  55  1=being.conelessly.abandoned
 
 @ app69-70
 
 >     to.oblivion
-  55  1=–
+  56  1=–
 
 @ app71-73
 
 >     fruit.or.cheese
-  56  1=cheese.or.fruit
+  57  1=cheese.or.fruit
 
 @ app74
 
 >     open
-  57  1=opened
+  58  1=opened
 
 @ app75
 
 >     book
-  58  1=boor
+  59  1=boor
 
 @ app76
 
 >     or
-  59  1=a
+  60  1=a
 
 @ app77
 
 >     carry
-  60  1=convey
+  61  1=convey
 
 @ app78
 
 >     a.cup
-  61  1=an.egg
+  62  1=an.egg
 
 @ app79-80
 
->     to.his.mouth
-  62  1=to.and.from.his.mouth
+>     to.and.from.his.mouth
+  63  1=to.his.mouth
 
 @ app81
 
 >     he
-  63  1=be
+  64  1=be
 
 @ app82
 
 >     no
-  64  1=–
+  65  1=–
 
 @ app83.5
 
 >     drops
-  65  1=drives
+  66  1=drives
 
 @ app83
 
 >     books
-  66  1=boors
+  67  1=boors
 
 @ app84
 
 >     fragments
-  67  1=crumbs
+  68  1=crumbs
 
 @ app85
 
 >     aye
-  68  1=yes
+  69  1=yes
 
 @ app86
 
 >     then
-  69  1=ther
+  70  1=ther
 
 @ app87
 
 >     hastily
-  70  1=hostily
+  71  1=hostily
 
 @ app88
 
 >     arms
-  71  1=hands 2=crumbs
+  72  1=hands 2=crumbs
 
 @ app89
 
 >     he
-  72  1=be
+  73  1=be
 
 @ app90
 
 >     leans
-  73  1=lean
+  74  1=lean
 
 @ app91
 
 >     forward.on.the.book
-  74  1=over
+  75  1=over.the.book
 
 @ app92
 
 >     spell
-  75  1=nap
+  76  1=nap
 
 @ app92.5
 
 >     of.instinct
-  76  1=of
+  77  1=of
 
 @ app93
 
 >     a.prolonged.nap
-  77  1=a.prearranged.nap 2=a.long.nap
+  78  1=a.prearranged.nap 2=a.long.nap
 
 @ app94
 
 >     and.then
-  78  1=an.then
+  79  1=an.then
 
 @ app95
 
 >     by.way
-  79  1=by
+  80  1=by
 
 @ app96
 
 >     of.mending
-  80  1=of.wending 2=of.merding
+  81  1=of.wending 2=of.merding
 
 @ app97
 
 >     the.wrinkles
-  81  1=the.creases
+  82  1=the.creases
 
 @ app98
 
 >     he
-  82  1=has
+  83  1=has
 
 @ app99
 
 >     folds.back
-  83  1=fold.back
+  84  1=fold.back
 
 @ app100
 
 >     the.margin
-  84  1=the.margins 2=the.corners
+  85  1=the.margins 2=the.corners
 
 @ app101-103
 
 >     to.the.no.small.injury
-  85  1=to.no.small.injury 2=to.the.great.injury 3=to.the.great.in 4=to.great.injury
+  86  1=to.no.small.injury 2=to.the.great.injury 3=to.the.great.in 4=to.great.injury
 
 @ app104
 
 >     of.the.book
-  86  1=of.the.boor
+  87  1=of.the.boor
 
 @ app105
 
 >     now
-  87  1=nowe
+  88  1=nowe
 
 @ app106
 
 >     the.rain
-  88  1=the.trian
+  89  1=the.trian
 
 @ app107
 
 >     over.and.gone
-  89  1=past.and.gone
+  90  1=past.and.gone
 
 @ app108
 
 >     and.the.flowers
-  90  1=and.the.howers
+  91  1=and.the.howers
 
 @ app109
 
 >     have.appeared
-  91  1=have.opened
+  92  1=have.opened
 
 @ app110-118
 
 >     app110.112.app113.114.app115.116.app117.118
-  92  1=neglecter
+  93  1=neglecter
 
 @ app110-112
 
 >     in.our.land
-  93  1=in.the.land
+  94  1=in.the.land
 
 @ app113-114
 
 >     then.the.scholar
-  94  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
+  95  1=then.the.scholer 2=then.the.scholor 3=then.the.schools 4=then.the.xlider
 
 @ app115-116
 
 >     we.are.speaking.of
-  95  1=we.are.spearing.of
+  96  1=we.are.spearing.of
 
 @ app117-118
 
 >     a.neglecter
-  96  1=a.neglector 2=a.neglected
+  97  1=a.neglector 2=a.neglected
 
-@ app119
+@ app119-121
 
->     rather.than
-  97  1=rathex.than
-
-@ app120-121
-
->     an.inspecter
-  98  1=an.inspector
+>     rather.than.an.inspecter
+  98  1=rather.than.an.inspector
 
 @ app122
 
@@ -502,7 +502,7 @@
 @ app123
 
 >     will.stuff
- 100  1=will.staff 2=will.fill
+ 100  1=will.fill
 
 @ app124
 
@@ -592,7 +592,7 @@
 @ app144
 
 >     will.hunt
- 117  1=will.hurt 2=will.wet 3=will.hort.hust
+ 117  1=will.hurt 2=will.wet
 
 @ app145
 
@@ -684,22 +684,17 @@
 >     has.found.its.way.within
  135  1=had.found.its.way.within 2=has.found.its.way.in 3=has.formed.within
 
-@ app167
-
->     it
- 136  1=is
-
 @ app168
 
 >     resists
- 137  1=resist 2=resit 3=reset
+ 136  1=resist 2=resit 3=reset
 
 @ app169
 
 >     the
- 138  1=every
+ 137  1=every
 
 @ app170
 
 >     effect
- 139  1=effort
+ 138  1=effort

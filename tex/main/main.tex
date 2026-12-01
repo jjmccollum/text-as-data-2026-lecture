@@ -107,9 +107,9 @@
 		\end{itemize}
 		\item Practice (11:30–12:30)
 		\begin{itemize}
-			\item Getting a Sense of the Text
 			\item Preparing a Collation for Analysis
-			\item Running the Analysis and Examining Its Output
+			\item Running the Analysis
+			\item Getting a Sense of the Text
 			\item Detective Work: Establishing Groups and Finding the Root
 		\end{itemize}
 	\end{itemize}
@@ -999,6 +999,129 @@
 	\begin{center}
 		{\color{KUL-BLUE}\Huge Questions?}
 	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Preparing a Collation for Analysis}
+	Before we get to the really fun stuff, we need to have a collation of witnesses at the variation units where they disagree
+	\begin{itemize}
+		\item<1,2> You learned how to do this in a previous class
+		\item<2> A popular format is the Text Encoding Initiative (TEI) XML format, which we will use for this demonstration
+	\end{itemize}
+	\begin{center}
+		\includegraphics[scale=0.25]{../img/class-tradition-collation-beginning.png}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Preparing a Collation for Analysis}
+	\begin{columns}[T]
+		\begin{column}{0.65\textwidth}
+			It's sometimes helpful to refine a collation
+			\begin{itemize}
+				\item As we will see, \textquote{first-hand} readings and their corrections in a manuscript are both informative, so I added correctors to the list of witnesses
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\centering
+			\includegraphics[scale=0.25]{../img/class-tradition-collation-list-wit.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Preparing a Collation for Analysis}
+	\begin{columns}[T]
+		\begin{column}{0.45\textwidth}
+			It's sometimes helpful to refine a collation
+			\begin{itemize}
+				\item Scribes also copied things that are not strictly part of the text, and they made informative mistakes when they did this, so I also collated their texts of the \textquote{incipit}
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\centering
+			\includegraphics[scale=0.25]{../img/class-tradition-collation-incipit.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Preparing a Collation for Analysis}
+	\begin{columns}[T]
+		\begin{column}{0.45\textwidth}
+			It's sometimes helpful to refine a collation
+			\begin{itemize}
+				\item<1,2> Phylogenetic methods assume that changes in variation units are independent, so I lumped together some units that did not appear to be independent	
+				\item<2> Note: This can be quite subjective! Every field has its \textquote{lumpers} and \textquote{splitters} 
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\centering
+			\textbf{\textquote{Unlumped}}:\\
+			\includegraphics[scale=0.25]{../img/class-tradition-collation-unmerged-units.png}\\
+			\vspace{\baselineskip}
+			\textbf{\textquote{Lumped}}:\\
+			\includegraphics[scale=0.25]{../img/class-tradition-collation-merged-units.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Preparing a Collation for Analysis}
+	\begin{columns}[T]
+		\begin{column}{0.45\textwidth}
+			It's sometimes helpful to refine a collation
+			\begin{itemize}
+				\item<1,2> We might lump together a variant that splits the evidence in an informative way and a variant that splits the evidence in a trivial way
+				\item<2> In these cases, it is helpful to boost the \textquote{signal} over the \textquote{noise} by treating the more trivial variant as a subvariant, which can be ignored in the analysis
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\centering
+			\includegraphics[scale=0.25]{../img/class-tradition-collation-subvariant-1.png}\\
+			\vspace{\baselineskip}
+			\includegraphics[scale=0.25]{../img/class-tradition-collation-subvariant-2.png}\\
+			\vspace{\baselineskip}
+			\includegraphics[scale=0.25]{../img/class-tradition-collation-subvariant-3.png}\\
+			\vspace{\baselineskip}
+			\includegraphics[scale=0.25]{../img/class-tradition-collation-subvariant-4.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Preparing a Collation for Analysis}
+	Next, we have to convert our TEI XML collation to an input for the \texttt{stemma} software
+	\begin{itemize}
+		\item<1,2> We can do this using \texttt{teiphy}, a Python package I co-developed 
+	\end{itemize}
+	\begin{center}
+		\only<1>{\includegraphics[scale=0.2]{../img/teiphy-logo.png}}
+		\only<2>{
+			\footnotesize
+			\texttt{teiphy -{}-format stemma -s"*"}\\
+			\texttt{-t defective -t orthographic -t subreading}\\
+			\texttt{-{}-fill-correctors}\\
+			\texttt{xml/class\_tradition\_apparatus\_jjmccollum.xml}\\
+			\texttt{stemma/class\_tradition\_jjmccollum}
+		}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Running the Analysis}
+	\begin{columns}[T]
+		\begin{column}{0.3\textwidth}
+			Now we can run an analysis in \texttt{stemma}
+			\begin{itemize}
+				\item<1> The initial analysis ignores correctors (\texttt{stemma} can force them to be descendants of the first hands, but this forces it to orient the stemma, which produces implausible results)
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.65\textwidth}
+			\centering
+			\includegraphics[width=\textwidth]{../img/class-tradition-stemma-unrooted.pdf}
+		\end{column}
+	\end{columns}
 \end{frame}
 
 \end{document}

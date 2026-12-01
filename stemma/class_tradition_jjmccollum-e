@@ -1,0 +1,617 @@
+* A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC ;
+
+^ ./class_tradition_jjmccollum_chron
+
+= $? $* ;
+
+@ app-incipit-1
+[ – |*1 O D – ]
+	< 0 K KC R RC T U UC
+	| 1 A B BC C E F FC J JC L LC M N P PC Q QC Y YC
+	| 2 Z ZC
+	| 3 V VC >
+@ app-incipit-2
+[ Richard.de.Bury |*1 Richard.de.Buy Richard.de.Bevey ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC T Y YC Z ZC
+	| 1 R RC U UC
+	| 2 N Q QC >
+@ app-incipit-3
+[ Philobiblon |*1 Philobiblom ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC Y YC Z ZC
+	| 1 N >
+@ app-incipit-4
+[ ch.XVII |*1 de.XVII ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC Y YC Z ZC
+	| 1 N >
+@ app-incipit-5
+[ trans |*1 teams grams ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC R RC T U UC Y YC Z ZC
+	| 1 Q QC
+	| 2 N >
+@ app-incipit-6
+[ E.C.Thomas |*1 E.C.Ghamas E.C.Thoman ]
+	< 0 B BC C E F FC J JC K KC L LC P PC Q QC R RC T U UC Y YC Z ZC
+	| 1 N
+	| 2 A M >
+@ app-incipit-7
+[ 1881 |*1 18881 ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T Y YC Z ZC
+	| 1 U UC >
+@ app1
+[ some |*1 same ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Y YC Z ZC
+	| 1 Q QC >
+@ app2
+[ youth |*1 young.man ]
+	< 0 A B BC E F FC J JC K KC L LC M N Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 C P PC >
+@ app3
+[ lazily |*1 larily ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app4
+[ lounging |*1 louging ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Z ZC
+	| 1 Y YC >
+@ app5
+[ studies |*1 studios ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app6
+[ the.winter.s |*1 winter.s ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Y YC Z ZC
+	| 1 Q QC >
+@ app7
+[ frost |*1 cold ]
+	< 0 A B BC C E F FC J JC L LC M N P PC Q QC Y YC
+	| 1 K KC R RC T U UC V VC Z ZC >
+@ app8-10
+[ is.sharp |*1 io.sharp is.in.sharp is.shown ]
+	< 0 A B BC C E F FC J JC K KC LC M P PC T U UC V VC Y YC Z ZC
+	| 1 R RC
+	| 2 L
+	| 3 N Q QC >
+@ app11
+[ his.nose.running |*1 his.nose.running.down his.mere.swimming his.more.comming ]
+	< 0 A B BC C E F FC J JC KC L LC M P PC R RC T U UC V VC Y YC Z ZC
+	| 1 K
+	| 2 N
+	| 3 Q QC >
+@ app12
+[ from.the.nipping.cold |*1 from.the.ripping.cold from.the.sipping.cold ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC T V VC Y YC Z ZC
+	| 1 R RC
+	| 2 U UC >
+@ app13
+[ drips.down |*1 drives.down ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app14
+[ nor |*1 now more moe ]
+	< 0 A B BC C F FC K KC L LC M P PC R RC T U UC V VC Y YC Z ZC
+	| 1 E J JC
+	| 2 N
+	| 3 Q QC >
+@ app14.5
+[ does.he.think |*1 does.the.think ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC QC R RC T U UC V VC Y YC Z ZC
+	| 1 Q >
+@ app15-16
+[ of.wiping.it |*1 to.wipe.it ]
+	< 0 B BC C E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 A M >
+@ app17-19
+[ with.his.pocket.handkerchief |*1 with.his.handkerchief ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app20-21
+[ until |*1 umtil ]
+	< 0 A B BC C E F FC J JC K KC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 L LC >
+@ app22
+[ he.has.bedewed |*1 he.has.bedwed he.has.bedowed he.had.bedewed ]
+	< 0 B BC C E F FC J JC K KC L LC P PC Q QC RC T U UC V VC Y YC Z ZC
+	| 1 A M
+	| 2 N
+	| 3 R >
+@ app23
+[ the.book |*1 the.page ]
+	< 0 A B BC C E F FC J JC L LC M N P PC Q QC R RC U UC Y YC Z ZC
+	| 1 K KC T V VC >
+@ app24
+[ with.the.ugly.moisture |*1 until.the.ugly.moisture ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Y YC Z ZC
+	| 1 Q QC >
+@ app25-26
+[ before.him.no.book |*1 no.book.before.him ]
+	< 0 A B BC C E F FC J JC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 K KC >
+@ app27-28
+[ but.a.cobbler.s.apron |*1 but.a.butcher.s.apron ]
+	< 0 C K KC P PC R RC T U UC V VC Y YC Z ZC
+	| 1 A B BC E F FC J JC L LC M N Q QC >
+@ app29
+[ his.nails |*1 his.apron ]
+	< 0 A B BC C E F FC J JC K KC L LC M N PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 P >
+@ app30-32
+[ fetid.filth |*1 any.fetid.filth foul.filth 1.2.word.space.filth ]
+	< 0 B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC Z ZC
+	| 1 A
+	| 2 Y YC
+	| 3 V VC >
+@ app33-35
+[ as.black.as.yet |*1 as.black.as.jet ]
+	< 0 C F K KC L LC N P PC Q QC R RC T U UC V VC Y Z ZC
+	| 1 A B BC E FC J JC M YC >
+@ app36-37
+[ he.marks |*1 he.marked ]
+	< 0 A B BC E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 C >
+@ app38
+[ any |*1 dry ]
+	< 0 A C F FC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC E J JC >
+@ app39
+[ passage |*1 panage ]
+	< 0 A C K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC E F FC J JC >
+@ app40
+[ him |*1 tim ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app41
+[ – |*1 most ]
+	< 0 A B BC C E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 M >
+@ app42-43
+[ he |*1 the his ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC QC RC T U UC V VC Y YC Z ZC
+	| 1 N Q
+	| 2 R >
+@ app44
+[ distributes |*1 distribute ]
+	< 0 B BC C E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 A M >
+@ app45
+[ a.multitude |*1 a.great.multitude ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC T V VC Y YC Z ZC
+	| 1 R RC U UC >
+@ app46
+[ in.different.places |*1 in.many.places in.multiple.places ]
+	< 0 A BC C F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 E
+	| 2 B >
+@ app47-48
+[ so.that.the.halm |*1 so.that.the.balm so.that.the.tralm so.that.the.holm ]
+	< 0 A B BC C F FC J JC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N
+	| 2 E
+	| 3 K KC >
+@ app49-50
+[ – |*1 that.is.the.straw ]
+	< 0 A B BC C E F FC J JC L LC M N P PC Q QC Y YC
+	| 1 K KC R RC T U UC V VC Z ZC >
+@ app51
+[ his |*1 this hid ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T V VC Y YC Z ZC
+	| 1 B BC
+	| 2 U UC >
+@ app52
+[ memory |*1 mind ]
+	< 0 A B BC C E F FC J JC K KC L M P PC R RC T U UC V VC Y YC Z ZC
+	| 1 LC N Q QC >
+@ app53
+[ these.straws |*1 these.states ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Y YC Z ZC
+	| 1 Q QC >
+@ app54
+[ the.book |*1 the.boor ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC >
+@ app55
+[ no.stomach |*1 ho.stomach ]
+	< 0 A B BC C E F FC J JC K KC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 L LC >
+@ app56
+[ to.digest.them |*1 to.digest.then ]
+	< 0 A C L LC M N P PC Q QC U UC V VC Y YC Z ZC
+	| 1 B BC E F FC J JC K KC R RC T >
+@ app57-59
+[ and.no.one.takes.them.out |*1 – ]
+	< 0 A C K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC E F FC J JC >
+@ app60
+[ first |*1 finst jinst ]
+	< 0 A B BC C E F FC J JC K KC M N P PC Y YC
+	| 1 L LC Q QC R RC T U UC Z ZC
+	| 2 V VC >
+@ app61
+[ distend |*1 distant disterd disterol ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC T V VC Y YC Z ZC
+	| 1 N
+	| 2 R RC
+	| 3 U UC >
+@ app62
+[ the |*1 that ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app63
+[ book |*1 boor ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC >
+@ app64-65
+[ from.its.wonted.clothing |*1 from.its.wanted.closing ]
+	< 0 A C M P PC
+	| 1 B BC E F FC J JC K KC L LC N Q QC R RC T U UC V VC Y YC Z ZC >
+@ app66-67
+[ and.at.length |*1 and.the.length ]
+	< 0 C K KC P PC R RC T U UC V VC Y YC Z ZC
+	| 1 A B BC E F FC J JC L LC M N Q QC >
+@ app68
+[ being.carelessly.abandoned |*1 being.conelessly.abandoned ]
+	< 0 A B BC C E F FC J JC L LC M N P PC Q QC R RC U UC Y YC ZC
+	| 1 K KC T V VC Z >
+@ app69-70
+[ to.oblivion |*1 – ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC >
+@ app71-73
+[ fruit.or.cheese |*1 cheese.or.fruit ]
+	< 0 C K KC P PC R RC T U UC V VC Y YC Z ZC
+	| 1 A B BC E F FC J JC L LC M N Q QC >
+@ app74
+[ open |*1 opened ]
+	< 0 A B BC C E F FC J JC L LC M N P PC Q QC R RC U UC V Y YC Z ZC
+	| 1 K KC T VC >
+@ app75
+[ book |*1 boor ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC >
+@ app76
+[ or |*1 a ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app77
+[ carry |*1 convey ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC R RC T U UC V VC Y YC Z ZC
+	| 1 N Q QC >
+@ app78
+[ a.cup |*1 an.egg ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Y YC Z ZC
+	| 1 Q QC >
+@ app79-80
+[ to.and.from.his.mouth |*1 to.his.mouth ]
+	< 0 B BC C E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 A M >
+@ app81
+[ he |*1 be ]
+	< 0 A B BC C E F FC J JC K KC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 L LC >
+@ app82
+[ no |*1 – ]
+	< 0 A B BC C E F FC J JC K KC L LC M N Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 P PC >
+@ app83.5
+[ drops |*1 drives ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC QC R RC T U UC V VC Y YC Z ZC
+	| 1 Q >
+@ app83
+[ books |*1 boors ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC >
+@ app84
+[ fragments |*1 crumbs ]
+	< 0 A B BC E F FC J JC K KC L LC M N Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 C P PC >
+@ app85
+[ aye |*1 yes ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC
+	| 1 Z ZC >
+@ app86
+[ then |*1 ther ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC T U UC V VC Y YC Z ZC
+	| 1 R RC >
+@ app87
+[ hastily |*1 hostily ]
+	< 0 A B BC E F FC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 C J JC >
+@ app88
+[ arms |*1 hands crumbs ]
+	< 0 A BC C E F FC J JC K KC M P PC R RC T U UC V VC Y YC Z ZC
+	| 1 L LC N Q QC
+	| 2 B >
+@ app89
+[ he |*1 be ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app90
+[ leans |*1 lean ]
+	< 0 A B BC C E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 M >
+@ app91
+[ forward.on.the.book |*1 over.the.book ]
+	< 0 A BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B >
+@ app92
+[ spell |*1 nap ]
+	< 0 B BC C E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 A M >
+@ app92.5
+[ of.instinct |*1 of ]
+	< 0 B
+	| 1 A BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC >
+@ app93
+[ a.prolonged.nap |*1 a.prearranged.nap a.long.nap ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Y YC
+	| 1 Q QC
+	| 2 Z ZC >
+@ app94
+[ and.then |*1 an.then ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Z ZC
+	| 1 Y YC >
+@ app95
+[ by.way |*1 by ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC T U UC V VC Y YC Z ZC
+	| 1 R RC >
+@ app96
+[ of.mending |*1 of.wending of.merding ]
+	< 0 A B BC C E F FC J JC K KC M P PC Q QC T V VC Y YC Z ZC
+	| 1 L LC N
+	| 2 R RC U UC >
+@ app97
+[ the.wrinkles |*1 the.creases ]
+	< 0 A C K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC E F FC J JC >
+@ app98
+[ he |*1 has ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app99
+[ folds.back |*1 fold.back ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC T U UC V VC Y YC Z ZC
+	| 1 R RC >
+@ app100
+[ the.margin |*1 the.margins the.corners ]
+	< 0 B BC C E F FC J JC K KC L LC N P PC Q QC R RC T V VC Y YC Z ZC
+	| 1 A M
+	| 2 U UC >
+@ app101-103
+[ to.the.no.small.injury |*1 to.no.small.injury to.the.great.injury to.the.great.in to.great.injury ]
+	< 0 A B BC E F FC J JC K KC L LC M N Q QC R T V VC Y YC Z ZC
+	| 1 C P PC
+	| 2 
+	| 3 RC
+	| 4 U UC >
+@ app104
+[ of.the.book |*1 of.the.boor ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC >
+@ app105
+[ now |*1 nowe ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Z ZC
+	| 1 Y YC >
+@ app106
+[ the.rain |*1 the.trian ]
+	< 0 A B BC C E F FC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 J JC >
+@ app107
+[ over.and.gone |*1 past.and.gone ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Z ZC
+	| 1 Y YC >
+@ app108
+[ and.the.flowers |*1 and.the.howers ]
+	< 0 A B BC C E F FC J JC L LC M N P PC Q QC R RC U UC Y YC Z ZC
+	| 1 K KC T V VC >
+@ app109
+[ have.appeared |*1 have.opened ]
+	< 0 A C E F FC J JC L LC M N P PC Q QC Y YC
+	| 1 B BC K KC R RC T U UC V VC Z ZC >
+@ app110-118
+[ app110.112.app113.114.app115.116.app117.118 |*1 neglecter ]
+	< 0 A B BC E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 C >
+@ app110-112
+[ in.our.land |*1 in.the.land ]
+	< 0 B BC E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 A M >
+@ app113-114
+[ then.the.scholar |*1 then.the.scholer then.the.scholor then.the.schools then.the.xlider ]
+	< 0 A B BC K KC M P PC R RC T V VC Y YC Z ZC
+	| 1 E F FC J JC L LC
+	| 2 U UC
+	| 3 Q QC
+	| 4 N >
+@ app115-116
+[ we.are.speaking.of |*1 we.are.spearing.of ]
+	< 0 A B BC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 E >
+@ app117-118
+[ a.neglecter |*1 a.neglector a.neglected ]
+	< 0 A B BC C E F FC JC K KC L LC M P PC R RC T U UC V VC Y YC Z ZC
+	| 1 N
+	| 2 Q QC >
+@ app119-121
+[ rather.than.an.inspecter |*1 rather.than.an.inspector ]
+	< 0 A E F FC J JC M T U UC
+	| 1 B BC C K KC L LC N P PC Q QC R RC V VC Y YC Z ZC >
+@ app122
+[ of.books |*1 by.books ]
+	< 0 A B BC E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 C >
+@ app123
+[ will.stuff |*1 will.fill ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC
+	| 1 Z ZC >
+@ app124
+[ his.volume |*1 his.volumn ]
+	< 0 B BC C E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 A M >
+@ app125-126
+[ and.primroses |*1 – ]
+	< 0 B BC C K KC P PC R RC T U UC V VC Y YC Z ZC
+	| 1 A E F FC J JC L LC M N Q QC >
+@ app127
+[ with.roses |*1 with.voses ]
+	< 0 A B BC C E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 M >
+@ app128
+[ and.quatrefoil |*1 and.guatrefoil and.quatre.foil and.quatrefoel and.greatrefoil and.quaterfoil and.quartrefoil and.guartrefoil ]
+	< 0 C E F FC J JC K KC L LC P PC T U UC V VC Y YC
+	| 1 B BC
+	| 2 Z ZC
+	| 3 N
+	| 4 R RC
+	| 5 Q QC
+	| 6 A
+	| 7 M >
+@ app129-132
+[ app129.app130.132 |*1 – ]
+	< 0 A B BC C E F FC J JC K KC M P PC R RC T U UC V VC Y YC Z ZC
+	| 1 L LC N Q QC >
+@ app129
+[ then.he.will.use |*1 the.he.will.use ]
+	< 0 B BC C E F FC J JC K KC P PC R RC T U UC V VC Y YC Z ZC
+	| 1 A M >
+@ app130-132
+[ his.wet.and.perspiring.hands.to.turn.over.the.volumes |*1 his.wet.and.sweating.hands.to.turn.over.the.volumes ]
+	< 0 A B BC C E F FC J JC K KC M P PC R RC T U UC V Y YC Z ZC
+	| 1 VC >
+@ app133
+[ vellum |*1 parchment ]
+	< 0 A B BC C K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 E F FC J JC >
+@ app134
+[ covered |*1 – ]
+	< 0 A B BC E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 C >
+@ app135-138
+[ app135.136.app137.138 |*1 with.dust ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T V VC Y YC Z ZC
+	| 1 U UC >
+@ app135-136
+[ with.all.kinds |*1 in.all.kinds ]
+	< 0 A B BC C E F FC JC K KC L LC M N P PC Q QC R RC T V VC Y YC Z ZC
+	| 1 J >
+@ app137-138
+[ of.dust |*1 of.dirst of.direst ]
+	< 0 A B BC C K KC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 E F FC J JC L LC
+	| 2 N >
+@ app139
+[ finger |*1 fingers ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Y YC Z ZC
+	| 1 Q QC >
+@ app140
+[ clad |*1 lad – ]
+	< 0 A B BC C E F FC J JC K KC M P PC R RC T U UC Y YC Z ZC
+	| 1 L LC N Q QC
+	| 2 V VC >
+@ app141
+[ in |*1 on ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Y YC Z ZC
+	| 1 Q QC >
+@ app142
+[ long.used |*1 old ]
+	< 0 A B BC E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 C >
+@ app143
+[ leather |*1 leatter batter ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC Y YC Z ZC
+	| 1 V VC
+	| 2 N >
+@ app144
+[ will.hunt |*1 will.hurt will.wet ]
+	< 0 A C JC K KC M P PC T V VC Y YC Z ZC
+	| 1 B BC E J L LC R RC U UC
+	| 2 N Q QC >
+@ app145
+[ line.by.line |*1 line.by.live ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app146
+[ through.the.page |*1 through.the.book ]
+	< 0 A B BC E F FC J JC K KC L LC M N Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 C P PC >
+@ app147
+[ the |*1 te ]
+	< 0 A B BC C E F FC J JC K KC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 L LC >
+@ app148
+[ sting |*1 string ]
+	< 0 BC E F FC J JC K KC L LC N P PC Q QC R RC T V VC Y YC Z ZC
+	| 1 A B C M U UC >
+@ app149
+[ biting |*1 beting ]
+	< 0 A B BC C E F FC J JC K KC L LC M P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 N >
+@ app150
+[ flee |*1 flea ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Z ZC
+	| 1 Y YC >
+@ app151
+[ the.sacred.book |*1 the.holy.book ]
+	< 0 A B BC C E F FC J JC L LC M N P PC Q QC R RC U UC Y YC Z ZC
+	| 1 K KC T V VC >
+@ app152
+[ is |*1 to ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T V VC Y YC Z ZC
+	| 1 B BC U UC >
+@ app153
+[ flung |*1 fling ]
+	< 0 A B BC C E F FC J JC K KC M P PC R RC T U UC V VC Y YC Z ZC
+	| 1 L LC N Q QC >
+@ app154
+[ aside |*1 asid ]
+	< 0 A B BC C E F FC J JC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 M >
+@ app155
+[ and |*1 ad ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC Y YC Z ZC
+	| 1 V VC >
+@ app156
+[ hardly.shut |*1 heavily.sluit ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Y YC Z ZC
+	| 1 Q QC >
+@ app157-159
+[ for.another.month |*1 for.another.year ]
+	< 0 A C E F FC J JC L LC M N P PC Q QC Y YC
+	| 1 B BC K KC R RC T U UC V VC Z ZC >
+@ app160
+[ so |*1 too ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T V VC Y YC Z ZC
+	| 1 B BC U UC >
+@ app161
+[ full |*1 fell ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC >
+@ app162-163
+[ of.the.dust |*1 of.dust of.the.dirt of.dirt ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC R RC T U UC V VC Z ZC
+	| 1 Y YC
+	| 2 Q
+	| 3 QC >
+@ app164
+[ – |*1 too ]
+	< 0 A C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 B BC >
+@ app165-166
+[ has.found.its.way.within |*1 had.found.its.way.within has.found.its.way.in has.formed.within ]
+	< 0 A BC C E F FC K KC L LC N P PC Q QC R RC T U UC V VC Y YC Z ZC
+	| 1 
+	| 2 J JC M
+	| 3 B >
+@ app168
+[ resists |*1 resist resit reset ]
+	< 0 B BC C K KC P PC R RC T U UC V VC Y YC Z ZC
+	| 1 A E F FC J JC M Q QC
+	| 2 L LC
+	| 3 N >
+@ app169
+[ the |*1 every ]
+	< 0 A B BC C E F FC J JC K KC L LC M N P PC Q QC R RC T U UC V VC Z ZC
+	| 1 Y YC >
+@ app170
+[ effect |*1 effort ]
+	< 0 B BC K KC R RC T U UC V VC Z ZC
+	| 1 A C E F FC J JC L LC M N P PC Q QC Y YC >
