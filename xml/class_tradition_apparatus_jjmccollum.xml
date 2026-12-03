@@ -77,7 +77,7 @@
 			<app xml:id="app-incipit-2" ana="#Common">
 				<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #T #Y #Z">Richard de Bury</rdg>
 				<rdg n="2" wit="#R #U">Richard de Buy</rdg>
-				<rdg n="3" wit="#N #Q">Richard de Bevey</rdg><!-- JJM: An indicative error for N Q, which is almost certainly because "Richard de Bury" in L looks like "Richard de Bevey" -->
+				<rdg n="3" wit="#N #Q">Richard de Bevey</rdg>
 			</app>
 			<app xml:id="app-incipit-3" ana="#Common">
 				<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #Y #Z">Philobiblon</rdg>
@@ -101,8 +101,8 @@
 				<rdg n="3" wit="#A #M">E. C. Thoman</rdg><!-- JJM: An indicative error for A M -->
 			</app>
 			<app xml:id="app-incipit-7" ana="#Common">
-				<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #Y #Z">1881</rdg>
-				<rdg n="2" wit="#U">18881</rdg>
+				<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #Y #Z">1888</rdg>
+				<rdg n="2" wit="#U">18881</rdg><!-- JJM: misreading of the right parenthesis -->
 			</app>
 		</s>
         <s n="1">
@@ -143,10 +143,9 @@
 						<rdg n="2-f1" type="defective" wit="#K*">cold drips down nor does he think</rdg><!-- JJM: The first hand suffered a skip of the eye from this "cold" to that of "the nipping cold" -->
 					</app> 
 					<app xml:id="app8-10" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #LC #M #P #T #U #V #Y #Z">is sharp</rdg>
-						<rdg n="2" wit="#R">io sharp</rdg>
-						<rdg n="3" wit="#L*">is in sharp</rdg>
-						<rdg n="4" wit="#N #Q">is shown</rdg>
+						<rdg n="1" wit="#A #B #C #E #F #J #K #LC #M #P #R #T #U #V #Y #Z">is sharp</rdg>
+						<rdg n="2" wit="#L*">is in sharp</rdg>
+						<rdg n="3" wit="#N #Q">is shown</rdg>
 					</app>  
 					<!-- JJM: Here again, the obvious mistakes of N and Q are due to different misreadings of L's handwriting. -->
 					<app xml:id="app11" ana="#Common">
@@ -187,9 +186,8 @@
 						<rdg n="2" wit="#A #M">to wipe it</rdg>
 					</app>
 					<app xml:id="app17-19" ana="#Rare">
-						<rdg n="1" wit="#A #C #E #F #J #K #L #M #P #Q #T #U #V #Y #Z">with his pocket handkerchief</rdg>
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">with his pocket handkerchief</rdg>
 						<rdg n="1-f1" type="defective" wit="#B">whit his pocket handkerchief</rdg>
-						<rdg n="1-f2" type="defective" wit="#R">with this pocket handkerchief</rdg>
 						<rdg n="2" wit="#N">with his handkerchief</rdg>
 					</app>
 					<app xml:id="app20-21" ana="#Common">
@@ -243,12 +241,11 @@
           are stuffed with 
 		  			<!-- JJM: Did the scribe of V leave a one-word space as a diplomatic solution to an awareness of different readings here? -->
 					<app xml:id="app30-32" ana="#Rare">
-						<rdg n="1" wit="#C #E #F #J #M #P #Z">fetid filth</rdg>
-						<rdg n="1-f1" type="defective" wit="#B">fetr d filth</rdg><!-- JJM: Like all of B's misspellings of "book" as "boor," this is likely a misreading of F's handwriting, in which "fetid" looks similar to "fetr'd". -->
-						<rdg n="1-f2" type="defective" wit="#K #L #N #Q #R #T #U">fetidfilth</rdg>
-						<rdg n="2" wit="#A">any fetid filth</rdg>
-						<rdg n="3" wit="#Y">foul filth</rdg>
-						<rdg n="4" wit="#V"><space unit="word" extent="1-2"/>filth</rdg>
+						<rdg n="1" wit="#C #E #F #J #P #Z">fetid filth</rdg>
+						<rdg n="1-f1" type="defective" wit="#B">fetr d filth</rdg>
+						<rdg n="1-f2" type="defective" wit="#A #K #L #M #N #Q #R #T #U">fetidfilth</rdg>
+						<rdg n="2" wit="#Y">foul filth</rdg>
+						<rdg n="3" wit="#V"><space unit="word" extent="1-2"/>filth</rdg>
 					</app> 
 					<!-- JJM: "Jet black" is a common English phrase for the darkest shade of black.
 					The "jet" referenced here is not the aircraft (which would not have been invented yet!), 
@@ -274,13 +271,12 @@
 					</app> 
           with which 
 					<app xml:id="app36-37" ana="#Medium">
-						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">he marks</rdg>
-						<rdg n="1-f1" type="defective" wit="#Q">te mocks</rdg>
-						<rdg n="2" wit="#C">he marked</rdg>
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y #Z">he marks</rdg>
+						<rdg n="2" wit="#Q">te mocks</rdg>
 					</app>
 					<app xml:id="app38" ana="#Common">
 						<rdg n="1" wit="#A #C #F #K #L #M #N #P #Q #R #T #U #V #Y #Z">any</rdg>
-						<rdg n="2" wit="#B #E #J">dry</rdg><!-- JJM: Probably a misreading of F's handwriting, in which "any" looks like "dry" here -->
+						<rdg n="2" wit="#B #E #J">dry</rdg>
 					</app> 
 					<app xml:id="app39" ana="#Common">
 						<rdg n="1" wit="#A #C #K #L #M #N #P #Q #R #T #U #V #Y #Z">passage</rdg>
@@ -345,15 +341,10 @@
 						<rdg n="1" type="om" wit="#A #B #C #E #F #J #L #M #N #P #Q #Y"/>
 						<rdg n="2" wit="#K #R #T #U #V #Z">that is the straw</rdg><!-- JJM: An indicative error for K R T U V Z. -->
 					</app> 
-          			may remind him of what 
-					<app xml:id="app51" ana="#Common">
-						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #V #Y #Z">his</rdg>
-						<rdg n="2" wit="#B">this</rdg>
-						<rdg n="3" wit="#U">hid</rdg>
-					</app> 
-					<app xml:id="app52" ana="#Rare">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #L* #M #P #R #T #U #V #Y #Z">memory</rdg>
-						<rdg n="2" wit="#LC #N #Q">mind</rdg><!-- JJM: Indicative error for N Q; it is likely that they descend from the corrected manuscript L -->
+          			may remind him of what
+					<app xml:id="app51-52" ana="#Rare">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L* #M #P #R #T #U #V #Y #Z">his memory</rdg>
+						<rdg n="2" wit="#LC #N #Q">his mind</rdg>
 					</app> 
           cannot retain
         </s>
@@ -367,14 +358,10 @@
 						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">the book</rdg>
 						<rdg n="2" wit="#B">the boor</rdg>
 					</app> 
-          has 
-					<app xml:id="app55" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Q #R #T #U #V #Y #Z">no stomach</rdg>
-						<rdg n="2" wit="#L">ho stomach</rdg>
-					</app> 
+          has no stomach
 					<app xml:id="app56" ana="#Common">
-						<rdg n="1" wit="#A #C #L #M #N #P #Q #U #V #Y #Z">to digest them</rdg>
-						<rdg n="2" wit="#B #E #F #J #K #R #T">to digest then</rdg>
+						<rdg n="1" wit="#A #C #L #M #N #P #Q #U #Y #Z">to digest them</rdg>
+						<rdg n="2" wit="#B #E #F #J #K #R #T #V">to digest then</rdg>
 					</app> 
 					<!-- JJM: Does "and no one takes them out" follow "because the book has no stomach to digest them"? 
 					The passage makes perfect sense whether it is included or not.
@@ -383,14 +370,13 @@
 					It could have been added as a clarification, 
 					or it could have been removed because it was considered an unnecessary interruption of the author's thought. -->
 					<app xml:id="app57-59" ana="#Rare">
-						<rdg n="1" wit="#A #C #L #M #N #P #Q #R #T #U #V #Y #Z">and no one takes them out</rdg>
-						<rdg n="1-f1" type="defective" wit="#K">and no one taken them out</rdg>
+						<rdg n="1" wit="#A #C #K #L #M #N #P #Q #R #T #U #V #Y #Z">and no one takes them out</rdg>
 						<rdg n="2" type="om" wit="#B #E #F #J"/>
 					</app> 
 					<app xml:id="app60" ana="#Common">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Y">first</rdg>
 						<rdg n="2" wit="#L #Q #R #T #U #Z">finst</rdg>
-						<rdg n="3" wit="#V">jinst</rdg>
+						<rdg n="3" wit="#V">jinst</rdg><!-- JJM: This looks like it was a misreading of T's handwriting -->
 					</app> 
 					<app xml:id="app61" ana="#Common">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #T #V #Y #Z">distend</rdg>
@@ -418,8 +404,10 @@
 					<app xml:id="app64-65" ana="#Medium">
 						<rdg n="1" wit="#A #M">from its wonted clothing</rdg>
 						<rdg n="1-f1" type="defective" wit="#C #P">from its wontend clothing</rdg>
-						<rdg n="2" wit="#B #E #F #J #K #L #N #Q #T #V #Y #Z">from its wanted closing</rdg>
-						<rdg n="2-f1" type="defective" wit="#R #U">from its worked closing</rdg>
+						<rdg n="2" wit="#Y">from its wonted closing</rdg>
+						<rdg n="3" wit="#B #E #F #J #L #N #Q #T #V #Z">from its wanted closing</rdg>
+						<witDetail n="W2/3-1" type="ambiguous" wit="#K" target="2 3">from its w<choice><unclear>a</unclear><unclear>o</unclear></choice>nted closing</rdg>
+						<witDetail n="W2/3-2" type="ambiguous" wit="#R #U" target="2 3">from its worked closing</witDetail>
 					</app>
 		  			<!-- JJM: Another even split of the evidence. 
 					Intrinsically, "at length," an adverbial phrase that modifies "being ... abandoned," makes much more sense than the noun phrase "the length."
@@ -433,15 +421,16 @@
 					<app xml:id="app66-67" ana="#Medium">
 						<rdg n="1" wit="#C #K #P #R #T #U #V #Z">and at length</rdg>
 						<rdg n="1-f1" type="defective" wit="#Y">and at lenght</rdg>
-						<rdg n="2" wit="#A #B #E #F #J #L #M #N #Q">and the length</rdg><!-- JJM: An indicative error for A B E F J L M N Q; these same witnesses have "but a butcher's apron" in app27-28 -->
+						<rdg n="2" wit="#A #B #E #F #J #L #M #N #Q">and the length</rdg>
 					</app> 
 					<app xml:id="app68" ana="#Common">
 						<rdg n="1" wit="#A #B #C #E #F #J #L #M #N #P #Q #R #U #Y #ZC">being carelessly abandoned</rdg>
-						<rdg n="2" wit="#K #T #V #Z*">being conelessly abandoned</rdg>
+						<rdg n="2" wit="#Z*">being canelessly abandoned</rdg>
+						<rdg n="3" wit="#K #T #V">being conelessly abandoned</rdg>
 					</app>  
 					<app xml:id="app69-70" ana="#Rare">
-						<rdg n="1" wit="#A #C #E #F #K #M #N #P #Q #R #T #U #V #Y #Z">to oblivion</rdg>
-						<rdg n="1-f1" type="defective" wit="#J">to oblivim</rdg>
+						<rdg n="1" wit="#A #C #E #K #M #N #P #Q #R #T #U #V #Y #Z">to oblivion</rdg>
+						<rdg n="1-f1" type="defective" wit="#F #J">to oblivim</rdg>
 						<rdg n="1-f2" type="defective" wit="#L">to oblivium</rdg>
 						<rdg n="2" type="om" wit="#B"/>
 					</app> 
@@ -451,11 +440,9 @@
           he does not fear to eat 
 		  			<!-- JJM: Intrinsic and transcriptional probabilities are equivocal here. -->
 					<app xml:id="app71-73" ana="#Medium">
-						<rdg n="1" wit="#C #K #T #U #V #Y #Z">fruit or cheese</rdg>
-						<rdg n="1-f1" type="defective" wit="#R">fruit or cleese</rdg>
+						<rdg n="1" wit="#C #K #R #T #U #V #Y #Z">fruit or cheese</rdg>
 						<rdg n="1-s1" type="subreading" wit="#P">fruit on cheese</rdg>
-						<rdg n="2" wit="#A #B #E #F #J #L #M #N">cheese or fruit</rdg>
-						<rdg n="2-f1" type="defective" wit="#Q">cheese or truit</rdg>
+						<rdg n="2" wit="#A #B #E #F #J #L #M #N #Q">cheese or fruit</rdg>
 					</app>
           over an 
 					<app xml:id="app74" ana="#Medium">
@@ -483,7 +470,9 @@
 					The longer reading makes explicit what the shorter reading implies, since the student presumably isn't eating the cup. 
 					Transcriptionally, there is no mechanical reason for the loss of "and from," 
 					but the phrase could have been added as a clarification on the basis of logic or the commonness of paired references to "to and fro(m)."
-					If "to his mouth" is original, then it is likely that multiple scribes independently added "and from." 
+					Nevertheless, A and M both frequently feature small omissions, 
+					so the loss of these words may have been the result of a skip of the eye in their common ancestor.
+					If "to his mouth" is original, then multiple scribes could have independently added "and from." 
 					Given the common nature of the longer phrase, this would not be unreasonable. -->
 					<app xml:id="app79-80" ana="#Medium">
 						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">to and from his mouth</rdg>
@@ -494,13 +483,8 @@
 						<rdg n="1" wit="#A #B #C #E #F #J #K #M #N #P #Q #R #T #U #V #Y #Z">he</rdg>
 						<rdg n="2" wit="#L">be</rdg>
 					</app> 
-          has 
-					<app xml:id="app82" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #Q #R #T #U #V #Y #Z">no</rdg>
-						<rdg n="2" type="om" wit="#P"/>
-					</app> 
-          wallet at hand he
-		  			<app xml:id="app83.5" ana="#Common">
+          has no wallet at hand he
+		  			<app xml:id="app82" ana="#Common">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #QC #R #T #U #V #Y #Z">drops</rdg>
 						<rdg n="2" wit="#Q*">drives</rdg>
 					</app>
@@ -543,20 +527,15 @@
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">he</rdg>
 						<rdg n="2" wit="#N">be</rdg>
 					</app> 
-					<app xml:id="app90" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">leans</rdg>
-						<rdg n="2" wit="#M">lean</rdg>
-					</app> 
-					<app xml:id="app91" ana="#Medium">
-						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">forward on the book</rdg>
-						<rdg n="1-f1" type="defective" wit="#BC">forward on the boor</rdg>
-						<rdg n="2" wit="">over the book</rdg>
-						<rdg n="2-f1" type="defective" wit="#B*">over the boor</rdg>
+					<app xml:id="app90-91" ana="#Medium">
+						<rdg n="1" wit="#A #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">leans forward on the book</rdg>
+						<rdg n="1-f1" type="defective" wit="#BC">leans forward on the boor</rdg>
+						<rdg n="2" wit="">leans over the book</rdg>
+						<rdg n="2-f1" type="defective" wit="#B*">leans over the boor</rdg>
 					</app>
-          and by a brief 
 					<app xml:id="app92" ana="#Medium">
-						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">spell</rdg>
-						<rdg n="2" wit="#A #M">nap</rdg>
+						<rdg n="1" wit="#B #C #E #F #J #K #L #N #P #Q #R #T #U #V #Y #Z">and by a brief spell</rdg>
+						<rdg n="2" wit="#A #M">and by a brief nap</rdg>
 					</app> 
 					<!-- JJM: A brief spell of what? Was a word dropped at a primitive stage? 
 					Something that starts with "in" could have occasioned a skip of the eye 
@@ -564,15 +543,16 @@
 					Significantly, the first hand of B preserves "instinct," which fits perfectly, but its corrector removes this word.
 					Presumably, the corrector did so on the basis of the word's absence in another exemplar. 
 					If "instinct" was not original, then some other word must have been present initially; perhaps "inactivity"? -->
-					<app xml:id="app92.5" ana="#Rare">
+					<app xml:id="app92.5" ana="#Medium">
 						<rdg n="1" wit="#B*">of instinct</rdg>
 						<rdg n="2" wit="#A #BC #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">of</rdg>
 					</app> 
 		  invites 
 					<app xml:id="app93" ana="#Rare">
 						<rdg n="1" wit="#A #C #K #L #M #N #R #T #U #V #Y">a prolonged nap</rdg>
-						<rdg n="1-f1" type="defective" wit="#P">a prolouged nap</rdg>
-						<rdg n="1-f2" type="defective" wit="#B #E #F #J">a prolounged nap</rdg>
+						<rdg n="1-f1" type="defective" wit="#B">a prolanged nap</rdg>
+						<rdg n="1-f2" type="defective" wit="#P">a prolouged nap</rdg>
+						<rdg n="1-f3" type="defective" wit="#E #F #J">a prolounged nap</rdg>
 						<rdg n="2" wit="#Q">a prearranged nap</rdg>
 						<rdg n="3" wit="#Z">a long nap</rdg>
 					</app>
@@ -580,20 +560,16 @@
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">and then</rdg>
 						<rdg n="2" wit="#Y">an then</rdg>
 					</app>
-					<app xml:id="app95" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #U #V #Y #Z">by way</rdg>
-						<rdg n="2" wit="#R">by</rdg><!-- JJM: probably a skip of the eye from one "y" to the next -->
-					</app>
 		  			<!-- JJM: This passage is not describing how he produces wrinkles in the first place; 
 					the definite article "the" before "wrinkles" and the use of "folds back" indicates that the author is implying 
 					that the wrinkles are ones that the youth created when he slept on the open book, 
 					and this passage is describing the further damage he does to the book by trying to fix them. 
 					Both "wending" and "merding" likely arose from "mending" by a confusion of similar letters 
 					("m" and "w" in the first case, and "n" and "r" in the second case). -->
-					<app xml:id="app96" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #Q #T #V #Y #Z">of mending</rdg>
-						<rdg n="2" wit="#L #N">of wending</rdg>
-						<rdg n="3" wit="#R #U">of merding</rdg>
+					<app xml:id="app95-96" ana="#Common">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #M #P #Q #T #V #Y #Z">by way of mending</rdg>
+						<rdg n="2" wit="#L #N">by way of wending</rdg>
+						<rdg n="3" wit="#R #U">by way of merding</rdg>
 					</app>
 					<!-- JJM: "wrinkles" seems a bit more poetic (it is often used with reference to skin), 
 					while "creases" is a more common term in the context of book pages.
@@ -602,13 +578,9 @@
 						<rdg n="1" wit="#A #C #K #L #M #N #P #Q #R #T #U #V #Y #Z">the wrinkles</rdg>
 						<rdg n="2" wit="#B #E #F #J">the creases</rdg><!-- JJM: An indicative error for B E F J -->
 					</app> 
-					<app xml:id="app98" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">he</rdg>
-						<rdg n="2" wit="#N">has</rdg>
-					</app> 
-					<app xml:id="app99" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #T #U #V #Y #Z">folds back</rdg>
-						<rdg n="2" wit="#R">fold back</rdg>
+					<app xml:id="app98-99" ana="#Common">
+						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">he folds back</rdg>
+						<rdg n="2" wit="#N">has folds back</rdg>
 					</app> 
 		  			<!-- JJM: Intrinsically, the singular "margin" and the plural "margins" both make sense here 
 					(the leaves all have a common margin),
@@ -629,10 +601,10 @@
 					The scribe of R, through a series of two corrections, changes "to the no small injury" first to "to the small injury" 
 					and then to "to the great injury." -->
 					<app xml:id="app101-103" ana="#Medium">
-						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #Q #R* #T #V #Y #Z">to the no small injury</rdg>
+						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #Q #T #V #Y #Z">to the no small injury</rdg>
+						<rdg n="1-f1" type="defective" wit="#R*">to the no small small in</rdg><!-- JJM: last word corrected in scribendo -->
 						<rdg n="2" wit="#C #P">to no small injury</rdg><!-- JJM: An indicative error for C P -->
-						<rdg n="3" wit="">to the great injury</rdg><!-- JJM: The substitution of "great" is an indicative error for RC and U; U was likely copied from R after it was corrected. -->
-						<rdg n="3-f1" wit="#RC">to the great in</rdg><!-- JJM: last word corrected in scribendo -->
+						<rdg n="3" wit="#RC">to the great injury</rdg><!-- JJM: The substitution of "great" is an indicative error for RC and U; U was likely copied from R after it was corrected. -->
 						<rdg n="4" wit="#U">to great injury</rdg>
 					</app> 
 					<app xml:id="app104" ana="#Common">
@@ -645,65 +617,54 @@
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">now</rdg>
 						<rdg n="2" wit="#Y">nowe</rdg>
 					</app>  
-					<app xml:id="app106" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #K #L #M #N #P #Q #R #T #U #V #Y #Z">the rain</rdg>
-						<rdg n="2" wit="#J">the trian</rdg>
-					</app> 
-          is 
+		  the rain is 
 					<app xml:id="app107" ana="#Medium">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #Q #R #T #U #V #Z">over and gone</rdg>
 						<rdg n="2" wit="#Y">past and gone</rdg>
-					</app>  
+					</app>
+					<!-- JJM: The common ancestor of K T V appears to have misread "fl" as a capital "H" -->
 					<app xml:id="app108" ana="#Common">
 						<rdg n="1" wit="#A #B #C #E #F #J #L #M #N #P #Q #R #U #Y #Z">and the flowers</rdg>
-						<rdg n="2" wit="#K #T #V">and the howers</rdg><!-- JJM: The common ancestor of K T V appears to have misread "fl" as a capital "H" -->
+						<rdg n="2" wit="#K #T #V">and the howers</rdg>
 					</app>  
 		  			<!-- JJM: With this imagery, the author is informing us that we've shifted from "winter's frost" to the spring.
 					In light of this shift, saying that the flowers have "appeared" makes perfect sense, because they were gone during the winter. 
 					Transcriptionally, "appeared" could have been corrected to "opened" because the idea of flowers just appearing seemed odd,
 					but "opened" could also have been changed to "appeared" because the flowers had not been previously mentioned
 					and were assumed to be absent during the winter.
-					NOTE: B, which is grouped with witnesses that read "appeared," here adopts the reading "opened," perhaps by contamination. -->
+					NOTE: Here, B departs from its usual relatives to adopt the reading "opened," perhaps by contamination. -->
 					<app xml:id="app109" ana="#Rare">
-						<rdg n="1" wit="#A #C #E #F #J #L #M #N #P #Q #Y">have appeared</rdg>
-						<rdg n="2" wit="#BC #K #R #T #U #V #Z">have opened</rdg><!-- JJM: indicative error for these witnesses (give or take B) -->
-						<rdg n="2-s1" type="subreading" wit="#B*">have opened up</rdg>
+						<rdg n="1" wit="#BC #K #R #T #U #V #Z">have opened</rdg>
+						<rdg n="1-s1" type="subreading" wit="#B*">have opened up</rdg>
+						<rdg n="2" wit="#A #C #E #F #J #L #M #N #P #Q #Y">have appeared</rdg>
 					</app> 
-					<!-- JJM: C is missing a segment of text stretching from here to just before "neglecter" in the next sentence. -->
-					<app xml:id="app110-118" ana="#Medium">
-						<rdg xml:id="app110-118R1" n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">
-							<ref target="#app110-112">[app110-112]</ref>
-							<ref target="#app113-114">[app113-114]</ref>
-							<ref target="#app115-116">[app115-116]</ref>
-							<ref target="#app117-118">[app117-118]</ref>
-						</rdg>
-						<rdg xml:id="app110-118R2" n="2" wit="#C">neglecter</rdg>
-					</app>
 					<!-- JJM: The choice between "in our land" and "in the land" is even more difficult.
 					Both readings are equally matched on both intrinsic and transcriptional grounds. -->
 					<app xml:id="app110-112" ana="#Medium">
-						<rdg n="1" wit="#B #E #F #J #K #L #N #P #R #T #U #Y #Z">in our land</rdg>
+						<rdg n="1" wit="#B #E #F #J #K #L #N #P #R #T #U #V #Y #Z">in our land</rdg>
 						<rdg n="1-f1" type="defective" wit="#Q">in owe land</rdg><!-- JJM: A misreading of L's handwriting -->
-						<rdg n="1-f2" type="defective" wit="#V">in our lad</rdg>
 						<rdg n="2" wit="#A #M">in the land</rdg>
+						<witDetail n="Z" type="lac" wit="#C"/><!-- bottom of page scan is cut off -->
 					</app>
 		</s>
         <s n="9">
+					<!-- NOTE: Here, B departs from its closest relatives (E F J), adopting what appears to be the better-attested spelling. -->
 					<app xml:id="app113-114" ana="#Common">
-						<rdg n="1" wit="#A #B #K #M #P #R #T #V #Y #Z">then the scholar</rdg>
+						<rdg n="1" wit="#A #B #K #M #P #R #T #U #V #Y #Z">then the scholar</rdg>
 						<rdg n="2" wit="#E #F #J #L">then the scholer</rdg>
-						<rdg n="3" wit="#U">then the scholor</rdg>
-						<rdg n="4" wit="#Q">then the schools</rdg>
-						<rdg n="5" wit="#N">then the xlider</rdg><!-- JJM: A clear misreading of L's handwriting -->
+						<rdg n="3" wit="#Q">then the schools</rdg>
+						<rdg n="4" wit="#N">then the xlider</rdg><!-- JJM: A clear misreading of L's handwriting -->
+						<witDetail n="Z" type="lac" wit="#C"/><!-- bottom of page scan is cut off -->
 					</app>
 					<app xml:id="app115-116" ana="#Common">
 						<rdg n="1" wit="#A #B #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">we are speaking of</rdg>
 						<rdg n="2" wit="#E">we are spearing of</rdg><!-- JJM: Likely a misreading of F's handwriting -->
 						<witDetail n="W1/2" type="ambiguous" wit="#F" target="1 2 3">we are spea<choice><unclear>k</unclear><unclear>r</unclear></choice>ing of</witDetail>
+						<witDetail n="Z" type="lac" wit="#C"/><!-- bottom of page scan is cut off -->
 					</app> 
 					<app xml:id="app117-118" ana="#Common">
 						<rdg n="1" wit="#A #B #E #F #JC #K #L #M #P #R #T #U #V #Y #Z">a neglecter</rdg>
-						<rdg n="1-s1" type="subreading" wit="#C"><ref target="#app110-118R2">[app110-118R2]</ref></rdg>
+						<rdg n="1-s1" type="subreading" wit="#C"><gap unit="line" extent="part" reason="missing-image"/>neglecter</rdg>
 						<rdg n="2" wit="#N">a neglector</rdg>
 						<rdg n="3" wit="#Q">a neglected</rdg>
 						<witDetail n="W1/2/3" type="ambiguous" wit="#J*" target="1 2 3">a neglect<gap unit="char" extent="1" reason="illegible"/>r</witDetail>
@@ -712,19 +673,17 @@
 					Intrinsically, "inspector" seems more likely to be original based on this fact.
 					Transcriptionally, a modernizing change from "inspecter" to "inspector" is more likely than an archaizing change in the opposite direction,
 					but we cannot rule out a confusion of similar sounds or an assimilation of the ending of this word to the ending of "neglecter." 
-					A change in either direction could have occurred multiple times independently. -->
+					A change in either direction could have occurred multiple times independently. 
+					NOTE: Here, B departs from its closest relatives (E F J), adopting what appears to be the better-attested spelling. -->
 					<app xml:id="app119-121" ana="#Common">
-						<rdg n="1" wit="#A #E #F #J #M #T #U">rather than an inspecter</rdg>
-						<rdg n="2" wit="#C #L #P #Q #R #V #Z">rather than an inspector</rdg>
-						<rdg n="2-f1" type="defective" wit="#N">rathex than an inspector</rdg><!-- JJM: Another misreading of L's handwriting -->
-						<rdg n="2-f2" type="defective" wit="#Y">rather than a inspector</rdg>
-						<rdg n="2-f3" type="defective" wit="#K">rather than an inpector</rdg>
-						<rdg n="2-s1" type="subreading" wit="#B">rather than inspector</rdg><!-- JJM: skip of the eye from the "an" of "than" to the word that follows -->
+						<rdg n="1" wit="#C #K #L #P #R #V #Z">rather than an inspector</rdg>
+						<rdg n="1-f1" type="defective" wit="#Q">rathoe than an inspector</rdg><!-- JJM: Another misreading of L's handwriting -->
+						<rdg n="1-f2" type="defective" wit="#N">rathex than an inspector</rdg><!-- JJM: Another misreading of L's handwriting -->
+						<rdg n="1-f3" type="defective" wit="#Y">rather than a inspector</rdg>
+						<rdg n="1-s1" type="subreading" wit="#B">rather than inspector</rdg><!-- JJM: skip of the eye from "-an" to "an" -->
+						<rdg n="2" wit="#A #E #F #J #M #T #U">rather than an inspecter</rdg>
 					</app> 
-					<app xml:id="app122" ana="#Medium">
-						<rdg n="1" wit="#A #B #E #F #J #K #L #M #N #P #Q #R #T #U #V #Y #Z">of books</rdg>
-						<rdg n="2" wit="#C">by books</rdg>
-					</app>  
+		  of books
 					<app xml:id="app123" ana="#Rare">
 						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #N #P #R #T #U #V #Y">will stuff</rdg>
 						<rdg n="1-f1" type="defective" wit="#Q">will staff</rdg>
@@ -741,12 +700,12 @@
           The phrase "and primroses" could have been lost by a skip of the eye from the "s" of violets to the "s" of "primroses", 
           or it could have been removed deliberately because an emendator thought it was unnecessary when the text already has "roses", a simpler word that is almost the same.
           In the opposite direction, someone could have added "and primroses" to the first half to balance the two phrases, and it could easily have been based on "roses."
-		  NOTE: In the initial stemma output, B, which has the longer reading here, is grouped with witnesses that all have the shorter reading.
+		  NOTE: Here, B departs from its closest relatives (E F J) and adopts what is likely the earlier reading.
 		  Could it have inherited this reading by contamination? -->
           with violets 
 					<app xml:id="app125-126" ana="#Medium">
-						<rdg n="1" wit="#B #C #K #P #R #T #U #V #Y #Z">and primroses</rdg>
-						<rdg n="1-f1" type="defective" wit="#R">and prinroses</rdg>
+						<rdg n="1" wit="#B #C #K #P #R #T #UC #V #Y #Z">and primroses</rdg>
+						<rdg n="1-f1" type="defective" wit="#R #U*">and prinroses</rdg>
 						<rdg n="2" type="om" wit="#A #E #F #J #L #M #N #Q"/>
 					</app>
 					<app xml:id="app127" ana="#Common">
@@ -760,14 +719,12 @@
 					especially if they were reciting it to themselves and copying by ear.
 					Any of these changes could have occurred multiple times independently. -->
 					<app xml:id="app128" ana="#Common">
-						<rdg n="1" wit="#C #E #F #J #K #L #P #T #U #V #Y">and quatrefoil</rdg>
-						<rdg n="2" wit="#B">and guatrefoil</rdg>
-						<rdg n="3" wit="#Z">and quatre foil</rdg>
-						<rdg n="4" wit="#N">and quatrefoel</rdg>
-						<rdg n="5" wit="#R">and greatrefoil</rdg>
-						<rdg n="6" wit="#Q">and quaterfoil</rdg>
-						<rdg n="7" wit="#A">and quartrefoil</rdg>
-						<rdg n="8" wit="#M">and guartrefoil</rdg>
+						<rdg n="1" wit="#B #C #E #F #J #K #L #P #R #T #U #V #Y">and quatrefoil</rdg>
+						<rdg n="2" wit="#Z">and quatre foil</rdg>
+						<rdg n="3" wit="#N">and quatrefoel</rdg>
+						<rdg n="4" wit="#Q">and quaterfoil</rdg>
+						<rdg n="5" wit="#A">and quartrefoil</rdg>
+						<rdg n="6" wit="#M">and guartrefoil</rdg>
 					</app>
         </s>
         <s n="10a">
@@ -783,15 +740,16 @@
 						<rdg n="2" wit="#A #M">the he will use</rdg>
 					</app> 
 					<app xml:id="app130-132" ana="#Rare">
-						<rdg n="1" wit="#A #B #C #F #J #K #M #P #R #UC #V* #Y #Z">his wet and perspiring hands to turn over the volumes</rdg>
-						<rdg n="1-f1" type="defective" wit="#E">his wit and perspiring hands to turn over the volumes</rdg><!-- JJM: Likely a misreading of F's handwriting -->
-						<rdg n="1-f2" type="defective" wit="#T">his wet cend perspiring hands to turn over the volumes</rdg>
-						<rdg n="1-f3" type="defective" wit="#U*">his wet and perspiring hands to turn over the volumns</rdg>
+						<rdg n="1" wit="#A #B #C #F #J #K #M #P #R #T #UC #V* #Y #Z">his wet and perspiring hands to turn over the volumes</rdg>
+						<rdg n="1-f1" type="defective" wit="#E">his wit and perspiring hands to turn over the volumes</rdg>
+						<rdg n="1-f2" type="defective" wit="#U*">his wet and perspiring hands to turn over the volumns</rdg>
 						<rdg n="2" wit="#VC">his wet and sweating hands to turn over the volumes</rdg>
 					</app> 
         </s>
         <s n="10b">
           then he will thump the white 
+		  			<!-- JJM: Here, B departs from its closest relatives (E F J), adopting what is likely the earlier reading 
+					(parchment is a simpler and more modern term for vellum) -->
 					<app xml:id="app133" ana="#Rare">
 						<rdg n="1" wit="#A #B #C #K #L #M #P #Q #R #T #U #Y #Z">vellum</rdg>
 						<rdg n="1-f1" type="defective" wit="#N">welling</rdg>
@@ -825,7 +783,7 @@
 						<rdg n="1-s1" type="subreading" cause="overlap" wit="#BC"><ref target="#app135-138R1-f1">[app135-138R1-f1]</ref></rdg>
 						<rdg n="1-s2" type="subreading" cause="overlap" wit="#B*"><ref target="#app135-138R1-f2">[app135-138R1-f2]</ref></rdg>
 						<rdg n="1-s3" type="subreading" cause="overlap" wit="#U"><ref target="#app135-138R2">[app135-138R2]</ref></rdg>
-						<rdg n="2" wit="#E #F #J #L">of dirst</rdg><!-- JJM: a conflation of "dirt" and "dust"? -->
+						<rdg n="2" wit="#E #F #J #L">of dirst</rdg>
 						<rdg n="3" wit="#N">of direst</rdg>
 					</app> 
           and with his 
@@ -847,15 +805,15 @@
 						<rdg n="2" wit="#C">old</rdg>
 					</app> 
 					<app xml:id="app143" ana="#Common">
-						<rdg n="1" wit="#A #B #C #E #F #J #K #L #M #P #Q #R #T #U #Y #Z">leather</rdg>
-						<rdg n="2" wit="#V">leatter</rdg>
+						<rdg n="1" wit="#AC #B #C #E #F #J #K #L #M #P #Q #R #T #U #V #Y #Z">leather</rdg>
+						<rdg n="2" wit="#A*">lealt</rdg><!-- JJM: corrected in scribendo -->
 						<rdg n="3" wit="#N">batter</rdg>
 					</app>  
 					<app xml:id="app144" ana="#Common">
 						<rdg n="1" wit="#A #C #JC #K #M #P #T #V #Y #Z">will hunt</rdg>
 						<rdg n="2" wit="#B #E #J* #L #RC #U">will hurt</rdg>
 						<rdg n="2-f1" type="defective" wit="#R*">will hirt</rdg>
-						<rdg n="3" wit="#N #Q">will wet</rdg><!-- JJM: An indicative error for N Q, again resulting from a misreading of L's handwriting -->
+						<rdg n="3" wit="#N #Q">will wet</rdg>
 						<witDetail n="W1/2" type="ambiguous" wit="#F" target="1 2">will hu<choice><unclear>n</unclear><unclear>r</unclear></choice>t</witDetail>
 					</app>  
 					<app xml:id="app145" ana="#Common">
@@ -878,8 +836,10 @@
 					Transcriptionally, "string" likely arose from a misreading of "sting" in an earlier scribe's handwriting (cf. the instance in R),
 					though a misreading in the opposite direction or a correction of "string" to "sting" based on the context would also be common. 
 					Alternatively, there could have been a primitive error from an original "spring" to "string", 
-					which was subsequently corrected to "sting."
-					But the fact that the flea is specifically described as "biting" suggests that the author is thinking of more than the flea's jumping. -->
+					which was then independently corrected to "sting" in multiple parts of the tradition.
+					The fact that the flea is specifically described as "biting" suggests that the author is thinking of more than the flea's jumping,
+					but "the spring of the biting flee" could be a poetic way of describing late spring or early summer, when biting fleas typically emerge in England
+					(and students end the school year). -->
 					<app xml:id="app148" ana="#Common">
 						<rdg n="1" wit="#BC #E #F #J #K #L #N #P #Q #R #T #V #Y #Z">sting</rdg>
 						<rdg n="2" wit="#A #B* #C #M #U">string</rdg>
@@ -927,19 +887,19 @@
 						<rdg n="2" wit="#Q">heavily sluit</rdg><!-- JJM: Another misreading of L's handwriting -->
 					</app>  
 		  			<!-- JJM: How long is the book left open? 
-					Intrinsically, "for another month" seems more likely than "for another year," 
-					because students are not out of school for a full year. 
-					Transcriptionally, a scribe might have replaced "month" with "year"
-					because they thought that a longer period of time would be required for the book to become so dusty.
-					Meanwhile, the nonsensical reading "mouth" likely arose from a graphical confusion of "n" for "u."
+					Intrinsically, "another year" is plenty of time for the book to become full of dust,
+					but "for another month" would fit better with the break in the school year between the summer and autumn
+					(students are not out of school for a full year). 
+					Transcriptionally, a scribe could have replaced either reading with the other on the basis of these considerations.
+					The nonsensical reading "mouth" likely arose from a graphical confusion of "n" for "u."
 					(The even stranger readings of N and Q are again the result of independent misreadings of L's handwriting.)
 					NOTE: Here, B joins the witnesses that read "year," while its usual relatives read "month" (or "mouth"), possibly by contamination. -->
 					<app xml:id="app157-159" ana="#Rare">
-						<rdg n="1" wit="#C #F #J* #P #Y">for another month</rdg>
-						<rdg n="1-f1" type="defective" wit="#A #E #JC #L #M">for another mouth</rdg>
-						<rdg n="1-f2" type="defective" wit="#N">for and her mouth</rdg>
-						<rdg n="1-f3" type="defective" wit="#Q">for and toe mouth</rdg>
-						<rdg n="2" wit="#B #K #R #T #U #V #Z">for another year</rdg><!-- JJM: indicative error for these witnesses (give or take B) -->
+						<rdg n="1" wit="#B #K #R #T #U #V #Z">for another year</rdg>
+						<rdg n="2" wit="#C #F #J* #P #Y">for another month</rdg>
+						<rdg n="2-f1" type="defective" wit="#A #E #JC #L #M">for another mouth</rdg>
+						<rdg n="2-f2" type="defective" wit="#N">for and her mouth</rdg>
+						<rdg n="2-f3" type="defective" wit="#Q">for and toe mouth</rdg>
 					</app> 
           until it is 
 					<app xml:id="app160" ana="#Common">
@@ -966,8 +926,8 @@
 					<app xml:id="app165-166" ana="#Medium">
 						<rdg n="1" wit="#A #BC #C #E #F #K #L #N #P #Q #R #T #U #V #Y #Z">has found its way within</rdg>
 						<rdg n="2" wit="#M">had found its way within</rdg>
-						<rdg n="2" wit="#J">has found its way in</rdg>
-						<rdg n="3" wit="#B*">has formed within</rdg>
+						<rdg n="3" wit="#J">has found its way in</rdg>
+						<rdg n="4" wit="#B*">has formed within</rdg>
 					</app>
           that it
 					<app xml:id="app168" ana="#Common">

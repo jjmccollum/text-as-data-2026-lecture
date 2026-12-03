@@ -1100,7 +1100,7 @@
 		\only<2>{
 			\footnotesize
 			\texttt{teiphy -{}-format stemma -s"*"}\\
-			\texttt{-t defective -t orthographic -t subreading}\\
+			\texttt{-m lac -t defective -t orthographic -t subreading}\\
 			\texttt{-{}-fill-correctors}\\
 			\texttt{xml/class\_tradition\_apparatus\_jjmccollum.xml}\\
 			\texttt{stemma/class\_tradition\_jjmccollum}
@@ -1110,18 +1110,431 @@
 
 \begin{frame}[KUL-standard]
 	\frametitle{Running the Analysis}
+	Now we can run an analysis in \texttt{stemma}
+	\begin{itemize}
+		\item<1,2,3,4,5> The initial analysis ignores correctors 
+		\begin{itemize}
+			\item<2,3,4,5> \texttt{stemma} can force them to be descendants of the first hands, but this makes the stemma oriented, which produces weird results if we don't know where the root is
+		\end{itemize}
+		\item<3,4,5> I have started with two configurations: 
+		\begin{enumerate}
+			\item<4,5> An \emph{unweighted} analysis, where all changes have the same cost; and
+			\item<5> A \emph{weighted} analysis, where more common changes have lower costs
+		\end{enumerate}
+	\end{itemize}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Unweighted Analysis Result}
+	\begin{center}
+		\includegraphics[width=0.75\textwidth]{../img/class-tradition-stemma-unweighted-unrooted.pdf}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Weighted Analysis Result}
+	\begin{center}
+		\includegraphics[width=0.75\textwidth]{../img/class-tradition-stemma-weighted-unrooted.pdf}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Proceeding from the Analysis}
 	\begin{columns}[T]
-		\begin{column}{0.3\textwidth}
-			Now we can run an analysis in \texttt{stemma}
+		\begin{column}{0.35\textwidth}
+			The results of a computer-assisted analysis are not the end of the story
 			\begin{itemize}
-				\item<1> The initial analysis ignores correctors (\texttt{stemma} can force them to be descendants of the first hands, but this forces it to orient the stemma, which produces implausible results)
+				\item<1,2,3> Remember, we still have to find the root of the stemma! 
+				\item<2,3> An unrooted stemma provides a starting point for our examination of variant readings and how their witnesses are related
+				\item<3> So, what can we figure out?
 			\end{itemize}
 		\end{column}
-		\begin{column}{0.65\textwidth}
+		\begin{column}{0.6\textwidth}
 			\centering
-			\includegraphics[width=\textwidth]{../img/class-tradition-stemma-unrooted.pdf}
+			\includegraphics[width=\textwidth]{../img/class-tradition-stemma-unweighted-unrooted-clades.pdf}
 		\end{column}
 	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Getting a Sense of the Text}
+	\begin{columns}[c]
+		\begin{column}{0.6\textwidth}
+			To make effective assessments of intrinsic probability, we need to read the text carefully
+			\begin{itemize}
+				\item<2,3,4> What is the author's attitude towards his subject?
+				\item<3,4> What point is the author trying to make with his description of his subject?
+				\item<4> What is the setting of this narrative? How does it change?
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.35\textwidth}
+			\centering
+			\includegraphics[width=0.85\textwidth]{../img/portrait-of-samuel-johnson.jpg}\\
+			\footnotesize Source: Joshua Reynolds, \emph{Portrait of Samuel Johnson} (1775)
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Detective Work: Establishing Groups and Finding the Root}
+	\vspace{4\baselineskip}
+	\begin{center}
+		\LARGE\textbf{With that in mind, let's examine the evidence!}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{L, N, and Q}
+	\begin{itemize}
+		\item<1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16> L, N, and Q have a few common errors
+		\item<5,6,7,8,9,10,11,12,13,14,15,16> N and Q alone follow a correction in L
+		\item<6,7,8,9,10,11,12,13,14,15,16> Elsewhere, N and Q misread L's ornate handwriting in various ways
+		\item<16> \textbf{N and Q were independent copies of L}
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.65\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/app88.png}}
+			\only<2>{L, N, and Q all omit the sentence \textquote{then he will use his wet and perspiring hands to turn over the volumes}, probably by a skip of the eye from the \textquote{then he will} at the start of this sentence to the \textquote{then he will} at the start of the next sentence}
+			\only<3>{\includegraphics[width=\textwidth]{../img/app139-140.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/app153.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/app51-52.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/app-incipit-2.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/app-incipit-5.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/app11.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/app15-16.png}}
+			\only<10>{\includegraphics[width=\textwidth]{../img/app110-112.png}}
+			\only<11>{\includegraphics[width=\textwidth]{../img/app113-114.png}}
+			\only<12>{\includegraphics[width=\textwidth]{../img/app119-121.png}}
+			\only<13>{\includegraphics[width=\textwidth]{../img/app144.png}}
+			\only<14>{\includegraphics[width=\textwidth]{../img/app156.png}}
+			\only<15>{\includegraphics[width=\textwidth]{../img/app157-159.png}}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/L-N-Q-app88.png}}
+			\only<3>{\includegraphics[width=0.5\textwidth]{../img/L-N-Q-app140.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/L-N-Q-app153.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/L-N-Q-app51-52.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/L-N-Q-app-incipit-2.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/L-N-Q-app-incipit-5.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/L-N-Q-app11.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/L-N-Q-app15-16.png}}
+			\only<10>{\includegraphics[width=\textwidth]{../img/L-N-Q-app110-112.png}}
+			\only<11>{\includegraphics[width=0.75\textwidth]{../img/L-N-Q-app113-114.png}}
+			\only<12>{\includegraphics[width=0.9\textwidth]{../img/L-N-Q-app119-121.png}}
+			\only<13>{\includegraphics[width=0.75\textwidth]{../img/L-N-Q-app144.png}}
+			\only<14>{\includegraphics[width=\textwidth]{../img/L-N-Q-app156.png}}
+			\only<15>{\includegraphics[width=\textwidth]{../img/L-N-Q-app157-159.png}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{A and M}
+	\begin{itemize}
+		\item<1,2,3,4,5,6,7,8,9,10,11,12> A and M have several common errors, many of which involve the oversight or misreading of individual letters 
+		\item<7,8,9,10,11,12> Where they disagree, M's reading likely arose from A's
+		\item<12> \textbf{M was likely copied from A}
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.65\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/app-incipit-6.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/app22.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/app44.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/app92.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/app124.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/app129.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/app40-41.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/app127.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/app128.png}}
+			\only<10>{\includegraphics[width=\textwidth]{../img/app154.png}}
+			\only<11>{\includegraphics[width=\textwidth]{../img/app165-166.png}}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/A-M-app-incipit-6.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/A-M-app22.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/A-M-app44.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/A-M-app92.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/A-M-app124.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/A-M-app129.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/A-M-app40-41.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/A-M-app127.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/A-M-app128.png}}
+			\only<10>{\includegraphics[width=\textwidth]{../img/A-M-app154.png}}
+			\only<11>{\includegraphics[width=\textwidth]{../img/A-M-app165-166.png}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{C and P}
+	\begin{itemize}
+		\item<1,2,3,4,5,6,7,8,9,10> C and P have several common errors, many of which involve substitutions of simpler phrases
+		\item<5,6,7,8,9,10> Where they disagree, C's reading likely arose from P's, and C features omissions that P does not
+		\item<8,9,10> Two times, P confuses similar letters that C copies correctly
+		\item<10> \textbf{C may have been copied from P, but they could be siblings}
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.65\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/app2.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/app64-65.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/app84.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/app101-103.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/app134.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/app142.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/app148.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/app71-73.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/app93.png}}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/C-P-app2.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/C-P-app64-65.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/C-P-app84.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/C-P-app101-103.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/C-P-app134.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/C-P-app142.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/C-P-app148.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/C-P-app71-73.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/C-P-app93.png}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{B, E, F, and J}
+	\begin{itemize}
+		\item<1,2,3,4,5,6,7,8,9,10,11> These witnesses have a few common errors, though B occasionally departs from them
+		\item<5,6,7,8,9,10,11> \textbf{E and J were independent copies of F}
+		\item<9,10,11> \textbf{B was likely a third copy of F}
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.65\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/app38-39.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/app97.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/app113-114.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/app133.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/app14.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/app47-48.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/app115-116.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/app130-132.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/app30-32.png}}
+			\only<10>{\includegraphics[width=\textwidth]{../img/app148.png}}
+			\only<11>{Throughout the text, B reads \emph{boor} for \emph{book}, which can be explained as the result of its scribe misreading F's usual form of \emph{k}}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/B-E-F-J-app38-39.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/B-E-F-J-app97.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/B-E-F-J-app113-114.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/B-E-F-J-app133.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/E-F-J-app14.png}}
+			\only<6>{\includegraphics[width=0.9\textwidth]{../img/E-F-J-app47-48.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/E-F-J-app115-116.png}}
+			\only<8>{\includegraphics[width=0.65\textwidth]{../img/E-F-J-app130-132.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/B-F-app30-32.png}}
+			\only<10>{\includegraphics[width=\textwidth]{../img/B-F-app148.png}}
+			\only<11>{\includegraphics[width=\textwidth]{../img/B-F-app23.png}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{The Curious Case of B}
+	\begin{itemize}
+		\item<1,2,3,4,5,6,7,8,9,10> B departs from E, F, and J on multiple occasions
+		\item<8,9,10> In one case, its first hand is the only surviving witness to an original reading!
+		\item<10> \textbf{B has inherited early readings through mixture}
+	\end{itemize}
+	\begin{center}
+		\only<1>{\includegraphics[width=\textwidth]{../img/app109.png}}
+		\only<2>{\includegraphics[width=\textwidth]{../img/app125-126.png}}
+		\only<3>{\includegraphics[width=\textwidth]{../img/app133.png}}
+		\only<4>{\includegraphics[width=\textwidth]{../img/app157-159.png}}
+		\only<5>{\includegraphics[width=\textwidth]{../img/app170.png}}
+		\only<6>{\includegraphics[width=\textwidth]{../img/app113-114.png}}
+		\only<7>{\includegraphics[width=\textwidth]{../img/app119-121.png}}
+		\only<8>{\includegraphics[width=\textwidth]{../img/app92-5.png}}
+		\only<9,10>{\includegraphics[width=\textwidth]{../img/B-app92-5.png}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{R and U}
+	\begin{itemize}
+		\item<1,2,3,4,5,6,7,8,9,10,11,12,13> R and U have a few common errors
+		\item<4,5,6,7,8,9,10,11,12,13> Where they disagree, U has errors that R does not
+		\item<11,12,13> There are two places where R has an error that U does not, and the scribe of U could easily have corrected both
+		\item<12,13> \textbf{U was likely copied from R}
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.65\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/app-incipit-2.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/app64-65.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/app95-96.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/app101-103.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/app135-138.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/app-incipit-7.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/app12.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/app61.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/app125-126.png}}
+			\only<10>{\includegraphics[width=\textwidth]{../img/app100.png}}
+			\only<11>{\includegraphics[width=\textwidth]{../img/app56.png}}
+			\only<12>{\includegraphics[width=\textwidth]{../img/app86.png}}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/R-U-app-incipit-2.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/R-U-app64-65.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/R-U-app95-96.png}}
+			\only<4>{\includegraphics[width=0.75\textwidth]{../img/R-U-app101-103.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/R-U-app135-138.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/R-U-app-incipit-7.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/R-U-app12.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/R-U-app61.png}}
+			\only<9>{\includegraphics[width=\textwidth]{../img/R-U-app125-126.png}}
+			\only<10>{\includegraphics[width=\textwidth]{../img/R-U-app100.png}}
+			\only<11>{\includegraphics[width=\textwidth]{../img/R-U-app56.png}}
+			\only<12>{\includegraphics[width=0.65\textwidth]{../img/R-U-app86.png}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{K, T, and V}
+	\begin{itemize}
+		\item<1,2,3,4,5,6,7,8,9> These witnesses have a few common errors
+		\item<4,5,6,7,8,9> \textbf{K was probably not the exemplar of T or V}
+		\item<5,6,7,8,9> \textbf{V was probably not the exemplar of K or T}
+		\item<7,8,9>\textbf{V may be an edited copy of T}
+		\item<9> \textbf{K could be a copy or a sibling of T}
+	\end{itemize}
+	\begin{columns}[c]
+		\begin{column}{0.65\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/app151.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/app68.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/app108.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/app25-26.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/app30-32.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/app140.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/app30-32.png}}
+			\only<8>{\includegraphics[width=\textwidth]{../img/app60.png}}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\only<1>{\includegraphics[width=\textwidth]{../img/K-T-V-app151.png}}
+			\only<2>{\includegraphics[width=\textwidth]{../img/K-T-V-app68.png}}
+			\only<3>{\includegraphics[width=\textwidth]{../img/K-T-V-app108.png}}
+			\only<4>{\includegraphics[width=\textwidth]{../img/K-T-V-app25-26.png}}
+			\only<5>{\includegraphics[width=\textwidth]{../img/K-T-V-app30-32.png}}
+			\only<6>{\includegraphics[width=\textwidth]{../img/K-T-V-app140.png}}
+			\only<7>{\includegraphics[width=\textwidth]{../img/K-T-V-app30-32.png}}
+			\only<8>{\includegraphics[width=0.5\textwidth]{../img/K-T-V-app60.png}}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Z}
+	\begin{itemize}
+		\item<1,2,3,4,5> Z frequently joins both R(U) and KT(V) but does not join either against the other
+		\item<5> \textbf{Z is likely a sibling to both R(U) and KT(V)}
+	\end{itemize}
+	\begin{center}
+		\only<1>{\includegraphics[width=\textwidth]{../img/app60.png}}
+		\only<2>{\includegraphics[width=\textwidth]{../img/app68.png}}
+		\only<3>{\includegraphics[width=\textwidth]{../img/app7.png}}
+		\only<4>{\includegraphics[width=\textwidth]{../img/app49-50.png}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{F(BEJ) and L(NQ)}
+	\begin{itemize}
+		\item<1,2,3,4> F(BEJ) and L(NQ) occasionally join each other in errors not shared by other parts of the tradition
+		\item<4> \textbf{F(BEJ) and L(NQ) are likely siblings}
+	\end{itemize}
+	\begin{center}
+		\only<1>{\includegraphics[width=\textwidth]{../img/app113-114.png}}
+		\only<2>{\includegraphics[width=\textwidth]{../img/app137-138.png}}
+		\only<3>{\includegraphics[width=\textwidth]{../img/app144.png}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{A(M) and F(BEJ)L(NQ)}
+	\begin{itemize}
+		\item<1,2,3,4,5,6> A(M) and F(BEJ)L(NQ) occasionally join each other in several errors not shared by other parts of the tradition
+		\item<6> \textbf{A(M) and F(BEJ)L(NQ) are likely siblings}
+	\end{itemize}
+	\begin{center}
+		\only<1>{\includegraphics[width=\textwidth]{../img/app66-67.png}}
+		\only<2>{\includegraphics[width=\textwidth]{../img/app66-67.png}}
+		\only<3>{\includegraphics[width=\textwidth]{../img/app71-73.png}}
+		\only<4>{\includegraphics[width=\textwidth]{../img/app125-126.png}}
+		\only<5>{\includegraphics[width=\textwidth]{../img/app168.png}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{P(C), Y, and A(M)F(BEJ)L(NQ)}
+	\begin{itemize}
+		\item<1,2,3,4,5,6,7> P(C) and Y join A(M)F(BEJ)L(NQ) in additional errors not shared by other parts of the tradition
+		\item<6,7> Y frequently joins both groups, but never joins one against the other
+		\item<7> \textbf{P(C), Y, and A(M)F(BEJ)L(NQ) are likely siblings}
+	\end{itemize}
+	\begin{center}
+		\only<1>{\includegraphics[width=0.75\textwidth]{../img/app-incipit-1-2.png}}
+		\only<2>{\includegraphics[width=\textwidth]{../img/app66-67.png}}
+		\only<3>{\includegraphics[width=\textwidth]{../img/app71-73.png}}
+		\only<4>{\includegraphics[width=\textwidth]{../img/app125-126.png}}
+		\only<5>{\includegraphics[width=\textwidth]{../img/app168.png}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{The Archetypal Split}
+	\begin{itemize}
+		\item<1,2,3,4,5,6,7,8> The two closest descendants of the archetype are A(M)F(BEJ)L(NQ)P(C)Y and KR(U)T(V)Z
+		\item<2,3,4,5,6,7,8> As we would expect, each branch preserves original readings and introduces errors
+	\end{itemize}
+	\begin{center}
+		\only<3>{\includegraphics[width=\textwidth]{../img/app-incipit-1-2.png}}
+		\only<4>{\includegraphics[width=\textwidth]{../img/app7.png}}
+		\only<5>{\includegraphics[width=\textwidth]{../img/app49-50.png}}
+		\only<6>{\includegraphics[width=\textwidth]{../img/app109.png}}
+		\only<7>{\includegraphics[width=\textwidth]{../img/app157-159.png}}
+		\only<8>{\includegraphics[width=\textwidth]{../img/app170.png}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Final Stemma}
+	\begin{center}
+		\includegraphics[width=0.6667\textwidth]{../img/class-tradition-final-stemma.pdf}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\frametitle{Accounting for Exceptional Readings}
+	\begin{itemize}
+		\item Some readings are shared by groups that are otherwise not directly related
+		\item These can be the result of coincidental scribal change (the most common explanation) or mixture (which is rarer)
+	\end{itemize}
+	\begin{center}
+		\only<1>{\includegraphics[width=\textwidth]{../img/app33-35.png}}
+		\only<2>{\includegraphics[width=0.25\textwidth]{../img/F-T-Y-app33-35.png}}
+		\only<3>{\includegraphics[width=\textwidth]{../img/app56.png}}
+		\only<4>{\includegraphics[width=\textwidth]{../img/app119-121.png}}
+		\only<5>{\includegraphics[width=\textwidth]{../img/app148.png}}
+		\only<6>{\includegraphics[width=\textwidth]{../img/app64-65.png}}
+	\end{center}
+\end{frame}
+
+\begin{frame}[KUL-standard]
+	\begin{center}
+		{\color{KUL-BLUE}\Huge How was my detective work?}\\
+		\vfill
+		\includegraphics[width=0.25\textwidth]{../img/inspector-gadget.jpg}
+		\hspace{15em}
+		\includegraphics[width=0.25\textwidth]{../img/columbo.jpg}
+		
+	\end{center}
 \end{frame}
 
 \end{document}
